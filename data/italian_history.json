@@ -1,14 +1,4 @@
 [
-  "colazione",
-  "pranzo",
-  "cena",
-  "carne",
-  "birra",
-  "forchetta",
-  "scala",
-  "macchina",
-  "uovo",
-  "formaggio",
   "coltello",
   "cucchiaio",
   "cappuccino",
@@ -498,5 +488,15 @@
   "telefono",
   "aeroporto",
   "muro",
-  "pantaloni"
+  "pantaloni",
+  "giardino",
+  "cuscino",
+  "lampada",
+  "cappuccino",
+  "biscotto",
+  "cintura",
+  "carta",
+  "penna",
+  "piuma",
+  "cestino"
 ]

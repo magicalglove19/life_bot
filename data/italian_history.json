@@ -1,14 +1,4 @@
 [
-  "coltello",
-  "cucchiaio",
-  "cappuccino",
-  "scarpa",
-  "maglietta",
-  "pantaloni",
-  "borsa",
-  "città",
-  "via",
-  "spuntino",
   "orario",
   "biglietto",
   "metropolitana",
@@ -498,5 +488,15 @@
   "carta",
   "penna",
   "piuma",
-  "cestino"
+  "cestino",
+  "casa",
+  "amico",
+  "famiglia",
+  "lavoro",
+  "tempo",
+  "vino",
+  "birra",
+  "stazione",
+  "biglietto",
+  "valigia"
 ]

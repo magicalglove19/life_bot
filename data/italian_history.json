@@ -1,14 +1,4 @@
 [
-  "orario",
-  "biglietto",
-  "metropolitana",
-  "collina",
-  "succo",
-  "mela",
-  "cioccolato",
-  "bambino",
-  "passeggiata",
-  "vecchio",
   "scuola",
   "quaderno",
   "matita",
@@ -498,5 +488,15 @@
   "birra",
   "stazione",
   "biglietto",
-  "valigia"
+  "valigia",
+  "gatto",
+  "cane",
+  "libro",
+  "tavolo",
+  "finestra",
+  "sorriso",
+  "cielo",
+  "sole",
+  "luna",
+  "verdura"
 ]

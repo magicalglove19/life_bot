@@ -1,14 +1,4 @@
 [
-  "scuola",
-  "quaderno",
-  "matita",
-  "gelato",
-  "bicchiere",
-  "scontrino",
-  "farmacia",
-  "supermercato",
-  "aeroporto",
-  "cameriere",
   "ristorante",
   "menu",
   "acqua",
@@ -498,5 +488,15 @@
   "cielo",
   "sole",
   "luna",
-  "verdura"
+  "verdura",
+  "chiave",
+  "zaino",
+  "sedia",
+  "bottiglia",
+  "cucchiaio",
+  "forchetta",
+  "coltello",
+  "pera",
+  "panino",
+  "caffè"
 ]

@@ -1230,11 +1230,11 @@
    "t2": 73160.0,
    "risk": 4720.0,
    "half": false,
-   "status": "open",
-   "r": null,
-   "exit_reason": null,
-   "exit_time": null,
-   "last_bar": "2026-12-03T13:00:00+09:00",
+   "status": "closed",
+   "r": -0.5296610169491526,
+   "exit_reason": "시간청산",
+   "exit_time": "2026-12-03T14:00:00+09:00",
+   "last_bar": "2026-12-03T14:00:00+09:00",
    "days": [
     "2026-11-27",
     "2026-11-30",
@@ -1245,7 +1245,8 @@
    "fake_checked": 3,
    "fake_warned": true,
    "uni": "top300",
-   "market": "down"
+   "market": "down",
+   "exit_price": 56500.0
   },
   {
    "code": "001720",
@@ -1264,11 +1265,11 @@
    "t2": 147640.0,
    "risk": 7580.0,
    "half": true,
-   "status": "open",
-   "r": null,
-   "exit_reason": null,
-   "exit_time": null,
-   "last_bar": "2026-12-03T13:00:00+09:00",
+   "status": "closed",
+   "r": 0.9881266490765171,
+   "exit_reason": "시간청산",
+   "exit_time": "2026-12-03T14:00:00+09:00",
+   "last_bar": "2026-12-03T14:00:00+09:00",
    "days": [
     "2026-11-27",
     "2026-11-30",
@@ -1279,7 +1280,8 @@
    "fake_checked": 3,
    "fake_warned": false,
    "uni": "top300",
-   "market": "down"
+   "market": "down",
+   "exit_price": 132300.0
   },
   {
    "code": "016360",
@@ -1302,7 +1304,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-03T13:00:00+09:00",
+   "last_bar": "2026-12-03T14:00:00+09:00",
    "days": [
     "2026-11-30",
     "2026-12-01",
@@ -1335,7 +1337,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-03T13:00:00+09:00",
+   "last_bar": "2026-12-03T14:00:00+09:00",
    "days": [
     "2026-12-03"
    ],
@@ -1356,16 +1358,16 @@
    "signal_close": 80800.0,
    "entry": 80900.0,
    "entry_time": "2026-12-03T10:00:00+09:00",
-   "stop": 74428.0,
+   "stop": 80900.0,
    "t1": 87372.0,
    "t2": 100316.0,
    "risk": 6472.0,
-   "half": false,
+   "half": true,
    "status": "open",
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-03T13:00:00+09:00",
+   "last_bar": "2026-12-03T14:00:00+09:00",
    "days": [
     "2026-12-03"
    ],
@@ -1678,7 +1680,10 @@
    "~011790|10",
    "~462870|11",
    "~329180|11",
-   "~034220|13"
+   "~034220|13",
+   "~022100|14",
+   "~010130|14",
+   "~003550|14"
   ]
  },
  "skipped": [
@@ -3783,6 +3788,36 @@
    "signal_close": 7230.0,
    "poc": 6862.375,
    "rv_box": 1.7359592110325015,
+   "market": "up"
+  },
+  {
+   "code": "022100",
+   "name": "포스코DX",
+   "uni": "top300",
+   "signal_time": "2026-12-03T14:00:00+09:00",
+   "signal_close": 23500.0,
+   "poc": 22596.875,
+   "rv_box": 2.3603652279533414,
+   "market": "up"
+  },
+  {
+   "code": "010130",
+   "name": "고려아연",
+   "uni": "base40",
+   "signal_time": "2026-12-03T14:00:00+09:00",
+   "signal_close": 873000.0,
+   "poc": 827625.0,
+   "rv_box": 2.228912777728768,
+   "market": "up"
+  },
+  {
+   "code": "003550",
+   "name": "LG",
+   "uni": "base40",
+   "signal_time": "2026-12-03T14:00:00+09:00",
+   "signal_close": 98400.0,
+   "poc": 93077.5,
+   "rv_box": 1.8315862321276186,
    "market": "up"
   }
  ]

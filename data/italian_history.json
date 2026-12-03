@@ -1,14 +1,4 @@
 [
-  "ristorante",
-  "menu",
-  "acqua",
-  "cibo",
-  "pollo",
-  "pane",
-  "burro",
-  "zucchero",
-  "sale",
-  "pepe",
   "libro",
   "penna",
   "telefono",
@@ -498,5 +488,15 @@
   "coltello",
   "pera",
   "panino",
-  "caffè"
+  "caffè",
+  "porta",
+  "fiume",
+  "bosco",
+  "cappello",
+  "scarpa",
+  "arancia",
+  "orologio",
+  "cittadino",
+  "pasto",
+  "tramezzino"
 ]

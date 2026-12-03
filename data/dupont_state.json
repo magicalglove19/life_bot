@@ -1234,7 +1234,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-03T09:00:00+09:00",
+   "last_bar": "2026-12-03T10:00:00+09:00",
    "days": [
     "2026-11-27",
     "2026-11-30",
@@ -1268,7 +1268,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-03T09:00:00+09:00",
+   "last_bar": "2026-12-03T10:00:00+09:00",
    "days": [
     "2026-11-27",
     "2026-11-30",
@@ -1302,7 +1302,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-03T09:00:00+09:00",
+   "last_bar": "2026-12-03T10:00:00+09:00",
    "days": [
     "2026-11-30",
     "2026-12-01",
@@ -1324,20 +1324,22 @@
    "poc": 40486.25,
    "rv_box": 9.29351953903927,
    "signal_close": 45200.0,
-   "entry": null,
-   "entry_time": null,
-   "stop": null,
-   "t1": null,
-   "t2": null,
-   "risk": null,
+   "entry": 45250.0,
+   "entry_time": "2026-12-03T10:00:00+09:00",
+   "stop": 41630.0,
+   "t1": 48870.0,
+   "t2": 56110.0,
+   "risk": 3620.0,
    "half": false,
    "status": "open",
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-03T09:00:00+09:00",
-   "days": [],
-   "fake_checked": 0,
+   "last_bar": "2026-12-03T10:00:00+09:00",
+   "days": [
+    "2026-12-03"
+   ],
+   "fake_checked": 1,
    "fake_warned": false,
    "uni": "top300",
    "market": "up"
@@ -1352,20 +1354,22 @@
    "poc": 66743.75,
    "rv_box": 5.654080682884918,
    "signal_close": 80800.0,
-   "entry": null,
-   "entry_time": null,
-   "stop": null,
-   "t1": null,
-   "t2": null,
-   "risk": null,
+   "entry": 80900.0,
+   "entry_time": "2026-12-03T10:00:00+09:00",
+   "stop": 74428.0,
+   "t1": 87372.0,
+   "t2": 100316.0,
+   "risk": 6472.0,
    "half": false,
    "status": "open",
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-03T09:00:00+09:00",
-   "days": [],
-   "fake_checked": 0,
+   "last_bar": "2026-12-03T10:00:00+09:00",
+   "days": [
+    "2026-12-03"
+   ],
+   "fake_checked": 1,
    "fake_warned": false,
    "uni": "top300",
    "market": "up"
@@ -1663,7 +1667,15 @@
    "~007660|09",
    "~489790|09",
    "~012450|09",
-   "~034220|09"
+   "~034220|09",
+   "~098460|10",
+   "~462870|10",
+   "~002380|10",
+   "~329180|10",
+   "~005490|10",
+   "~078930|10",
+   "~034220|10",
+   "~011790|10"
   ]
  },
  "skipped": [
@@ -3658,6 +3670,86 @@
    "signal_close": 7080.0,
    "poc": 6854.25,
    "rv_box": 1.5099768370060562,
+   "market": "up"
+  },
+  {
+   "code": "098460",
+   "name": "고영",
+   "uni": "top300",
+   "signal_time": "2026-12-03T10:00:00+09:00",
+   "signal_close": 27300.0,
+   "poc": 25005.625,
+   "rv_box": 6.245728303846057,
+   "market": "up"
+  },
+  {
+   "code": "462870",
+   "name": "시프트업",
+   "uni": "top300",
+   "signal_time": "2026-12-03T10:00:00+09:00",
+   "signal_close": 28250.0,
+   "poc": 27223.75,
+   "rv_box": 3.0287464764690415,
+   "market": "up"
+  },
+  {
+   "code": "002380",
+   "name": "KCC",
+   "uni": "top300",
+   "signal_time": "2026-12-03T10:00:00+09:00",
+   "signal_close": 382500.0,
+   "poc": 336600.0,
+   "rv_box": 2.7830351990767457,
+   "market": "up"
+  },
+  {
+   "code": "329180",
+   "name": "HD현대중공업",
+   "uni": "base40",
+   "signal_time": "2026-12-03T10:00:00+09:00",
+   "signal_close": 271000.0,
+   "poc": 261256.25,
+   "rv_box": 2.167302269724087,
+   "market": "up"
+  },
+  {
+   "code": "005490",
+   "name": "POSCO홀딩스",
+   "uni": "base40",
+   "signal_time": "2026-12-03T10:00:00+09:00",
+   "signal_close": 271000.0,
+   "poc": 261525.0,
+   "rv_box": 1.9205764571590744,
+   "market": "up"
+  },
+  {
+   "code": "078930",
+   "name": "GS",
+   "uni": "top300",
+   "signal_time": "2026-12-03T10:00:00+09:00",
+   "signal_close": 81650.0,
+   "poc": 76631.25,
+   "rv_box": 1.858814829602408,
+   "market": "up"
+  },
+  {
+   "code": "034220",
+   "name": "LG디스플레이",
+   "uni": "top300",
+   "signal_time": "2026-12-03T10:00:00+09:00",
+   "signal_close": 7120.0,
+   "poc": 6865.25,
+   "rv_box": 1.8223053801263978,
+   "market": "up"
+  },
+  {
+   "code": "011790",
+   "name": "SKC",
+   "uni": "top300",
+   "signal_time": "2026-12-03T10:00:00+09:00",
+   "signal_close": 74900.0,
+   "poc": 72215.625,
+   "rv_box": 1.6121187104600325,
    "market": "up"
   }
  ]

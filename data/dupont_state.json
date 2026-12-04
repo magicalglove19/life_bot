@@ -1331,11 +1331,11 @@
    "t2": 101308.0,
    "risk": 6536.0,
    "half": false,
-   "status": "open",
-   "r": null,
-   "exit_reason": null,
-   "exit_time": null,
-   "last_bar": "2026-12-04T13:00:00+09:00",
+   "status": "closed",
+   "r": -0.48959608323133413,
+   "exit_reason": "시간청산",
+   "exit_time": "2026-12-04T14:00:00+09:00",
+   "last_bar": "2026-12-04T14:00:00+09:00",
    "days": [
     "2026-11-30",
     "2026-12-01",
@@ -1346,7 +1346,8 @@
    "fake_checked": 3,
    "fake_warned": false,
    "uni": "top300",
-   "market": "down"
+   "market": "down",
+   "exit_price": 78500.0
   },
   {
    "code": "112610",
@@ -1369,7 +1370,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-04T13:00:00+09:00",
+   "last_bar": "2026-12-04T14:00:00+09:00",
    "days": [
     "2026-12-03",
     "2026-12-04"
@@ -1400,7 +1401,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-04T13:00:00+09:00",
+   "last_bar": "2026-12-04T14:00:00+09:00",
    "days": [
     "2026-12-03",
     "2026-12-04"
@@ -1431,7 +1432,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-04T13:00:00+09:00",
+   "last_bar": "2026-12-04T14:00:00+09:00",
    "days": [
     "2026-12-04"
    ],

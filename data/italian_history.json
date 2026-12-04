@@ -1,14 +1,4 @@
 [
-  "libro",
-  "penna",
-  "telefono",
-  "cielo",
-  "sole",
-  "pioggia",
-  "freddo",
-  "caldo",
-  "carta",
-  "cucina",
   "biblioteca",
   "parco",
   "museo",
@@ -498,5 +488,15 @@
   "orologio",
   "cittadino",
   "pasto",
-  "tramezzino"
+  "tramezzino",
+  "ristorante",
+  "treno",
+  "autobus",
+  "bicchiere",
+  "conto",
+  "menù",
+  "prenotare",
+  "cameriere",
+  "ordinare",
+  "caffetteria"
 ]

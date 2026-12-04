@@ -1284,6 +1284,37 @@
    "exit_price": 132300.0
   },
   {
+   "code": "005380",
+   "name": "현대차",
+   "src": "",
+   "signal_time": "2026-12-04T09:00:00+09:00",
+   "max_stop": 0.08,
+   "level": 284000.0,
+   "poc": 279937.5,
+   "rv_box": 4.865892074005207,
+   "signal_close": 285000.0,
+   "entry": 284500.0,
+   "entry_time": "2026-12-04T10:00:00+09:00",
+   "stop": 279937.5,
+   "t1": 289062.5,
+   "t2": 298187.5,
+   "risk": 4562.5,
+   "half": false,
+   "status": "closed",
+   "r": -1.0,
+   "exit_reason": "손절",
+   "exit_time": "2026-12-04T11:00:00+09:00",
+   "last_bar": "2026-12-04T11:00:00+09:00",
+   "days": [
+    "2026-12-04"
+   ],
+   "fake_checked": 2,
+   "fake_warned": true,
+   "uni": "base40",
+   "market": "up",
+   "exit_price": 279937.5
+  },
+  {
    "code": "016360",
    "name": "삼성증권",
    "src": "",
@@ -1304,7 +1335,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-04T10:00:00+09:00",
+   "last_bar": "2026-12-04T11:00:00+09:00",
    "days": [
     "2026-11-30",
     "2026-12-01",
@@ -1338,7 +1369,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-04T10:00:00+09:00",
+   "last_bar": "2026-12-04T11:00:00+09:00",
    "days": [
     "2026-12-03",
     "2026-12-04"
@@ -1369,7 +1400,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-04T10:00:00+09:00",
+   "last_bar": "2026-12-04T11:00:00+09:00",
    "days": [
     "2026-12-03",
     "2026-12-04"
@@ -1377,36 +1408,6 @@
    "fake_checked": 3,
    "fake_warned": false,
    "uni": "top300",
-   "market": "up"
-  },
-  {
-   "code": "005380",
-   "name": "현대차",
-   "src": "",
-   "signal_time": "2026-12-04T09:00:00+09:00",
-   "max_stop": 0.08,
-   "level": 284000.0,
-   "poc": 279937.5,
-   "rv_box": 4.865892074005207,
-   "signal_close": 285000.0,
-   "entry": 284500.0,
-   "entry_time": "2026-12-04T10:00:00+09:00",
-   "stop": 279937.5,
-   "t1": 289062.5,
-   "t2": 298187.5,
-   "risk": 4562.5,
-   "half": false,
-   "status": "open",
-   "r": null,
-   "exit_reason": null,
-   "exit_time": null,
-   "last_bar": "2026-12-04T10:00:00+09:00",
-   "days": [
-    "2026-12-04"
-   ],
-   "fake_checked": 1,
-   "fake_warned": false,
-   "uni": "base40",
    "market": "up"
   },
   {
@@ -1430,12 +1431,12 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-04T10:00:00+09:00",
+   "last_bar": "2026-12-04T11:00:00+09:00",
    "days": [
     "2026-12-04"
    ],
-   "fake_checked": 1,
-   "fake_warned": false,
+   "fake_checked": 2,
+   "fake_warned": true,
    "uni": "top300",
    "market": "up"
   }

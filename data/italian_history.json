@@ -1,14 +1,4 @@
 [
-  "biblioteca",
-  "parco",
-  "museo",
-  "spiaggia",
-  "montagna",
-  "cavallo",
-  "bicicletta",
-  "piscina",
-  "lago",
-  "vino",
   "casa",
   "famiglia",
   "amico",
@@ -498,5 +488,15 @@
   "prenotare",
   "cameriere",
   "ordinare",
-  "caffetteria"
+  "caffetteria",
+  "bagno",
+  "colazione",
+  "pranzo",
+  "cena",
+  "succo",
+  "zucchero",
+  "burro",
+  "uovo",
+  "cereali",
+  "dolce"
 ]

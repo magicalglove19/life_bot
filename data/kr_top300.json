@@ -1,648 +1,660 @@
 {
-  "updated_at": "2026-11-29T05:56:05+09:00",
+  "updated_at": "2026-12-06T06:17:36+09:00",
   "count": 300,
   "tickers": [
     {
       "symbol": "005930.KS",
       "name": "삼성전자",
       "market": "KOSPI",
-      "market_cap": 1043560731528000
+      "market_cap": 1103777401190400
     },
     {
       "symbol": "000660.KS",
       "name": "SK하이닉스",
       "market": "KOSPI",
-      "market_cap": 781719796858000
+      "market_cap": 885619263529000
     },
     {
       "symbol": "005935.KS",
       "name": "삼성전자우",
       "market": "KOSPI",
-      "market_cap": 115942638833500
+      "market_cap": 125169907668000
     },
     {
       "symbol": "402340.KS",
       "name": "SK스퀘어",
       "market": "KOSPI",
-      "market_cap": 90367938630000
+      "market_cap": 104615730414000
     },
     {
       "symbol": "373220.KS",
       "name": "LG에너지솔루션",
       "market": "KOSPI",
-      "market_cap": 73827000000000
-    },
-    {
-      "symbol": "207940.KS",
-      "name": "삼성바이오로직스",
-      "market": "KOSPI",
-      "market_cap": 62400201948000
+      "market_cap": 72657000000000
     },
     {
       "symbol": "009150.KS",
       "name": "삼성전기",
       "market": "KOSPI",
-      "market_cap": 61174137024000
+      "market_cap": 72079416640000
+    },
+    {
+      "symbol": "207940.KS",
+      "name": "삼성바이오로직스",
+      "market": "KOSPI",
+      "market_cap": 63809089614000
     },
     {
       "symbol": "005380.KS",
       "name": "현대차",
       "market": "KOSPI",
-      "market_cap": 54630753102000
-    },
-    {
-      "symbol": "105560.KS",
-      "name": "KB금융",
-      "market": "KOSPI",
-      "market_cap": 51429721430000
-    },
-    {
-      "symbol": "068270.KS",
-      "name": "셀트리온",
-      "market": "KOSPI",
-      "market_cap": 51416615363500
+      "market_cap": 54834219594000
     },
     {
       "symbol": "032830.KS",
       "name": "삼성생명",
       "market": "KOSPI",
-      "market_cap": 47100000000000
+      "market_cap": 54200000000000
+    },
+    {
+      "symbol": "105560.KS",
+      "name": "KB금융",
+      "market": "KOSPI",
+      "market_cap": 52954878686200
+    },
+    {
+      "symbol": "068270.KS",
+      "name": "셀트리온",
+      "market": "KOSPI",
+      "market_cap": 50604163202000
     },
     {
       "symbol": "028260.KS",
       "name": "삼성물산",
       "market": "KOSPI",
-      "market_cap": 41839235898000
+      "market_cap": 46785347118500
     },
     {
       "symbol": "055550.KS",
       "name": "신한지주",
       "market": "KOSPI",
-      "market_cap": 38745711215100
-    },
-    {
-      "symbol": "000270.KS",
-      "name": "기아",
-      "market": "KOSPI",
-      "market_cap": 36972110910600
-    },
-    {
-      "symbol": "006400.KS",
-      "name": "삼성SDI",
-      "market": "KOSPI",
-      "market_cap": 36424659560000
+      "market_cap": 40365902245600
     },
     {
       "symbol": "034730.KS",
       "name": "SK",
       "market": "KOSPI",
-      "market_cap": 34475035276500
+      "market_cap": 40166497462000
+    },
+    {
+      "symbol": "000270.KS",
+      "name": "기아",
+      "market": "KOSPI",
+      "market_cap": 38221432504200
     },
     {
       "symbol": "012450.KS",
       "name": "한화에어로스페이스",
       "market": "KOSPI",
-      "market_cap": 34083408061000
+      "market_cap": 37177212121000
+    },
+    {
+      "symbol": "006400.KS",
+      "name": "삼성SDI",
+      "market": "KOSPI",
+      "market_cap": 36344074030000
     },
     {
       "symbol": "086790.KS",
       "name": "하나금융지주",
       "market": "KOSPI",
-      "market_cap": 31819207123000
-    },
-    {
-      "symbol": "012330.KS",
-      "name": "현대모비스",
-      "market": "KOSPI",
-      "market_cap": 30404268022500
+      "market_cap": 33366441296000
     },
     {
       "symbol": "034020.KS",
       "name": "두산에너빌리티",
       "market": "KOSPI",
-      "market_cap": 28056578194800
+      "market_cap": 31707776727000
+    },
+    {
+      "symbol": "012330.KS",
+      "name": "현대모비스",
+      "market": "KOSPI",
+      "market_cap": 30853370947500
     },
     {
       "symbol": "329180.KS",
       "name": "HD현대중공업",
       "market": "KOSPI",
-      "market_cap": 26187825637500
+      "market_cap": 26607670537500
     },
     {
       "symbol": "035420.KS",
       "name": "NAVER",
       "market": "KOSPI",
-      "market_cap": 25897388572800
-    },
-    {
-      "symbol": "066570.KS",
-      "name": "LG전자",
-      "market": "KOSPI",
-      "market_cap": 23536830191000
+      "market_cap": 25738703593800
     },
     {
       "symbol": "000810.KS",
       "name": "삼성화재",
       "market": "KOSPI",
-      "market_cap": 23395275852000
+      "market_cap": 25002584880000
     },
     {
-      "symbol": "316140.KS",
-      "name": "우리금융지주",
+      "symbol": "066570.KS",
+      "name": "LG전자",
       "market": "KOSPI",
-      "market_cap": 22912277746800
-    },
-    {
-      "symbol": "011200.KS",
-      "name": "HMM",
-      "market": "KOSPI",
-      "market_cap": 21175692426500
-    },
-    {
-      "symbol": "138040.KS",
-      "name": "메리츠금융지주",
-      "market": "KOSPI",
-      "market_cap": 21002082761500
-    },
-    {
-      "symbol": "005490.KS",
-      "name": "POSCO홀딩스",
-      "market": "KOSPI",
-      "market_cap": 20444313966000
-    },
-    {
-      "symbol": "033780.KS",
-      "name": "KT&G",
-      "market": "KOSPI",
-      "market_cap": 18301783392800
+      "market_cap": 24839907295000
     },
     {
       "symbol": "010120.KS",
       "name": "LS ELECTRIC",
       "market": "KOSPI",
-      "market_cap": 18225000000000
+      "market_cap": 23355000000000
     },
     {
-      "symbol": "010130.KS",
-      "name": "고려아연",
+      "symbol": "316140.KS",
+      "name": "우리금융지주",
       "market": "KOSPI",
-      "market_cap": 16927977859000
+      "market_cap": 23206969422000
     },
     {
-      "symbol": "180640.KS",
-      "name": "한진칼",
+      "symbol": "138040.KS",
+      "name": "메리츠금융지주",
       "market": "KOSPI",
-      "market_cap": 16824093300000
+      "market_cap": 22206983127100
     },
     {
-      "symbol": "015760.KS",
-      "name": "한국전력",
+      "symbol": "011200.KS",
+      "name": "HMM",
       "market": "KOSPI",
-      "market_cap": 16723164205850
+      "market_cap": 22024606599500
     },
     {
-      "symbol": "009540.KS",
-      "name": "HD한국조선해양",
+      "symbol": "005490.KS",
+      "name": "POSCO홀딩스",
       "market": "KOSPI",
-      "market_cap": 16313203238000
-    },
-    {
-      "symbol": "096770.KS",
-      "name": "SK이노베이션",
-      "market": "KOSPI",
-      "market_cap": 16229067648000
+      "market_cap": 20642417783500
     },
     {
       "symbol": "298040.KS",
       "name": "효성중공업",
       "market": "KOSPI",
-      "market_cap": 16010248916000
-    },
-    {
-      "symbol": "051910.KS",
-      "name": "LG화학",
-      "market": "KOSPI",
-      "market_cap": 15565611190500
-    },
-    {
-      "symbol": "018260.KS",
-      "name": "삼성에스디에스",
-      "market": "KOSPI",
-      "market_cap": 15552937800000
-    },
-    {
-      "symbol": "003670.KS",
-      "name": "포스코퓨처엠",
-      "market": "KOSPI",
-      "market_cap": 15547799256000
-    },
-    {
-      "symbol": "042700.KS",
-      "name": "한미반도체",
-      "market": "KOSPI",
-      "market_cap": 15316670540000
-    },
-    {
-      "symbol": "086280.KS",
-      "name": "현대글로비스",
-      "market": "KOSPI",
-      "market_cap": 15112500000000
+      "market_cap": 20206295516000
     },
     {
       "symbol": "267260.KS",
       "name": "HD현대일렉트릭",
       "market": "KOSPI",
-      "market_cap": 15067702430000
+      "market_cap": 19032887280000
     },
     {
-      "symbol": "024110.KS",
-      "name": "기업은행",
+      "symbol": "010130.KS",
+      "name": "고려아연",
       "market": "KOSPI",
-      "market_cap": 14840095422090
+      "market_cap": 18681307255000
     },
     {
-      "symbol": "003550.KS",
-      "name": "LG",
+      "symbol": "018260.KS",
+      "name": "삼성에스디에스",
       "market": "KOSPI",
-      "market_cap": 14136452374000
+      "market_cap": 18415916400000
+    },
+    {
+      "symbol": "033780.KS",
+      "name": "KT&G",
+      "market": "KOSPI",
+      "market_cap": 17699682748000
+    },
+    {
+      "symbol": "009540.KS",
+      "name": "HD한국조선해양",
+      "market": "KOSPI",
+      "market_cap": 17162480630000
+    },
+    {
+      "symbol": "015760.KS",
+      "name": "한국전력",
+      "market": "KOSPI",
+      "market_cap": 16370083963500
+    },
+    {
+      "symbol": "042700.KS",
+      "name": "한미반도체",
+      "market": "KOSPI",
+      "market_cap": 16117293020000
+    },
+    {
+      "symbol": "096770.KS",
+      "name": "SK이노베이션",
+      "market": "KOSPI",
+      "market_cap": 16076920138800
+    },
+    {
+      "symbol": "003670.KS",
+      "name": "포스코퓨처엠",
+      "market": "KOSPI",
+      "market_cap": 15876900270000
+    },
+    {
+      "symbol": "051910.KS",
+      "name": "LG화학",
+      "market": "KOSPI",
+      "market_cap": 15600907361000
+    },
+    {
+      "symbol": "086280.KS",
+      "name": "현대글로비스",
+      "market": "KOSPI",
+      "market_cap": 15337500000000
     },
     {
       "symbol": "017670.KS",
       "name": "SK텔레콤",
       "market": "KOSPI",
-      "market_cap": 13961353445000
+      "market_cap": 15078261720600
     },
     {
-      "symbol": "035720.KS",
-      "name": "카카오",
+      "symbol": "024110.KS",
+      "name": "기업은행",
       "market": "KOSPI",
-      "market_cap": 13710865784500
+      "market_cap": 15047426148030
     },
     {
       "symbol": "042660.KS",
       "name": "한화오션",
       "market": "KOSPI",
-      "market_cap": 13604754693600
+      "market_cap": 14937652957500
     },
     {
-      "symbol": "196170.KQ",
-      "name": "알테오젠",
-      "market": "KOSDAQ GLOBAL",
-      "market_cap": 12993470479500
-    },
-    {
-      "symbol": "010140.KS",
-      "name": "삼성중공업",
+      "symbol": "180640.KS",
+      "name": "한진칼",
       "market": "KOSPI",
-      "market_cap": 12839200000000
+      "market_cap": 14921368462500
+    },
+    {
+      "symbol": "003550.KS",
+      "name": "LG",
+      "market": "KOSPI",
+      "market_cap": 14559789985200
     },
     {
       "symbol": "006800.KS",
       "name": "미래에셋증권",
       "market": "KOSPI",
-      "market_cap": 12570937330650
+      "market_cap": 13928489958150
+    },
+    {
+      "symbol": "010140.KS",
+      "name": "삼성중공업",
+      "market": "KOSPI",
+      "market_cap": 13534400000000
+    },
+    {
+      "symbol": "035720.KS",
+      "name": "카카오",
+      "market": "KOSPI",
+      "market_cap": 13489365529500
     },
     {
       "symbol": "028050.KS",
       "name": "삼성E&A",
       "market": "KOSPI",
-      "market_cap": 11446400000000
+      "market_cap": 12975200000000
     },
     {
-      "symbol": "030200.KS",
-      "name": "KT",
-      "market": "KOSPI",
-      "market_cap": 11265369319500
-    },
-    {
-      "symbol": "278470.KS",
-      "name": "에이피알",
-      "market": "KOSPI",
-      "market_cap": 11250165577500
-    },
-    {
-      "symbol": "010950.KS",
-      "name": "S-Oil",
-      "market": "KOSPI",
-      "market_cap": 11247020920800
-    },
-    {
-      "symbol": "003490.KS",
-      "name": "대한항공",
-      "market": "KOSPI",
-      "market_cap": 11065029300450
-    },
-    {
-      "symbol": "323410.KS",
-      "name": "카카오뱅크",
-      "market": "KOSPI",
-      "market_cap": 10711353810650
+      "symbol": "196170.KQ",
+      "name": "알테오젠",
+      "market": "KOSDAQ GLOBAL",
+      "market_cap": 12749625189000
     },
     {
       "symbol": "272210.KS",
       "name": "한화시스템",
       "market": "KOSPI",
-      "market_cap": 10522809967300
+      "market_cap": 11807461812500
+    },
+    {
+      "symbol": "278470.KS",
+      "name": "에이피알",
+      "market": "KOSPI",
+      "market_cap": 11512232662500
+    },
+    {
+      "symbol": "003490.KS",
+      "name": "대한항공",
+      "market": "KOSPI",
+      "market_cap": 11285961665850
+    },
+    {
+      "symbol": "010950.KS",
+      "name": "S-Oil",
+      "market": "KOSPI",
+      "market_cap": 11224504362400
+    },
+    {
+      "symbol": "030200.KS",
+      "name": "KT",
+      "market": "KOSPI",
+      "market_cap": 11177161729750
+    },
+    {
+      "symbol": "323410.KS",
+      "name": "카카오뱅크",
+      "market": "KOSPI",
+      "market_cap": 10806777898050
     },
     {
       "symbol": "005830.KS",
       "name": "DB손해보험",
       "market": "KOSPI",
-      "market_cap": 10519356049400
-    },
-    {
-      "symbol": "307950.KS",
-      "name": "현대오토에버",
-      "market": "KOSPI",
-      "market_cap": 10297705241000
-    },
-    {
-      "symbol": "277810.KQ",
-      "name": "레인보우로보틱스",
-      "market": "KOSDAQ",
-      "market_cap": 10262524882000
+      "market_cap": 10774807410500
     },
     {
       "symbol": "047810.KS",
       "name": "한국항공우주",
       "market": "KOSPI",
-      "market_cap": 10137411128000
+      "market_cap": 10634534173700
     },
     {
-      "symbol": "247540.KQ",
-      "name": "에코프로비엠",
-      "market": "KOSDAQ GLOBAL",
-      "market_cap": 9922064150400
-    },
-    {
-      "symbol": "086520.KQ",
-      "name": "에코프로",
-      "market": "KOSDAQ GLOBAL",
-      "market_cap": 9911659096000
-    },
-    {
-      "symbol": "003230.KS",
-      "name": "삼양식품",
+      "symbol": "307950.KS",
+      "name": "현대오토에버",
       "market": "KOSPI",
-      "market_cap": 9770320455000
-    },
-    {
-      "symbol": "259960.KS",
-      "name": "크래프톤",
-      "market": "KOSPI",
-      "market_cap": 9574096772500
-    },
-    {
-      "symbol": "0126Z0.KS",
-      "name": "삼성에피스홀딩스",
-      "market": "KOSPI",
-      "market_cap": 9555090816000
+      "market_cap": 10338841214000
     },
     {
       "symbol": "267250.KS",
       "name": "HD현대",
       "market": "KOSPI",
-      "market_cap": 9360680572500
+      "market_cap": 10134812805500
     },
     {
       "symbol": "079550.KS",
       "name": "LIG디펜스앤에어로스페이스",
       "market": "KOSPI",
-      "market_cap": 9196000000000
+      "market_cap": 9944000000000
     },
     {
-      "symbol": "005940.KS",
-      "name": "NH투자증권",
-      "market": "KOSPI",
-      "market_cap": 8934787741000
+      "symbol": "277810.KQ",
+      "name": "레인보우로보틱스",
+      "market": "KOSDAQ",
+      "market_cap": 9932727296000
     },
     {
-      "symbol": "443060.KS",
-      "name": "HD현대마린솔루션",
-      "market": "KOSPI",
-      "market_cap": 8509390708000
+      "symbol": "247540.KQ",
+      "name": "에코프로비엠",
+      "market": "KOSDAQ GLOBAL",
+      "market_cap": 9598869878400
     },
     {
-      "symbol": "047050.KS",
-      "name": "포스코인터내셔널",
+      "symbol": "003230.KS",
+      "name": "삼양식품",
       "market": "KOSPI",
-      "market_cap": 8409109266400
+      "market_cap": 9514195419000
     },
     {
-      "symbol": "090430.KS",
-      "name": "아모레퍼시픽",
-      "market": "KOSPI",
-      "market_cap": 8323519605700
-    },
-    {
-      "symbol": "352820.KS",
-      "name": "하이브",
-      "market": "KOSPI",
-      "market_cap": 8125638586000
+      "symbol": "086520.KQ",
+      "name": "에코프로",
+      "market": "KOSDAQ GLOBAL",
+      "market_cap": 9504330640000
     },
     {
       "symbol": "000150.KS",
       "name": "두산",
       "market": "KOSPI",
-      "market_cap": 8072612037000
+      "market_cap": 9368216438000
+    },
+    {
+      "symbol": "0126Z0.KS",
+      "name": "삼성에피스홀딩스",
+      "market": "KOSPI",
+      "market_cap": 9206728130000
+    },
+    {
+      "symbol": "047050.KS",
+      "name": "포스코인터내셔널",
+      "market": "KOSPI",
+      "market_cap": 8989654466800
+    },
+    {
+      "symbol": "005940.KS",
+      "name": "NH투자증권",
+      "market": "KOSPI",
+      "market_cap": 8879406825250
     },
     {
       "symbol": "000720.KS",
       "name": "현대건설",
       "market": "KOSPI",
-      "market_cap": 7973072774000
+      "market_cap": 8852783317500
+    },
+    {
+      "symbol": "259960.KS",
+      "name": "크래프톤",
+      "market": "KOSPI",
+      "market_cap": 8819084865500
     },
     {
       "symbol": "071050.KS",
       "name": "한국금융지주",
       "market": "KOSPI",
-      "market_cap": 7963244256800
+      "market_cap": 8776843740000
     },
     {
-      "symbol": "326030.KS",
-      "name": "SK바이오팜",
+      "symbol": "443060.KS",
+      "name": "HD현대마린솔루션",
       "market": "KOSPI",
-      "market_cap": 7651204525000
-    },
-    {
-      "symbol": "161390.KS",
-      "name": "한국타이어앤테크놀로지",
-      "market": "KOSPI",
-      "market_cap": 7420116633100
-    },
-    {
-      "symbol": "036930.KQ",
-      "name": "주성엔지니어링",
-      "market": "KOSDAQ GLOBAL",
-      "market_cap": 7255702988100
+      "market_cap": 8401790404000
     },
     {
       "symbol": "064400.KS",
       "name": "LG씨엔에스",
       "market": "KOSPI",
-      "market_cap": 6975788256000
+      "market_cap": 8235305580000
     },
     {
-      "symbol": "021240.KS",
-      "name": "코웨이",
+      "symbol": "090430.KS",
+      "name": "아모레퍼시픽",
       "market": "KOSPI",
-      "market_cap": 6949361233200
+      "market_cap": 8224081915400
+    },
+    {
+      "symbol": "352820.KS",
+      "name": "하이브",
+      "market": "KOSPI",
+      "market_cap": 7629909972000
     },
     {
       "symbol": "064350.KS",
       "name": "현대로템",
       "market": "KOSPI",
-      "market_cap": 6788650624600
-    },
-    {
-      "symbol": "016360.KS",
-      "name": "삼성증권",
-      "market": "KOSPI",
-      "market_cap": 6652850000000
-    },
-    {
-      "symbol": "011070.KS",
-      "name": "LG이노텍",
-      "market": "KOSPI",
-      "market_cap": 6507739425000
-    },
-    {
-      "symbol": "078930.KS",
-      "name": "GS",
-      "market": "KOSPI",
-      "market_cap": 6493395100500
-    },
-    {
-      "symbol": "128940.KS",
-      "name": "한미약품",
-      "market": "KOSPI",
-      "market_cap": 6258169103500
-    },
-    {
-      "symbol": "032640.KS",
-      "name": "LG유플러스",
-      "market": "KOSPI",
-      "market_cap": 6213621996480
+      "market_cap": 7563560904900
     },
     {
       "symbol": "000500.KS",
       "name": "가온전선",
       "market": "KOSPI",
-      "market_cap": 6178853452500
+      "market_cap": 7503956964000
     },
     {
-      "symbol": "039490.KS",
-      "name": "키움증권",
+      "symbol": "078930.KS",
+      "name": "GS",
       "market": "KOSPI",
-      "market_cap": 6137425944000
+      "market_cap": 7431639600000
     },
     {
-      "symbol": "000100.KS",
-      "name": "유한양행",
+      "symbol": "011070.KS",
+      "name": "LG이노텍",
       "market": "KOSPI",
-      "market_cap": 6095386666800
+      "market_cap": 7335997170000
+    },
+    {
+      "symbol": "036930.KQ",
+      "name": "주성엔지니어링",
+      "market": "KOSDAQ GLOBAL",
+      "market_cap": 7185981306600
+    },
+    {
+      "symbol": "326030.KS",
+      "name": "SK바이오팜",
+      "market": "KOSPI",
+      "market_cap": 7071686475000
+    },
+    {
+      "symbol": "016360.KS",
+      "name": "삼성증권",
+      "market": "KOSPI",
+      "market_cap": 7018980000000
+    },
+    {
+      "symbol": "021240.KS",
+      "name": "코웨이",
+      "market": "KOSPI",
+      "market_cap": 6984839734800
+    },
+    {
+      "symbol": "161390.KS",
+      "name": "한국타이어앤테크놀로지",
+      "market": "KOSPI",
+      "market_cap": 6924616357100
     },
     {
       "symbol": "006260.KS",
       "name": "LS",
       "market": "KOSPI",
-      "market_cap": 5213520000000
+      "market_cap": 6661200000000
     },
     {
-      "symbol": "005387.KS",
-      "name": "현대차2우B",
+      "symbol": "032640.KS",
+      "name": "LG유플러스",
       "market": "KOSPI",
-      "market_cap": 5073468660700
+      "market_cap": 6256064769680
+    },
+    {
+      "symbol": "128940.KS",
+      "name": "한미약품",
+      "market": "KOSPI",
+      "market_cap": 6070146975000
+    },
+    {
+      "symbol": "039490.KS",
+      "name": "키움증권",
+      "market": "KOSPI",
+      "market_cap": 5835800310000
+    },
+    {
+      "symbol": "000100.KS",
+      "name": "유한양행",
+      "market": "KOSPI",
+      "market_cap": 5683138293200
     },
     {
       "symbol": "007660.KS",
       "name": "이수페타시스",
       "market": "KOSPI",
-      "market_cap": 5006508735800
-    },
-    {
-      "symbol": "029780.KS",
-      "name": "삼성카드",
-      "market": "KOSPI",
-      "market_cap": 4831315754700
-    },
-    {
-      "symbol": "241560.KS",
-      "name": "두산밥캣",
-      "market": "KOSPI",
-      "market_cap": 4682568775250
+      "market_cap": 5637828019200
     },
     {
       "symbol": "009830.KS",
       "name": "한화솔루션",
       "market": "KOSPI",
-      "market_cap": 4655275495200
+      "market_cap": 5262485342400
     },
     {
-      "symbol": "088980.KS",
-      "name": "맥쿼리인프라",
+      "symbol": "005387.KS",
+      "name": "현대차2우B",
       "market": "KOSPI",
-      "market_cap": 4592861912870
+      "market_cap": 5121428526500
     },
     {
-      "symbol": "377300.KS",
-      "name": "카카오페이",
+      "symbol": "029780.KS",
+      "name": "삼성카드",
       "market": "KOSPI",
-      "market_cap": 4547172840000
-    },
-    {
-      "symbol": "271560.KS",
-      "name": "오리온",
-      "market": "KOSPI",
-      "market_cap": 4541857741200
-    },
-    {
-      "symbol": "175330.KS",
-      "name": "JB금융지주",
-      "market": "KOSPI",
-      "market_cap": 4495175958400
-    },
-    {
-      "symbol": "000250.KQ",
-      "name": "삼천당제약",
-      "market": "KOSDAQ",
-      "market_cap": 4473339910400
-    },
-    {
-      "symbol": "108490.KQ",
-      "name": "로보티즈",
-      "market": "KOSDAQ",
-      "market_cap": 4430650456000
+      "market_cap": 4889245200200
     },
     {
       "symbol": "047040.KS",
       "name": "대우건설",
       "market": "KOSPI",
-      "market_cap": 4264993773600
+      "market_cap": 4716968065600
     },
     {
-      "symbol": "028300.KQ",
-      "name": "HLB",
-      "market": "KOSDAQ",
-      "market_cap": 4231660542250
+      "symbol": "088980.KS",
+      "name": "맥쿼리인프라",
+      "market": "KOSPI",
+      "market_cap": 4612018792590
+    },
+    {
+      "symbol": "241560.KS",
+      "name": "두산밥캣",
+      "market": "KOSPI",
+      "market_cap": 4557955890750
+    },
+    {
+      "symbol": "377300.KS",
+      "name": "카카오페이",
+      "market": "KOSPI",
+      "market_cap": 4533639587500
+    },
+    {
+      "symbol": "271560.KS",
+      "name": "오리온",
+      "market": "KOSPI",
+      "market_cap": 4498376074400
     },
     {
       "symbol": "222800.KQ",
       "name": "심텍",
       "market": "KOSDAQ GLOBAL",
-      "market_cap": 4228982542100
+      "market_cap": 4475640037500
     },
     {
-      "symbol": "036570.KS",
-      "name": "NC",
-      "market": "KOSPI",
-      "market_cap": 4061048147000
+      "symbol": "000250.KQ",
+      "name": "삼천당제약",
+      "market": "KOSDAQ",
+      "market_cap": 4445190944000
     },
     {
-      "symbol": "008930.KS",
-      "name": "한미사이언스",
+      "symbol": "175330.KS",
+      "name": "JB금융지주",
       "market": "KOSPI",
-      "market_cap": 3980388210000
+      "market_cap": 4439219411200
+    },
+    {
+      "symbol": "000880.KS",
+      "name": "한화",
+      "market": "KOSPI",
+      "market_cap": 4399634002500
+    },
+    {
+      "symbol": "353200.KS",
+      "name": "대덕전자",
+      "market": "KOSPI",
+      "market_cap": 4121371545000
+    },
+    {
+      "symbol": "062040.KS",
+      "name": "산일전기",
+      "market": "KOSPI",
+      "market_cap": 4106141900000
+    },
+    {
+      "symbol": "001440.KS",
+      "name": "대한전선",
+      "market": "KOSPI",
+      "market_cap": 4106044886200
+    },
+    {
+      "symbol": "012750.KS",
+      "name": "에스원",
+      "market": "KOSPI",
+      "market_cap": 4027912868000
+    },
+    {
+      "symbol": "138930.KS",
+      "name": "BNK금융지주",
+      "market": "KOSPI",
+      "market_cap": 3988916763000
     },
     {
       "symbol": "058470.KQ",
@@ -651,454 +663,436 @@
       "market_cap": 3978258570000
     },
     {
-      "symbol": "012750.KS",
-      "name": "에스원",
+      "symbol": "036570.KS",
+      "name": "NC",
       "market": "KOSPI",
-      "market_cap": 3887315909400
+      "market_cap": 3925320808400
     },
     {
-      "symbol": "000880.KS",
-      "name": "한화",
-      "market": "KOSPI",
-      "market_cap": 3866345032500
-    },
-    {
-      "symbol": "138930.KS",
-      "name": "BNK금융지주",
-      "market": "KOSPI",
-      "market_cap": 3835496887500
+      "symbol": "108490.KQ",
+      "name": "로보티즈",
+      "market": "KOSDAQ",
+      "market_cap": 3895157934000
     },
     {
       "symbol": "267270.KS",
       "name": "HD건설기계",
       "market": "KOSPI",
-      "market_cap": 3809264853600
+      "market_cap": 3894759576000
+    },
+    {
+      "symbol": "028300.KQ",
+      "name": "HLB",
+      "market": "KOSDAQ",
+      "market_cap": 3818490536550
+    },
+    {
+      "symbol": "008930.KS",
+      "name": "한미사이언스",
+      "market": "KOSPI",
+      "market_cap": 3798028457600
     },
     {
       "symbol": "039030.KQ",
       "name": "이오테크닉스",
       "market": "KOSDAQ",
-      "market_cap": 3788261625000
-    },
-    {
-      "symbol": "051900.KS",
-      "name": "LG생활건강",
-      "market": "KOSPI",
-      "market_cap": 3773831796000
-    },
-    {
-      "symbol": "001040.KS",
-      "name": "CJ",
-      "market": "KOSPI",
-      "market_cap": 3772585841400
-    },
-    {
-      "symbol": "004020.KS",
-      "name": "현대제철",
-      "market": "KOSPI",
-      "market_cap": 3609708484250
-    },
-    {
-      "symbol": "353200.KS",
-      "name": "대덕전자",
-      "market": "KOSPI",
-      "market_cap": 3592610447500
+      "market_cap": 3775942075000
     },
     {
       "symbol": "192820.KS",
       "name": "코스맥스",
       "market": "KOSPI",
-      "market_cap": 3558071071500
+      "market_cap": 3751012724500
     },
     {
-      "symbol": "454910.KS",
-      "name": "두산로보틱스",
+      "symbol": "001040.KS",
+      "name": "CJ",
       "market": "KOSPI",
-      "market_cap": 3532688910000
+      "market_cap": 3731738044200
     },
     {
-      "symbol": "001440.KS",
-      "name": "대한전선",
+      "symbol": "051900.KS",
+      "name": "LG생활건강",
       "market": "KOSPI",
-      "market_cap": 3482788430920
-    },
-    {
-      "symbol": "240810.KQ",
-      "name": "원익IPS",
-      "market": "KOSDAQ GLOBAL",
-      "market_cap": 3411331119500
-    },
-    {
-      "symbol": "011790.KS",
-      "name": "SKC",
-      "market": "KOSPI",
-      "market_cap": 3392523583200
-    },
-    {
-      "symbol": "034220.KS",
-      "name": "LG디스플레이",
-      "market": "KOSPI",
-      "market_cap": 3370000000000
-    },
-    {
-      "symbol": "403870.KQ",
-      "name": "HPSP",
-      "market": "KOSDAQ GLOBAL",
-      "market_cap": 3357840000000
+      "market_cap": 3654027612000
     },
     {
       "symbol": "010060.KS",
       "name": "OCI홀딩스",
       "market": "KOSPI",
-      "market_cap": 3337994924000
+      "market_cap": 3631812861600
     },
     {
-      "symbol": "022100.KS",
-      "name": "포스코DX",
+      "symbol": "454910.KS",
+      "name": "두산로보틱스",
       "market": "KOSPI",
-      "market_cap": 3291551882850
+      "market_cap": 3623436882000
     },
     {
-      "symbol": "036460.KS",
-      "name": "한국가스공사",
+      "symbol": "004020.KS",
+      "name": "현대제철",
       "market": "KOSPI",
-      "market_cap": 3281727150000
-    },
-    {
-      "symbol": "005385.KS",
-      "name": "현대차우",
-      "market": "KOSPI",
-      "market_cap": 3249994965100
+      "market_cap": 3583019327250
     },
     {
       "symbol": "018880.KS",
       "name": "한온시스템",
       "market": "KOSPI",
-      "market_cap": 3227560470590
+      "market_cap": 3571354670160
     },
     {
-      "symbol": "302440.KS",
-      "name": "SK바이오사이언스",
-      "market": "KOSPI",
-      "market_cap": 3185336051800
+      "symbol": "240810.KQ",
+      "name": "원익IPS",
+      "market": "KOSDAQ GLOBAL",
+      "market_cap": 3534040872000
     },
     {
-      "symbol": "062040.KS",
-      "name": "산일전기",
+      "symbol": "011790.KS",
+      "name": "SKC",
       "market": "KOSPI",
-      "market_cap": 3165406405000
+      "market_cap": 3506599668600
+    },
+    {
+      "symbol": "022100.KS",
+      "name": "포스코DX",
+      "market": "KOSPI",
+      "market_cap": 3466391821200
+    },
+    {
+      "symbol": "403870.KQ",
+      "name": "HPSP",
+      "market": "KOSDAQ GLOBAL",
+      "market_cap": 3411335000000
+    },
+    {
+      "symbol": "034220.KS",
+      "name": "LG디스플레이",
+      "market": "KOSPI",
+      "market_cap": 3360000000000
     },
     {
       "symbol": "088350.KS",
       "name": "한화생명",
       "market": "KOSPI",
-      "market_cap": 3161449200000
-    },
-    {
-      "symbol": "111770.KS",
-      "name": "영원무역",
-      "market": "KOSPI",
-      "market_cap": 3110665053600
-    },
-    {
-      "symbol": "000990.KS",
-      "name": "DB하이텍",
-      "market": "KOSPI",
-      "market_cap": 3071423912800
-    },
-    {
-      "symbol": "161890.KS",
-      "name": "한국콜마",
-      "market": "KOSPI",
-      "market_cap": 3052136456100
+      "market_cap": 3317784600000
     },
     {
       "symbol": "009420.KS",
       "name": "한올바이오파마",
       "market": "KOSPI",
-      "market_cap": 3024732940200
+      "market_cap": 3265039875000
     },
     {
-      "symbol": "002380.KS",
-      "name": "KCC",
+      "symbol": "000990.KS",
+      "name": "DB하이텍",
       "market": "KOSPI",
-      "market_cap": 3024699392000
+      "market_cap": 3262844100000
     },
     {
-      "symbol": "066970.KS",
-      "name": "엘앤에프",
+      "symbol": "161890.KS",
+      "name": "한국콜마",
       "market": "KOSPI",
-      "market_cap": 2998691375900
+      "market_cap": 3259861133700
     },
     {
-      "symbol": "035250.KS",
-      "name": "강원랜드",
+      "symbol": "036460.KS",
+      "name": "한국가스공사",
       "market": "KOSPI",
-      "market_cap": 2990888190000
+      "market_cap": 3254033250000
     },
     {
-      "symbol": "001450.KS",
-      "name": "현대해상",
+      "symbol": "005385.KS",
+      "name": "현대차우",
       "market": "KOSPI",
-      "market_cap": 2906965325000
-    },
-    {
-      "symbol": "214450.KQ",
-      "name": "파마리서치",
-      "market": "KOSDAQ GLOBAL",
-      "market_cap": 2893516968000
-    },
-    {
-      "symbol": "031980.KQ",
-      "name": "피에스케이홀딩스",
-      "market": "KOSDAQ",
-      "market_cap": 2878579732500
-    },
-    {
-      "symbol": "097950.KS",
-      "name": "CJ제일제당",
-      "market": "KOSPI",
-      "market_cap": 2827176130800
-    },
-    {
-      "symbol": "310210.KQ",
-      "name": "보로노이",
-      "market": "KOSDAQ",
-      "market_cap": 2820409294500
-    },
-    {
-      "symbol": "095340.KQ",
-      "name": "ISC",
-      "market": "KOSDAQ",
-      "market_cap": 2660230779000
-    },
-    {
-      "symbol": "028670.KS",
-      "name": "팬오션",
-      "market": "KOSPI",
-      "market_cap": 2635427694160
-    },
-    {
-      "symbol": "031210.KS",
-      "name": "서울보증보험",
-      "market": "KOSPI",
-      "market_cap": 2625292084800
-    },
-    {
-      "symbol": "251270.KS",
-      "name": "넷마블",
-      "market": "KOSPI",
-      "market_cap": 2623252248750
-    },
-    {
-      "symbol": "298380.KQ",
-      "name": "에이비엘바이오",
-      "market": "KOSDAQ GLOBAL",
-      "market_cap": 2617413895250
-    },
-    {
-      "symbol": "457190.KS",
-      "name": "이수스페셜티케미컬",
-      "market": "KOSPI",
-      "market_cap": 2601844879200
-    },
-    {
-      "symbol": "026960.KS",
-      "name": "동서",
-      "market": "KOSPI",
-      "market_cap": 2592200000000
-    },
-    {
-      "symbol": "145020.KQ",
-      "name": "휴젤",
-      "market": "KOSDAQ",
-      "market_cap": 2559078743500
-    },
-    {
-      "symbol": "103590.KS",
-      "name": "일진전기",
-      "market": "KOSPI",
-      "market_cap": 2555936904000
-    },
-    {
-      "symbol": "141080.KQ",
-      "name": "리가켐바이오",
-      "market": "KOSDAQ GLOBAL",
-      "market_cap": 2547900534400
-    },
-    {
-      "symbol": "052690.KS",
-      "name": "한전기술",
-      "market": "KOSPI",
-      "market_cap": 2503410000000
-    },
-    {
-      "symbol": "004170.KS",
-      "name": "신세계",
-      "market": "KOSPI",
-      "market_cap": 2493527784000
-    },
-    {
-      "symbol": "226950.KQ",
-      "name": "올릭스",
-      "market": "KOSDAQ GLOBAL",
-      "market_cap": 2468197178200
-    },
-    {
-      "symbol": "139130.KS",
-      "name": "iM금융지주",
-      "market": "KOSPI",
-      "market_cap": 2432461946880
+      "market_cap": 3243143254000
     },
     {
       "symbol": "085620.KS",
       "name": "미래에셋생명",
       "market": "KOSPI",
-      "market_cap": 2385927000000
+      "market_cap": 3217284000000
     },
     {
-      "symbol": "011780.KS",
-      "name": "금호석유화학",
+      "symbol": "002380.KS",
+      "name": "KCC",
       "market": "KOSPI",
-      "market_cap": 2359895305900
+      "market_cap": 3200853760000
     },
     {
-      "symbol": "319660.KQ",
-      "name": "피에스케이",
+      "symbol": "111770.KS",
+      "name": "영원무역",
+      "market": "KOSPI",
+      "market_cap": 3066353585600
+    },
+    {
+      "symbol": "031980.KQ",
+      "name": "피에스케이홀딩스",
       "market": "KOSDAQ",
-      "market_cap": 2357890519600
+      "market_cap": 3035985216000
     },
     {
-      "symbol": "282330.KS",
-      "name": "BGF리테일",
+      "symbol": "001450.KS",
+      "name": "현대해상",
       "market": "KOSPI",
-      "market_cap": 2331598919400
+      "market_cap": 3034837700000
     },
     {
-      "symbol": "383220.KS",
-      "name": "F&F",
+      "symbol": "103590.KS",
+      "name": "일진전기",
       "market": "KOSPI",
-      "market_cap": 2313747330000
+      "market_cap": 3028022265000
+    },
+    {
+      "symbol": "302440.KS",
+      "name": "SK바이오사이언스",
+      "market": "KOSPI",
+      "market_cap": 2957812048100
+    },
+    {
+      "symbol": "052690.KS",
+      "name": "한전기술",
+      "market": "KOSPI",
+      "market_cap": 2908542000000
+    },
+    {
+      "symbol": "035250.KS",
+      "name": "강원랜드",
+      "market": "KOSPI",
+      "market_cap": 2843269245000
+    },
+    {
+      "symbol": "097950.KS",
+      "name": "CJ제일제당",
+      "market": "KOSPI",
+      "market_cap": 2837714061000
+    },
+    {
+      "symbol": "066970.KS",
+      "name": "엘앤에프",
+      "market": "KOSPI",
+      "market_cap": 2823733805800
+    },
+    {
+      "symbol": "028670.KS",
+      "name": "팬오션",
+      "market": "KOSPI",
+      "market_cap": 2811835633120
+    },
+    {
+      "symbol": "310210.KQ",
+      "name": "보로노이",
+      "market": "KOSDAQ",
+      "market_cap": 2801792731500
     },
     {
       "symbol": "006360.KS",
       "name": "GS건설",
       "market": "KOSPI",
-      "market_cap": 2302142081000
+      "market_cap": 2661584339000
     },
     {
-      "symbol": "041510.KQ",
-      "name": "에스엠",
+      "symbol": "214450.KQ",
+      "name": "파마리서치",
       "market": "KOSDAQ GLOBAL",
-      "market_cap": 2300916345000
+      "market_cap": 2644165416000
+    },
+    {
+      "symbol": "031210.KS",
+      "name": "서울보증보험",
+      "market": "KOSPI",
+      "market_cap": 2618309925000
+    },
+    {
+      "symbol": "095340.KQ",
+      "name": "ISC",
+      "market": "KOSDAQ",
+      "market_cap": 2583921370200
+    },
+    {
+      "symbol": "026960.KS",
+      "name": "동서",
+      "market": "KOSPI",
+      "market_cap": 2577245000000
+    },
+    {
+      "symbol": "139130.KS",
+      "name": "iM금융지주",
+      "market": "KOSPI",
+      "market_cap": 2559152673280
+    },
+    {
+      "symbol": "319660.KQ",
+      "name": "피에스케이",
+      "market": "KOSDAQ",
+      "market_cap": 2511414103800
+    },
+    {
+      "symbol": "226950.KQ",
+      "name": "올릭스",
+      "market": "KOSDAQ GLOBAL",
+      "market_cap": 2509371922600
+    },
+    {
+      "symbol": "251270.KS",
+      "name": "넷마블",
+      "market": "KOSPI",
+      "market_cap": 2493106400750
+    },
+    {
+      "symbol": "298380.KQ",
+      "name": "에이비엘바이오",
+      "market": "KOSDAQ GLOBAL",
+      "market_cap": 2480244610900
     },
     {
       "symbol": "017800.KS",
       "name": "현대엘리베이터",
       "market": "KOSPI",
-      "market_cap": 2298797893600
+      "market_cap": 2470841685000
     },
     {
-      "symbol": "087010.KQ",
-      "name": "펩트론",
+      "symbol": "004170.KS",
+      "name": "신세계",
+      "market": "KOSPI",
+      "market_cap": 2408521155000
+    },
+    {
+      "symbol": "145020.KQ",
+      "name": "휴젤",
       "market": "KOSDAQ",
-      "market_cap": 2282768565000
+      "market_cap": 2373408113900
+    },
+    {
+      "symbol": "383220.KS",
+      "name": "F&F",
+      "market": "KOSPI",
+      "market_cap": 2367377235000
     },
     {
       "symbol": "007340.KS",
       "name": "DN오토모티브",
       "market": "KOSPI",
-      "market_cap": 2258519389000
+      "market_cap": 2366764489250
     },
     {
-      "symbol": "020150.KS",
-      "name": "롯데에너지머티리얼즈",
-      "market": "KOSPI",
-      "market_cap": 2225532177500
-    },
-    {
-      "symbol": "030530.KQ",
-      "name": "원익홀딩스",
-      "market": "KOSDAQ",
-      "market_cap": 2220591953750
-    },
-    {
-      "symbol": "023530.KS",
-      "name": "롯데쇼핑",
-      "market": "KOSPI",
-      "market_cap": 2203694014500
-    },
-    {
-      "symbol": "002790.KS",
-      "name": "아모레퍼시픽홀딩스",
-      "market": "KOSPI",
-      "market_cap": 2190526857000
-    },
-    {
-      "symbol": "010170.KQ",
-      "name": "대한광통신",
-      "market": "KOSDAQ",
-      "market_cap": 2188460664500
-    },
-    {
-      "symbol": "319400.KQ",
-      "name": "현대무벡스",
-      "market": "KOSDAQ",
-      "market_cap": 2167377718940
-    },
-    {
-      "symbol": "004990.KS",
-      "name": "롯데지주",
-      "market": "KOSPI",
-      "market_cap": 2162703939200
-    },
-    {
-      "symbol": "178320.KQ",
-      "name": "서진시스템",
-      "market": "KOSDAQ",
-      "market_cap": 2141109230400
-    },
-    {
-      "symbol": "089860.KS",
-      "name": "롯데렌탈",
-      "market": "KOSPI",
-      "market_cap": 2131361075600
-    },
-    {
-      "symbol": "004370.KS",
-      "name": "농심",
-      "market": "KOSPI",
-      "market_cap": 2110676774000
-    },
-    {
-      "symbol": "279570.KS",
-      "name": "케이뱅크",
-      "market": "KOSPI",
-      "market_cap": 2105557833690
-    },
-    {
-      "symbol": "001720.KS",
-      "name": "신영증권",
-      "market": "KOSPI",
-      "market_cap": 2101032000000
-    },
-    {
-      "symbol": "140410.KQ",
-      "name": "메지온",
-      "market": "KOSDAQ",
-      "market_cap": 2090320771000
-    },
-    {
-      "symbol": "357780.KQ",
-      "name": "솔브레인",
+      "symbol": "141080.KQ",
+      "name": "리가켐바이오",
       "market": "KOSDAQ GLOBAL",
-      "market_cap": 2072987839000
+      "market_cap": 2355326656800
     },
     {
       "symbol": "004800.KS",
       "name": "효성",
       "market": "KOSPI",
-      "market_cap": 2072462386600
+      "market_cap": 2331938695100
+    },
+    {
+      "symbol": "011780.KS",
+      "name": "금호석유화학",
+      "market": "KOSPI",
+      "market_cap": 2329991669500
+    },
+    {
+      "symbol": "282330.KS",
+      "name": "BGF리테일",
+      "market": "KOSPI",
+      "market_cap": 2274562029600
+    },
+    {
+      "symbol": "457190.KS",
+      "name": "이수스페셜티케미컬",
+      "market": "KOSPI",
+      "market_cap": 2269437287200
+    },
+    {
+      "symbol": "020150.KS",
+      "name": "롯데에너지머티리얼즈",
+      "market": "KOSPI",
+      "market_cap": 2251714909000
+    },
+    {
+      "symbol": "004990.KS",
+      "name": "롯데지주",
+      "market": "KOSPI",
+      "market_cap": 2222502204800
+    },
+    {
+      "symbol": "002790.KS",
+      "name": "아모레퍼시픽홀딩스",
+      "market": "KOSPI",
+      "market_cap": 2213464311000
+    },
+    {
+      "symbol": "023530.KS",
+      "name": "롯데쇼핑",
+      "market": "KOSPI",
+      "market_cap": 2200865139000
+    },
+    {
+      "symbol": "010170.KQ",
+      "name": "대한광통신",
+      "market": "KOSDAQ",
+      "market_cap": 2193902662600
+    },
+    {
+      "symbol": "489790.KS",
+      "name": "한화비전",
+      "market": "KOSPI",
+      "market_cap": 2168476350500
+    },
+    {
+      "symbol": "082740.KS",
+      "name": "한화엔진",
+      "market": "KOSPI",
+      "market_cap": 2165453334900
+    },
+    {
+      "symbol": "030530.KQ",
+      "name": "원익홀딩스",
+      "market": "KOSDAQ",
+      "market_cap": 2154939669900
+    },
+    {
+      "symbol": "004370.KS",
+      "name": "농심",
+      "market": "KOSPI",
+      "market_cap": 2150213947000
+    },
+    {
+      "symbol": "041510.KQ",
+      "name": "에스엠",
+      "market": "KOSDAQ GLOBAL",
+      "market_cap": 2136074577000
+    },
+    {
+      "symbol": "089860.KS",
+      "name": "롯데렌탈",
+      "market": "KOSPI",
+      "market_cap": 2113206381600
+    },
+    {
+      "symbol": "087010.KQ",
+      "name": "펩트론",
+      "market": "KOSDAQ",
+      "market_cap": 2105556705000
+    },
+    {
+      "symbol": "450080.KS",
+      "name": "에코프로머티",
+      "market": "KOSPI",
+      "market_cap": 2089009165000
+    },
+    {
+      "symbol": "001720.KS",
+      "name": "신영증권",
+      "market": "KOSPI",
+      "market_cap": 2082948000000
+    },
+    {
+      "symbol": "279570.KS",
+      "name": "케이뱅크",
+      "market": "KOSPI",
+      "market_cap": 2077159173120
     },
     {
       "symbol": "003690.KS",
@@ -1107,82 +1101,76 @@
       "market_cap": 2071170483320
     },
     {
+      "symbol": "181710.KS",
+      "name": "NHN",
+      "market": "KOSPI",
+      "market_cap": 2056122174000
+    },
+    {
       "symbol": "014680.KS",
       "name": "한솔케미칼",
       "market": "KOSPI",
-      "market_cap": 2070296104800
+      "market_cap": 2054105050800
+    },
+    {
+      "symbol": "319400.KQ",
+      "name": "현대무벡스",
+      "market": "KOSDAQ",
+      "market_cap": 2035953992920
+    },
+    {
+      "symbol": "281820.KS",
+      "name": "케이씨텍",
+      "market": "KOSPI",
+      "market_cap": 1981845966100
     },
     {
       "symbol": "058610.KQ",
       "name": "에스피지",
       "market": "KOSDAQ",
-      "market_cap": 2055841272000
-    },
-    {
-      "symbol": "018670.KS",
-      "name": "SK가스",
-      "market": "KOSPI",
-      "market_cap": 2039233680000
-    },
-    {
-      "symbol": "082740.KS",
-      "name": "한화엔진",
-      "market": "KOSPI",
-      "market_cap": 2002731408000
-    },
-    {
-      "symbol": "005440.KS",
-      "name": "현대지에프홀딩스",
-      "market": "KOSPI",
-      "market_cap": 1997195497110
-    },
-    {
-      "symbol": "030000.KS",
-      "name": "제일기획",
-      "market": "KOSPI",
-      "market_cap": 1995190882500
-    },
-    {
-      "symbol": "257720.KQ",
-      "name": "실리콘투",
-      "market": "KOSDAQ",
-      "market_cap": 1990239248200
-    },
-    {
-      "symbol": "009970.KS",
-      "name": "영원무역홀딩스",
-      "market": "KOSPI",
-      "market_cap": 1979427426900
-    },
-    {
-      "symbol": "450080.KS",
-      "name": "에코프로머티",
-      "market": "KOSPI",
-      "market_cap": 1975706973000
-    },
-    {
-      "symbol": "064760.KQ",
-      "name": "티씨케이",
-      "market": "KOSDAQ GLOBAL",
-      "market_cap": 1965341332800
-    },
-    {
-      "symbol": "181710.KS",
-      "name": "NHN",
-      "market": "KOSPI",
-      "market_cap": 1955902382500
+      "market_cap": 1976002776000
     },
     {
       "symbol": "437730.KQ",
       "name": "삼현",
       "market": "KOSDAQ",
-      "market_cap": 1955891492500
+      "market_cap": 1972055885000
     },
     {
-      "symbol": "011170.KS",
-      "name": "롯데케미칼",
+      "symbol": "263750.KQ",
+      "name": "펄어비스",
+      "market": "KOSDAQ",
+      "market_cap": 1967014383000
+    },
+    {
+      "symbol": "064760.KQ",
+      "name": "티씨케이",
+      "market": "KOSDAQ GLOBAL",
+      "market_cap": 1953043975200
+    },
+    {
+      "symbol": "018670.KS",
+      "name": "SK가스",
       "market": "KOSPI",
-      "market_cap": 1942004022600
+      "market_cap": 1951175862000
+    },
+    {
+      "symbol": "009970.KS",
+      "name": "영원무역홀딩스",
+      "market": "KOSPI",
+      "market_cap": 1945151627300
+    },
+    {
+      "symbol": "030000.KS",
+      "name": "제일기획",
+      "market": "KOSPI",
+      "market_cap": 1943538732750
+    },
+    {
+      "symbol": "357780.KQ",
+      "name": "솔브레인",
+      "market": "KOSDAQ GLOBAL",
+      "market_cap": 1940752217000
     },
     {
       "symbol": "347850.KQ",
@@ -1191,328 +1179,304 @@
       "market_cap": 1938739366350
     },
     {
-      "symbol": "053800.KQ",
-      "name": "안랩",
+      "symbol": "257720.KQ",
+      "name": "실리콘투",
       "market": "KOSDAQ",
-      "market_cap": 1930448791000
+      "market_cap": 1934499434000
     },
     {
-      "symbol": "263750.KQ",
-      "name": "펄어비스",
+      "symbol": "140410.KQ",
+      "name": "메지온",
       "market": "KOSDAQ",
-      "market_cap": 1916739255000
+      "market_cap": 1932851998000
     },
     {
-      "symbol": "068760.KQ",
-      "name": "셀트리온제약",
+      "symbol": "178320.KQ",
+      "name": "서진시스템",
       "market": "KOSDAQ",
-      "market_cap": 1913740509200
-    },
-    {
-      "symbol": "069960.KS",
-      "name": "현대백화점",
-      "market": "KOSPI",
-      "market_cap": 1826548046400
-    },
-    {
-      "symbol": "237690.KQ",
-      "name": "에스티팜",
-      "market": "KOSDAQ GLOBAL",
-      "market_cap": 1824618161200
-    },
-    {
-      "symbol": "043260.KQ",
-      "name": "성호전자",
-      "market": "KOSDAQ",
-      "market_cap": 1822162129200
-    },
-    {
-      "symbol": "005850.KS",
-      "name": "에스엘",
-      "market": "KOSPI",
-      "market_cap": 1820781984000
-    },
-    {
-      "symbol": "007810.KS",
-      "name": "코리아써키트",
-      "market": "KOSPI",
-      "market_cap": 1820280858000
-    },
-    {
-      "symbol": "489790.KS",
-      "name": "한화비전",
-      "market": "KOSPI",
-      "market_cap": 1817582040000
-    },
-    {
-      "symbol": "000240.KS",
-      "name": "한국앤컴퍼니",
-      "market": "KOSPI",
-      "market_cap": 1810415026800
-    },
-    {
-      "symbol": "131290.KQ",
-      "name": "티에스이",
-      "market": "KOSDAQ",
-      "market_cap": 1803012927000
-    },
-    {
-      "symbol": "007070.KS",
-      "name": "GS리테일",
-      "market": "KOSPI",
-      "market_cap": 1797559422500
-    },
-    {
-      "symbol": "080220.KQ",
-      "name": "제주반도체",
-      "market": "KOSDAQ",
-      "market_cap": 1791027316000
-    },
-    {
-      "symbol": "035900.KQ",
-      "name": "JYP Ent.",
-      "market": "KOSDAQ GLOBAL",
-      "market_cap": 1780177849200
-    },
-    {
-      "symbol": "005290.KQ",
-      "name": "동진쎄미켐",
-      "market": "KOSDAQ",
-      "market_cap": 1766114865900
-    },
-    {
-      "symbol": "218410.KQ",
-      "name": "RFHIC",
-      "market": "KOSDAQ",
-      "market_cap": 1759436458000
-    },
-    {
-      "symbol": "139480.KS",
-      "name": "이마트",
-      "market": "KOSPI",
-      "market_cap": 1756215630000
-    },
-    {
-      "symbol": "375500.KS",
-      "name": "DL이앤씨",
-      "market": "KOSPI",
-      "market_cap": 1754755803050
-    },
-    {
-      "symbol": "081660.KS",
-      "name": "미스토홀딩스",
-      "market": "KOSPI",
-      "market_cap": 1749376128000
-    },
-    {
-      "symbol": "084370.KQ",
-      "name": "유진테크",
-      "market": "KOSDAQ",
-      "market_cap": 1739327587800
-    },
-    {
-      "symbol": "112610.KS",
-      "name": "씨에스윈드",
-      "market": "KOSPI",
-      "market_cap": 1710050391650
-    },
-    {
-      "symbol": "483650.KS",
-      "name": "달바글로벌",
-      "market": "KOSPI",
-      "market_cap": 1705190440000
-    },
-    {
-      "symbol": "204320.KS",
-      "name": "HL만도",
-      "market": "KOSPI",
-      "market_cap": 1681064896000
-    },
-    {
-      "symbol": "020560.KS",
-      "name": "아시아나항공",
-      "market": "KOSPI",
-      "market_cap": 1672644573320
-    },
-    {
-      "symbol": "095610.KQ",
-      "name": "테스",
-      "market": "KOSDAQ GLOBAL",
-      "market_cap": 1661088000000
+      "market_cap": 1924449367800
     },
     {
       "symbol": "336260.KS",
       "name": "두산퓨얼셀",
       "market": "KOSPI",
-      "market_cap": 1643892522600
+      "market_cap": 1922240858100
     },
     {
-      "symbol": "281820.KS",
-      "name": "케이씨텍",
+      "symbol": "005850.KS",
+      "name": "에스엘",
       "market": "KOSPI",
-      "market_cap": 1639329130800
+      "market_cap": 1899744468000
+    },
+    {
+      "symbol": "000240.KS",
+      "name": "한국앤컴퍼니",
+      "market": "KOSPI",
+      "market_cap": 1891109980800
+    },
+    {
+      "symbol": "011170.KS",
+      "name": "롯데케미칼",
+      "market": "KOSPI",
+      "market_cap": 1884257206950
+    },
+    {
+      "symbol": "005440.KS",
+      "name": "현대지에프홀딩스",
+      "market": "KOSPI",
+      "market_cap": 1861946036040
+    },
+    {
+      "symbol": "053800.KQ",
+      "name": "안랩",
+      "market": "KOSDAQ",
+      "market_cap": 1851450598400
+    },
+    {
+      "symbol": "080220.KQ",
+      "name": "제주반도체",
+      "market": "KOSDAQ",
+      "market_cap": 1832358715600
+    },
+    {
+      "symbol": "131290.KQ",
+      "name": "티에스이",
+      "market": "KOSDAQ",
+      "market_cap": 1815180498900
+    },
+    {
+      "symbol": "084370.KQ",
+      "name": "유진테크",
+      "market": "KOSDAQ",
+      "market_cap": 1814950526400
+    },
+    {
+      "symbol": "112610.KS",
+      "name": "씨에스윈드",
+      "market": "KOSPI",
+      "market_cap": 1813370329000
+    },
+    {
+      "symbol": "095610.KQ",
+      "name": "테스",
+      "market": "KOSDAQ GLOBAL",
+      "market_cap": 1802416000000
+    },
+    {
+      "symbol": "005290.KQ",
+      "name": "동진쎄미켐",
+      "market": "KOSDAQ",
+      "market_cap": 1799245447800
+    },
+    {
+      "symbol": "068760.KQ",
+      "name": "셀트리온제약",
+      "market": "KOSDAQ",
+      "market_cap": 1796074329400
+    },
+    {
+      "symbol": "375500.KS",
+      "name": "DL이앤씨",
+      "market": "KOSPI",
+      "market_cap": 1793449426050
+    },
+    {
+      "symbol": "139480.KS",
+      "name": "이마트",
+      "market": "KOSPI",
+      "market_cap": 1764321240600
+    },
+    {
+      "symbol": "081660.KS",
+      "name": "미스토홀딩스",
+      "market": "KOSPI",
+      "market_cap": 1752030720000
+    },
+    {
+      "symbol": "007070.KS",
+      "name": "GS리테일",
+      "market": "KOSPI",
+      "market_cap": 1747394973500
+    },
+    {
+      "symbol": "218410.KQ",
+      "name": "RFHIC",
+      "market": "KOSDAQ",
+      "market_cap": 1743489904000
+    },
+    {
+      "symbol": "204320.KS",
+      "name": "HL만도",
+      "market": "KOSPI",
+      "market_cap": 1737413440000
+    },
+    {
+      "symbol": "069960.KS",
+      "name": "현대백화점",
+      "market": "KOSPI",
+      "market_cap": 1734328347600
     },
     {
       "symbol": "098460.KQ",
       "name": "고영",
       "market": "KOSDAQ",
-      "market_cap": 1626670480050
+      "market_cap": 1722156378250
     },
     {
-      "symbol": "462870.KS",
-      "name": "시프트업",
+      "symbol": "007810.KS",
+      "name": "코리아써키트",
       "market": "KOSPI",
-      "market_cap": 1618339069500
+      "market_cap": 1714757330000
     },
     {
-      "symbol": "214370.KQ",
-      "name": "케어젠",
-      "market": "KOSDAQ",
-      "market_cap": 1614135750000
-    },
-    {
-      "symbol": "000120.KS",
-      "name": "CJ대한통운",
+      "symbol": "483650.KS",
+      "name": "달바글로벌",
       "market": "KOSPI",
-      "market_cap": 1585457908000
+      "market_cap": 1703936623500
     },
     {
-      "symbol": "323280.KQ",
-      "name": "태성",
-      "market": "KOSDAQ",
-      "market_cap": 1575759768000
-    },
-    {
-      "symbol": "051600.KS",
-      "name": "한전KPS",
+      "symbol": "020560.KS",
+      "name": "아시아나항공",
       "market": "KOSPI",
-      "market_cap": 1559250000000
+      "market_cap": 1699423365750
     },
     {
-      "symbol": "950260.KQ",
-      "name": "인제니아테라퓨틱스(Reg.S)",
-      "market": "KOSDAQ",
-      "market_cap": 1545143968750
-    },
-    {
-      "symbol": "008770.KS",
-      "name": "호텔신라",
-      "market": "KOSPI",
-      "market_cap": 1532639125050
-    },
-    {
-      "symbol": "006280.KS",
-      "name": "녹십자",
-      "market": "KOSPI",
-      "market_cap": 1532105131800
-    },
-    {
-      "symbol": "294870.KS",
-      "name": "IPARK현대산업개발",
-      "market": "KOSPI",
-      "market_cap": 1529050056000
-    },
-    {
-      "symbol": "032820.KQ",
-      "name": "우리기술",
-      "market": "KOSDAQ",
-      "market_cap": 1508409662760
-    },
-    {
-      "symbol": "067310.KQ",
-      "name": "하나마이크론",
-      "market": "KOSDAQ",
-      "market_cap": 1506018182850
-    },
-    {
-      "symbol": "395400.KS",
-      "name": "SK리츠",
-      "market": "KOSPI",
-      "market_cap": 1503583011900
-    },
-    {
-      "symbol": "214150.KQ",
-      "name": "클래시스",
+      "symbol": "035900.KQ",
+      "name": "JYP Ent.",
       "market": "KOSDAQ GLOBAL",
-      "market_cap": 1487373025200
-    },
-    {
-      "symbol": "078600.KQ",
-      "name": "대주전자재료",
-      "market": "KOSDAQ",
-      "market_cap": 1473048144400
-    },
-    {
-      "symbol": "439260.KS",
-      "name": "대한조선",
-      "market": "KOSPI",
-      "market_cap": 1460702795500
-    },
-    {
-      "symbol": "073240.KS",
-      "name": "금호타이어",
-      "market": "KOSPI",
-      "market_cap": 1447791846480
+      "market_cap": 1694899868400
     },
     {
       "symbol": "440110.KQ",
       "name": "파두",
       "market": "KOSDAQ",
-      "market_cap": 1440870276250
+      "market_cap": 1674629995650
     },
     {
-      "symbol": "290650.KQ",
-      "name": "엘앤씨바이오",
-      "market": "KOSDAQ",
-      "market_cap": 1439073806400
+      "symbol": "237690.KQ",
+      "name": "에스티팜",
+      "market": "KOSDAQ GLOBAL",
+      "market_cap": 1640903746800
     },
     {
-      "symbol": "023590.KS",
-      "name": "다우기술",
+      "symbol": "000120.KS",
+      "name": "CJ대한통운",
       "market": "KOSPI",
-      "market_cap": 1437138758400
+      "market_cap": 1631082596000
     },
     {
-      "symbol": "039200.KQ",
-      "name": "오스코텍",
+      "symbol": "294870.KS",
+      "name": "IPARK현대산업개발",
+      "market": "KOSPI",
+      "market_cap": 1594957386000
+    },
+    {
+      "symbol": "078600.KQ",
+      "name": "대주전자재료",
       "market": "KOSDAQ",
-      "market_cap": 1430855782400
+      "market_cap": 1582977110400
     },
     {
-      "symbol": "293490.KQ",
-      "name": "카카오게임즈",
+      "symbol": "067310.KQ",
+      "name": "하나마이크론",
+      "market": "KOSDAQ",
+      "market_cap": 1575833595300
+    },
+    {
+      "symbol": "462870.KS",
+      "name": "시프트업",
+      "market": "KOSPI",
+      "market_cap": 1574282652000
+    },
+    {
+      "symbol": "051600.KS",
+      "name": "한전KPS",
+      "market": "KOSPI",
+      "market_cap": 1563750000000
+    },
+    {
+      "symbol": "950260.KQ",
+      "name": "인제니아테라퓨틱스(Reg.S)",
+      "market": "KOSDAQ",
+      "market_cap": 1562449581200
+    },
+    {
+      "symbol": "043260.KQ",
+      "name": "성호전자",
+      "market": "KOSDAQ",
+      "market_cap": 1558080661200
+    },
+    {
+      "symbol": "323280.KQ",
+      "name": "태성",
+      "market": "KOSDAQ",
+      "market_cap": 1542167990000
+    },
+    {
+      "symbol": "032820.KQ",
+      "name": "우리기술",
+      "market": "KOSDAQ",
+      "market_cap": 1541238739040
+    },
+    {
+      "symbol": "395400.KS",
+      "name": "SK리츠",
+      "market": "KOSPI",
+      "market_cap": 1474986338000
+    },
+    {
+      "symbol": "214370.KQ",
+      "name": "케어젠",
+      "market": "KOSDAQ",
+      "market_cap": 1474476750000
+    },
+    {
+      "symbol": "103140.KS",
+      "name": "풍산",
+      "market": "KOSPI",
+      "market_cap": 1454460028200
+    },
+    {
+      "symbol": "214150.KQ",
+      "name": "클래시스",
       "market": "KOSDAQ GLOBAL",
-      "market_cap": 1428251645700
+      "market_cap": 1448231629800
     },
     {
-      "symbol": "007390.KQ",
-      "name": "네이처셀",
-      "market": "KOSDAQ",
-      "market_cap": 1427236490400
+      "symbol": "006280.KS",
+      "name": "녹십자",
+      "market": "KOSPI",
+      "market_cap": 1431600905000
     },
     {
-      "symbol": "950160.KQ",
-      "name": "코오롱티슈진",
-      "market": "KOSDAQ",
-      "market_cap": 1424949583200
-    },
-    {
-      "symbol": "140860.KQ",
-      "name": "파크시스템스",
-      "market": "KOSDAQ GLOBAL",
-      "market_cap": 1407496269000
-    },
-    {
-      "symbol": "036540.KQ",
-      "name": "SFA반도체",
-      "market": "KOSDAQ",
-      "market_cap": 1391334163380
+      "symbol": "439260.KS",
+      "name": "대한조선",
+      "market": "KOSPI",
+      "market_cap": 1430231811500
     },
     {
       "symbol": "006040.KS",
       "name": "동원산업",
       "market": "KOSPI",
-      "market_cap": 1381607634700
+      "market_cap": 1412506208000
+    },
+    {
+      "symbol": "073240.KS",
+      "name": "금호타이어",
+      "market": "KOSPI",
+      "market_cap": 1409011707735
+    },
+    {
+      "symbol": "008770.KS",
+      "name": "호텔신라",
+      "market": "KOSPI",
+      "market_cap": 1389383483400
+    },
+    {
+      "symbol": "023590.KS",
+      "name": "다우기술",
+      "market": "KOSPI",
+      "market_cap": 1376536521600
     },
     {
       "symbol": "011210.KS",
@@ -1521,112 +1485,124 @@
       "market_cap": 1362473658300
     },
     {
-      "symbol": "103140.KS",
-      "name": "풍산",
-      "market": "KOSPI",
-      "market_cap": 1359177483000
-    },
-    {
       "symbol": "001800.KS",
       "name": "오리온홀딩스",
       "market": "KOSPI",
-      "market_cap": 1353524670000
+      "market_cap": 1347509004800
     },
     {
-      "symbol": "328130.KQ",
-      "name": "루닛",
+      "symbol": "036540.KQ",
+      "name": "SFA반도체",
       "market": "KOSDAQ",
-      "market_cap": 1313442295200
-    },
-    {
-      "symbol": "241710.KQ",
-      "name": "코스메카코리아",
-      "market": "KOSDAQ GLOBAL",
-      "market_cap": 1297620000000
-    },
-    {
-      "symbol": "089030.KQ",
-      "name": "테크윙",
-      "market": "KOSDAQ",
-      "market_cap": 1291319528250
-    },
-    {
-      "symbol": "001430.KS",
-      "name": "세아베스틸지주",
-      "market": "KOSPI",
-      "market_cap": 1291036284000
-    },
-    {
-      "symbol": "060370.KQ",
-      "name": "LS마린솔루션",
-      "market": "KOSDAQ",
-      "market_cap": 1285075808400
-    },
-    {
-      "symbol": "001120.KS",
-      "name": "LX인터내셔널",
-      "market": "KOSPI",
-      "market_cap": 1261638000000
-    },
-    {
-      "symbol": "096530.KQ",
-      "name": "씨젠",
-      "market": "KOSDAQ GLOBAL",
-      "market_cap": 1257155413800
-    },
-    {
-      "symbol": "347700.KQ",
-      "name": "스피어",
-      "market": "KOSDAQ",
-      "market_cap": 1250120528500
+      "market_cap": 1335417660360
     },
     {
       "symbol": "131970.KQ",
       "name": "두산테스나",
       "market": "KOSDAQ GLOBAL",
-      "market_cap": 1236943232000
+      "market_cap": 1327781250600
     },
     {
-      "symbol": "0009K0.KQ",
-      "name": "에임드바이오",
+      "symbol": "290650.KQ",
+      "name": "엘앤씨바이오",
       "market": "KOSDAQ",
-      "market_cap": 1229147663070
+      "market_cap": 1319914828800
     },
     {
-      "symbol": "491000.KQ",
-      "name": "리브스메드",
+      "symbol": "089030.KQ",
+      "name": "테크윙",
       "market": "KOSDAQ",
-      "market_cap": 1228668934150
+      "market_cap": 1319109762000
     },
     {
-      "symbol": "192080.KS",
-      "name": "더블유게임즈",
+      "symbol": "140860.KQ",
+      "name": "파크시스템스",
+      "market": "KOSDAQ GLOBAL",
+      "market_cap": 1308761456100
+    },
+    {
+      "symbol": "001120.KS",
+      "name": "LX인터내셔널",
       "market": "KOSPI",
-      "market_cap": 1228061144000
+      "market_cap": 1306212000000
+    },
+    {
+      "symbol": "007390.KQ",
+      "name": "네이처셀",
+      "market": "KOSDAQ",
+      "market_cap": 1295144625600
+    },
+    {
+      "symbol": "060370.KQ",
+      "name": "LS마린솔루션",
+      "market": "KOSDAQ",
+      "market_cap": 1290299693800
+    },
+    {
+      "symbol": "001430.KS",
+      "name": "세아베스틸지주",
+      "market": "KOSPI",
+      "market_cap": 1274898330450
+    },
+    {
+      "symbol": "241710.KQ",
+      "name": "코스메카코리아",
+      "market": "KOSDAQ GLOBAL",
+      "market_cap": 1274124000000
+    },
+    {
+      "symbol": "293490.KQ",
+      "name": "카카오게임즈",
+      "market": "KOSDAQ GLOBAL",
+      "market_cap": 1268133748200
+    },
+    {
+      "symbol": "071970.KS",
+      "name": "HD현대마린엔진",
+      "market": "KOSPI",
+      "market_cap": 1265271763500
     },
     {
       "symbol": "003380.KQ",
       "name": "하림지주",
       "market": "KOSDAQ GLOBAL",
-      "market_cap": 1223101381320
+      "market_cap": 1252222842780
     },
     {
-      "symbol": "415640.KS",
-      "name": "KB발해인프라",
+      "symbol": "229640.KS",
+      "name": "LS에코에너지",
       "market": "KOSPI",
-      "market_cap": 1214426380680
+      "market_cap": 1244901331350
     },
     {
       "symbol": "280360.KS",
       "name": "롯데웰푸드",
       "market": "KOSPI",
-      "market_cap": 1209481023600
+      "market_cap": 1228810629000
     },
     {
-      "symbol": "012630.KS",
-      "name": "HDC",
+      "symbol": "415640.KS",
+      "name": "KB발해인프라",
       "market": "KOSPI",
-      "market_cap": 1196978096250
+      "market_cap": 1225455480000
+    },
+    {
+      "symbol": "086450.KQ",
+      "name": "동국제약",
+      "market": "KOSDAQ GLOBAL",
+      "market_cap": 1216698298000
+    },
+    {
+      "symbol": "039200.KQ",
+      "name": "오스코텍",
+      "market": "KOSDAQ",
+      "market_cap": 1199393817600
+    },
+    {
+      "symbol": "491000.KQ",
+      "name": "리브스메드",
+      "market": "KOSDAQ",
+      "market_cap": 1197099845400
     },
     {
       "symbol": "496320.KQ",
@@ -1635,172 +1611,196 @@
       "market_cap": 1194784248000
     },
     {
-      "symbol": "195940.KQ",
-      "name": "HK이노엔",
-      "market": "KOSDAQ GLOBAL",
-      "market_cap": 1189855422000
-    },
-    {
-      "symbol": "035760.KQ",
-      "name": "CJ ENM",
-      "market": "KOSDAQ GLOBAL",
-      "market_cap": 1181981400600
-    },
-    {
-      "symbol": "232140.KQ",
-      "name": "와이씨",
+      "symbol": "328130.KQ",
+      "name": "루닛",
       "market": "KOSDAQ",
-      "market_cap": 1168325784000
+      "market_cap": 1187607971000
     },
     {
-      "symbol": "071970.KS",
-      "name": "HD현대마린엔진",
-      "market": "KOSPI",
-      "market_cap": 1166899428000
-    },
-    {
-      "symbol": "007310.KS",
-      "name": "오뚜기",
-      "market": "KOSPI",
-      "market_cap": 1164274615000
-    },
-    {
-      "symbol": "086450.KQ",
-      "name": "동국제약",
+      "symbol": "096530.KQ",
+      "name": "씨젠",
       "market": "KOSDAQ GLOBAL",
-      "market_cap": 1148852668000
-    },
-    {
-      "symbol": "298020.KS",
-      "name": "효성티앤씨",
-      "market": "KOSPI",
-      "market_cap": 1136016525000
-    },
-    {
-      "symbol": "083650.KQ",
-      "name": "비에이치아이",
-      "market": "KOSDAQ",
-      "market_cap": 1134111343750
-    },
-    {
-      "symbol": "000080.KS",
-      "name": "하이트진로",
-      "market": "KOSPI",
-      "market_cap": 1131956481540
-    },
-    {
-      "symbol": "006120.KS",
-      "name": "SK디스커버리",
-      "market": "KOSPI",
-      "market_cap": 1131893815000
+      "market_cap": 1180043650500
     },
     {
       "symbol": "300720.KS",
       "name": "한일시멘트",
       "market": "KOSPI",
-      "market_cap": 1112003560080
+      "market_cap": 1172310631460
     },
     {
-      "symbol": "005070.KS",
-      "name": "코스모신소재",
-      "market": "KOSPI",
-      "market_cap": 1101063028650
-    },
-    {
-      "symbol": "069620.KS",
-      "name": "대웅제약",
-      "market": "KOSPI",
-      "market_cap": 1100724625000
-    },
-    {
-      "symbol": "034230.KS",
-      "name": "파라다이스",
-      "market": "KOSPI",
-      "market_cap": 1093953001420
-    },
-    {
-      "symbol": "032500.KQ",
-      "name": "케이엠더블유",
+      "symbol": "065350.KQ",
+      "name": "신성델타테크",
       "market": "KOSDAQ",
-      "market_cap": 1090655470850
+      "market_cap": 1168067790000
     },
     {
-      "symbol": "000815.KS",
-      "name": "삼성화재우",
-      "market": "KOSPI",
-      "market_cap": 1087037730000
-    },
-    {
-      "symbol": "229640.KS",
-      "name": "LS에코에너지",
-      "market": "KOSPI",
-      "market_cap": 1079526984750
-    },
-    {
-      "symbol": "001740.KS",
-      "name": "SK네트웍스",
-      "market": "KOSPI",
-      "market_cap": 1067159489480
-    },
-    {
-      "symbol": "120110.KS",
-      "name": "코오롱인더",
-      "market": "KOSPI",
-      "market_cap": 1066078739200
-    },
-    {
-      "symbol": "100790.KQ",
-      "name": "미래에셋벤처투자",
-      "market": "KOSDAQ",
-      "market_cap": 1048069003940
-    },
-    {
-      "symbol": "330590.KS",
-      "name": "롯데리츠",
-      "market": "KOSPI",
-      "market_cap": 1043177671240
-    },
-    {
-      "symbol": "253450.KQ",
-      "name": "스튜디오드래곤",
+      "symbol": "035760.KQ",
+      "name": "CJ ENM",
       "market": "KOSDAQ GLOBAL",
-      "market_cap": 1043029880600
+      "market_cap": 1166630992800
     },
     {
-      "symbol": "475150.KS",
-      "name": "SK이터닉스",
+      "symbol": "007310.KS",
+      "name": "오뚜기",
       "market": "KOSPI",
-      "market_cap": 1032230221200
+      "market_cap": 1166278530000
+    },
+    {
+      "symbol": "232140.KQ",
+      "name": "와이씨",
+      "market": "KOSDAQ",
+      "market_cap": 1165043970000
+    },
+    {
+      "symbol": "000080.KS",
+      "name": "하이트진로",
+      "market": "KOSPI",
+      "market_cap": 1162815270380
+    },
+    {
+      "symbol": "298020.KS",
+      "name": "효성티앤씨",
+      "market": "KOSPI",
+      "market_cap": 1161982617000
+    },
+    {
+      "symbol": "083650.KQ",
+      "name": "비에이치아이",
+      "market": "KOSDAQ",
+      "market_cap": 1160414062500
+    },
+    {
+      "symbol": "192080.KS",
+      "name": "더블유게임즈",
+      "market": "KOSPI",
+      "market_cap": 1160306046400
+    },
+    {
+      "symbol": "012630.KS",
+      "name": "HDC",
+      "market": "KOSPI",
+      "market_cap": 1151915391450
     },
     {
       "symbol": "00680K.KS",
       "name": "미래에셋증권2우B",
       "market": "KOSPI",
-      "market_cap": 1030896315000
+      "market_cap": 1139076792500
     },
     {
-      "symbol": "030190.KS",
-      "name": "NICE평가정보",
+      "symbol": "0009K0.KQ",
+      "name": "에임드바이오",
+      "market": "KOSDAQ",
+      "market_cap": 1136652184450
+    },
+    {
+      "symbol": "005070.KS",
+      "name": "코스모신소재",
       "market": "KOSPI",
-      "market_cap": 1005718469660
+      "market_cap": 1119331042700
     },
     {
-      "symbol": "003540.KS",
-      "name": "대신증권",
+      "symbol": "001740.KS",
+      "name": "SK네트웍스",
       "market": "KOSPI",
-      "market_cap": 1002946635750
+      "market_cap": 1117307961730
     },
     {
-      "symbol": "003090.KS",
-      "name": "대웅",
+      "symbol": "000815.KS",
+      "name": "삼성화재우",
       "market": "KOSPI",
-      "market_cap": 1001786315400
+      "market_cap": 1117107930000
     },
     {
-      "symbol": "082920.KQ",
-      "name": "비츠로셀",
+      "symbol": "195940.KQ",
+      "name": "HK이노엔",
       "market": "KOSDAQ GLOBAL",
-      "market_cap": 993068494000
+      "market_cap": 1113364716300
+    },
+    {
+      "symbol": "347700.KQ",
+      "name": "스피어",
+      "market": "KOSDAQ",
+      "market_cap": 1108354283000
+    },
+    {
+      "symbol": "006120.KS",
+      "name": "SK디스커버리",
+      "market": "KOSPI",
+      "market_cap": 1107514563600
+    },
+    {
+      "symbol": "089970.KQ",
+      "name": "브이엠",
+      "market": "KOSDAQ",
+      "market_cap": 1092687271500
+    },
+    {
+      "symbol": "475150.KS",
+      "name": "SK이터닉스",
+      "market": "KOSPI",
+      "market_cap": 1090144128000
+    },
+    {
+      "symbol": "950160.KQ",
+      "name": "코오롱티슈진",
+      "market": "KOSDAQ",
+      "market_cap": 1077421628800
+    },
+    {
+      "symbol": "069620.KS",
+      "name": "대웅제약",
+      "market": "KOSPI",
+      "market_cap": 1060171612500
+    },
+    {
+      "symbol": "120110.KS",
+      "name": "코오롱인더",
+      "market": "KOSPI",
+      "market_cap": 1049608421600
+    },
+    {
+      "symbol": "100790.KQ",
+      "name": "미래에셋벤처투자",
+      "market": "KOSDAQ",
+      "market_cap": 1037976094120
+    },
+    {
+      "symbol": "420770.KQ",
+      "name": "기가비스",
+      "market": "KOSDAQ",
+      "market_cap": 1033074277000
+    },
+    {
+      "symbol": "356860.KQ",
+      "name": "티엘비",
+      "market": "KOSDAQ",
+      "market_cap": 1015598991000
+    },
+    {
+      "symbol": "009155.KS",
+      "name": "삼성전기우",
+      "market": "KOSPI",
+      "market_cap": 1011630432000
+    },
+    {
+      "symbol": "003240.KS",
+      "name": "태광산업",
+      "market": "KOSPI",
+      "market_cap": 1003173400000
+    },
+    {
+      "symbol": "097230.KS",
+      "name": "HJ중공업",
+      "market": "KOSPI",
+      "market_cap": 996860597760
+    },
+    {
+      "symbol": "003530.KS",
+      "name": "한화투자증권",
+      "market": "KOSPI",
+      "market_cap": 992054156250
     }
   ]
 }

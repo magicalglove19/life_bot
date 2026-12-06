@@ -1,14 +1,4 @@
 [
-  "casa",
-  "famiglia",
-  "amico",
-  "stazione",
-  "autostrada",
-  "moto",
-  "dottore",
-  "ospedale",
-  "paese",
-  "pasto",
   "giardino",
   "sedia",
   "tavolo",
@@ -498,5 +488,15 @@
   "burro",
   "uovo",
   "cereali",
-  "dolce"
+  "dolce",
+  "città",
+  "negozio",
+  "autunno",
+  "vestito",
+  "bacio",
+  "cibo",
+  "mercato",
+  "bicicletta",
+  "strada",
+  "ospedale"
 ]

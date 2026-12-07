@@ -1366,11 +1366,11 @@
    "t2": 56110.0,
    "risk": 3620.0,
    "half": false,
-   "status": "open",
-   "r": null,
-   "exit_reason": null,
-   "exit_time": null,
-   "last_bar": "2026-12-07T09:00:00+09:00",
+   "status": "closed",
+   "r": -1.0,
+   "exit_reason": "손절",
+   "exit_time": "2026-12-07T10:00:00+09:00",
+   "last_bar": "2026-12-07T10:00:00+09:00",
    "days": [
     "2026-12-03",
     "2026-12-04",
@@ -1379,7 +1379,8 @@
    "fake_checked": 3,
    "fake_warned": false,
    "uni": "top300",
-   "market": "up"
+   "market": "up",
+   "exit_price": 41630.0
   },
   {
    "code": "064400",
@@ -1402,7 +1403,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-07T09:00:00+09:00",
+   "last_bar": "2026-12-07T10:00:00+09:00",
    "days": [
     "2026-12-03",
     "2026-12-04",
@@ -1434,7 +1435,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-07T09:00:00+09:00",
+   "last_bar": "2026-12-07T10:00:00+09:00",
    "days": [
     "2026-12-04",
     "2026-12-07"
@@ -1454,20 +1455,22 @@
    "poc": 8292.875,
    "rv_box": 4.5133316494462905,
    "signal_close": 8630.0,
-   "entry": null,
-   "entry_time": null,
-   "stop": null,
-   "t1": null,
-   "t2": null,
-   "risk": null,
+   "entry": 8640.0,
+   "entry_time": "2026-12-07T10:00:00+09:00",
+   "stop": 8292.875,
+   "t1": 8987.125,
+   "t2": 9681.375,
+   "risk": 347.125,
    "half": false,
    "status": "open",
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-07T09:00:00+09:00",
-   "days": [],
-   "fake_checked": 0,
+   "last_bar": "2026-12-07T10:00:00+09:00",
+   "days": [
+    "2026-12-07"
+   ],
+   "fake_checked": 1,
    "fake_warned": false,
    "uni": "top300",
    "market": "up"
@@ -1482,20 +1485,22 @@
    "poc": 22232.5,
    "rv_box": 4.496892810897338,
    "signal_close": 23950.0,
-   "entry": null,
-   "entry_time": null,
-   "stop": null,
-   "t1": null,
-   "t2": null,
-   "risk": null,
+   "entry": 23950.0,
+   "entry_time": "2026-12-07T10:00:00+09:00",
+   "stop": 22232.5,
+   "t1": 25667.5,
+   "t2": 29102.5,
+   "risk": 1717.5,
    "half": false,
    "status": "open",
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-07T09:00:00+09:00",
-   "days": [],
-   "fake_checked": 0,
+   "last_bar": "2026-12-07T10:00:00+09:00",
+   "days": [
+    "2026-12-07"
+   ],
+   "fake_checked": 1,
    "fake_warned": false,
    "uni": "base40",
    "market": "up"
@@ -1840,7 +1845,10 @@
    "011200|09",
    "~004990|09",
    "~005850|09",
-   "~001800|09"
+   "~001800|09",
+   "~001040|10",
+   "~000120|10",
+   "~139480|10"
   ]
  },
  "skipped": [
@@ -4225,6 +4233,36 @@
    "signal_close": 23100.0,
    "poc": 21526.875,
    "rv_box": 1.93726379803173,
+   "market": "up"
+  },
+  {
+   "code": "001040",
+   "name": "CJ",
+   "uni": "top300",
+   "signal_time": "2026-12-07T10:00:00+09:00",
+   "signal_close": 139000.0,
+   "poc": 131487.5,
+   "rv_box": 3.5881128094384294,
+   "market": "up"
+  },
+  {
+   "code": "000120",
+   "name": "CJ대한통운",
+   "uni": "top300",
+   "signal_time": "2026-12-07T10:00:00+09:00",
+   "signal_close": 73800.0,
+   "poc": 68502.5,
+   "rv_box": 2.2565295090165995,
+   "market": "up"
+  },
+  {
+   "code": "139480",
+   "name": "이마트",
+   "uni": "top300",
+   "signal_time": "2026-12-07T10:00:00+09:00",
+   "signal_close": 67700.0,
+   "poc": 65350.0,
+   "rv_box": 2.1284951888495995,
    "market": "up"
   }
  ]

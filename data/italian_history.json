@@ -1,14 +1,4 @@
 [
-  "giardino",
-  "sedia",
-  "tavolo",
-  "porta",
-  "finestra",
-  "ombrello",
-  "cappello",
-  "zaino",
-  "cane",
-  "gatto",
   "caffè",
   "frutta",
   "pesce",
@@ -498,5 +488,15 @@
   "mercato",
   "bicicletta",
   "strada",
-  "ospedale"
+  "ospedale",
+  "scuola",
+  "piscina",
+  "biblioteca",
+  "parco",
+  "cinema",
+  "teatro",
+  "chiesa",
+  "dottore",
+  "farmacia",
+  "università"
 ]

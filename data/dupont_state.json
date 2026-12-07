@@ -1370,10 +1370,11 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-04T14:00:00+09:00",
+   "last_bar": "2026-12-07T09:00:00+09:00",
    "days": [
     "2026-12-03",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-07"
    ],
    "fake_checked": 3,
    "fake_warned": false,
@@ -1401,10 +1402,11 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-04T14:00:00+09:00",
+   "last_bar": "2026-12-07T09:00:00+09:00",
    "days": [
     "2026-12-03",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-07"
    ],
    "fake_checked": 3,
    "fake_warned": false,
@@ -1432,13 +1434,70 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-04T14:00:00+09:00",
+   "last_bar": "2026-12-07T09:00:00+09:00",
    "days": [
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-07"
    ],
    "fake_checked": 3,
    "fake_warned": true,
    "uni": "top300",
+   "market": "up"
+  },
+  {
+   "code": "020560",
+   "name": "아시아나항공",
+   "src": "",
+   "signal_time": "2026-12-07T09:00:00+09:00",
+   "max_stop": 0.08,
+   "level": 8600.0,
+   "poc": 8292.875,
+   "rv_box": 4.5133316494462905,
+   "signal_close": 8630.0,
+   "entry": null,
+   "entry_time": null,
+   "stop": null,
+   "t1": null,
+   "t2": null,
+   "risk": null,
+   "half": false,
+   "status": "open",
+   "r": null,
+   "exit_reason": null,
+   "exit_time": null,
+   "last_bar": "2026-12-07T09:00:00+09:00",
+   "days": [],
+   "fake_checked": 0,
+   "fake_warned": false,
+   "uni": "top300",
+   "market": "up"
+  },
+  {
+   "code": "011200",
+   "name": "HMM",
+   "src": "",
+   "signal_time": "2026-12-07T09:00:00+09:00",
+   "max_stop": 0.08,
+   "level": 23650.0,
+   "poc": 22232.5,
+   "rv_box": 4.496892810897338,
+   "signal_close": 23950.0,
+   "entry": null,
+   "entry_time": null,
+   "stop": null,
+   "t1": null,
+   "t2": null,
+   "risk": null,
+   "half": false,
+   "status": "open",
+   "r": null,
+   "exit_reason": null,
+   "exit_time": null,
+   "last_bar": "2026-12-07T09:00:00+09:00",
+   "days": [],
+   "fake_checked": 0,
+   "fake_warned": false,
+   "uni": "base40",
    "market": "up"
   }
  ],
@@ -1775,6 +1834,13 @@
    "~232140|10",
    "~383220|13",
    "~012750|13"
+  ],
+  "2026-12-07": [
+   "020560|09",
+   "011200|09",
+   "~004990|09",
+   "~005850|09",
+   "~001800|09"
   ]
  },
  "skipped": [
@@ -4129,6 +4195,36 @@
    "signal_close": 106900.0,
    "poc": 103285.0,
    "rv_box": 2.4528697215097846,
+   "market": "up"
+  },
+  {
+   "code": "004990",
+   "name": "롯데지주",
+   "uni": "top300",
+   "signal_time": "2026-12-07T09:00:00+09:00",
+   "signal_close": 23500.0,
+   "poc": 22625.0,
+   "rv_box": 3.9561800803435383,
+   "market": "up"
+  },
+  {
+   "code": "005850",
+   "name": "에스엘",
+   "uni": "top300",
+   "signal_time": "2026-12-07T09:00:00+09:00",
+   "signal_close": 42950.0,
+   "poc": 40596.875,
+   "rv_box": 3.5498879725413546,
+   "market": "up"
+  },
+  {
+   "code": "001800",
+   "name": "오리온홀딩스",
+   "uni": "top300",
+   "signal_time": "2026-12-07T09:00:00+09:00",
+   "signal_close": 23100.0,
+   "poc": 21526.875,
+   "rv_box": 1.93726379803173,
    "market": "up"
   }
  ]

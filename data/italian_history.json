@@ -1,14 +1,4 @@
 [
-  "caffè",
-  "frutta",
-  "pesce",
-  "latte",
-  "zucchero",
-  "bottiglia",
-  "chiave",
-  "sedia",
-  "lampada",
-  "cuscino",
   "banca",
   "treno",
   "autobus",
@@ -498,5 +488,15 @@
   "chiesa",
   "dottore",
   "farmacia",
-  "università"
+  "università",
+  "macchina",
+  "metro",
+  "acqua",
+  "latte",
+  "pane",
+  "formaggio",
+  "cappotto",
+  "maglietta",
+  "bottone",
+  "paese"
 ]

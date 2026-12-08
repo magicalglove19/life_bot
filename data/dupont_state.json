@@ -1399,20 +1399,22 @@
    "t2": 100316.0,
    "risk": 6472.0,
    "half": true,
-   "status": "open",
-   "r": null,
-   "exit_reason": null,
-   "exit_time": null,
-   "last_bar": "2026-12-07T14:00:00+09:00",
+   "status": "closed",
+   "r": 0.5,
+   "exit_reason": "본전",
+   "exit_time": "2026-12-08T09:00:00+09:00",
+   "last_bar": "2026-12-08T09:00:00+09:00",
    "days": [
     "2026-12-03",
     "2026-12-04",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08"
    ],
    "fake_checked": 3,
    "fake_warned": false,
    "uni": "top300",
-   "market": "up"
+   "market": "up",
+   "exit_price": 80900.0
   },
   {
    "code": "022100",
@@ -1426,19 +1428,20 @@
    "signal_close": 23750.0,
    "entry": 23700.0,
    "entry_time": "2026-12-04T10:00:00+09:00",
-   "stop": 22586.875,
+   "stop": 23700.0,
    "t1": 24813.125,
    "t2": 27039.375,
    "risk": 1113.125,
-   "half": false,
+   "half": true,
    "status": "open",
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-07T14:00:00+09:00",
+   "last_bar": "2026-12-08T15:00:00+09:00",
    "days": [
     "2026-12-04",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08"
    ],
    "fake_checked": 3,
    "fake_warned": true,
@@ -1466,9 +1469,10 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-07T14:00:00+09:00",
+   "last_bar": "2026-12-08T15:00:00+09:00",
    "days": [
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08"
    ],
    "fake_checked": 3,
    "fake_warned": false,
@@ -1496,13 +1500,70 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-07T14:00:00+09:00",
+   "last_bar": "2026-12-08T15:00:00+09:00",
    "days": [
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08"
    ],
    "fake_checked": 3,
    "fake_warned": false,
    "uni": "base40",
+   "market": "up"
+  },
+  {
+   "code": "031210",
+   "name": "서울보증보험",
+   "src": "",
+   "signal_time": "2026-12-08T14:00:00+09:00",
+   "max_stop": 0.08,
+   "level": 39750.0,
+   "poc": 37507.5,
+   "rv_box": 2.8176845273113997,
+   "signal_close": 40050.0,
+   "entry": null,
+   "entry_time": null,
+   "stop": null,
+   "t1": null,
+   "t2": null,
+   "risk": null,
+   "half": false,
+   "status": "open",
+   "r": null,
+   "exit_reason": null,
+   "exit_time": null,
+   "last_bar": "2026-12-08T14:00:00+09:00",
+   "days": [],
+   "fake_checked": 0,
+   "fake_warned": false,
+   "uni": "top300",
+   "market": "up"
+  },
+  {
+   "code": "023530",
+   "name": "롯데쇼핑",
+   "src": "",
+   "signal_time": "2026-12-08T14:00:00+09:00",
+   "max_stop": 0.08,
+   "level": 84400.0,
+   "poc": 77981.25,
+   "rv_box": 2.238558429177204,
+   "signal_close": 84500.0,
+   "entry": null,
+   "entry_time": null,
+   "stop": null,
+   "t1": null,
+   "t2": null,
+   "risk": null,
+   "half": false,
+   "status": "open",
+   "r": null,
+   "exit_reason": null,
+   "exit_time": null,
+   "last_bar": "2026-12-08T14:00:00+09:00",
+   "days": [],
+   "fake_checked": 0,
+   "fake_warned": false,
+   "uni": "top300",
    "market": "up"
   }
  ],
@@ -1859,6 +1920,11 @@
    "~023530|11",
    "~000240|11",
    "~139480|12"
+  ],
+  "2026-12-08": [
+   "031210|14",
+   "023530|14",
+   "~096530|14"
   ]
  },
  "skipped": [
@@ -4373,6 +4439,16 @@
    "signal_close": 69100.0,
    "poc": 65436.25,
    "rv_box": 1.6822469471848875,
+   "market": "up"
+  },
+  {
+   "code": "096530",
+   "name": "씨젠",
+   "uni": "top300",
+   "signal_time": "2026-12-08T14:00:00+09:00",
+   "signal_close": 27750.0,
+   "poc": 26252.5,
+   "rv_box": 1.5580031900676812,
    "market": "up"
   }
  ]

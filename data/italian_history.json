@@ -1,14 +1,4 @@
 [
-  "banca",
-  "treno",
-  "autobus",
-  "orologio",
-  "strada",
-  "libreria",
-  "valigia",
-  "documento",
-  "passeggero",
-  "sconto",
   "piazza",
   "negozio",
   "cena",
@@ -498,5 +488,15 @@
   "cappotto",
   "maglietta",
   "bottone",
-  "paese"
+  "paese",
+  "cucina",
+  "frutta",
+  "pesce",
+  "pollo",
+  "gelato",
+  "pasta",
+  "zucchina",
+  "cioccolato",
+  "ufficio",
+  "telefono"
 ]

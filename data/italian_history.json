@@ -1,14 +1,4 @@
 [
-  "piazza",
-  "negozio",
-  "cena",
-  "pranzo",
-  "colazione",
-  "mappa",
-  "valle",
-  "luna",
-  "fermata",
-  "giro",
   "macchina",
   "città",
   "lavoro",
@@ -498,5 +488,15 @@
   "zucchina",
   "cioccolato",
   "ufficio",
-  "telefono"
+  "telefono",
+  "mela",
+  "limone",
+  "sale",
+  "pepe",
+  "riso",
+  "uva",
+  "carota",
+  "pomodoro",
+  "insalata",
+  "olio"
 ]

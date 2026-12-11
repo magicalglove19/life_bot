@@ -1,14 +1,4 @@
 [
-  "macchina",
-  "città",
-  "lavoro",
-  "mercato",
-  "vestito",
-  "scarpa",
-  "cappotto",
-  "colore",
-  "rosso",
-  "blu",
   "biglietto",
   "orario",
   "trattoria",
@@ -498,5 +488,15 @@
   "carota",
   "pomodoro",
   "insalata",
-  "olio"
+  "olio",
+  "casa",
+  "amico",
+  "famiglia",
+  "lavoro",
+  "tempo",
+  "soldi",
+  "biglietto",
+  "valigia",
+  "aeroporto",
+  "stazione"
 ]

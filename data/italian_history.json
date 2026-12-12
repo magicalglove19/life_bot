@@ -1,14 +1,4 @@
 [
-  "biglietto",
-  "orario",
-  "trattoria",
-  "gelateria",
-  "pizzeria",
-  "bagno",
-  "conto",
-  "cambio",
-  "valuta",
-  "tassa",
   "scuola",
   "bambino",
   "madre",
@@ -498,5 +488,15 @@
   "biglietto",
   "valigia",
   "aeroporto",
-  "stazione"
+  "stazione",
+  "gatto",
+  "cane",
+  "libro",
+  "penna",
+  "quaderno",
+  "auto",
+  "mappa",
+  "tavolo",
+  "finestra",
+  "viaggio"
 ]

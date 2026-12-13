@@ -1,14 +1,4 @@
 [
-  "scuola",
-  "bambino",
-  "madre",
-  "padre",
-  "fratello",
-  "sorella",
-  "passeggio",
-  "banco",
-  "cittadino",
-  "gelato",
   "pane",
   "acqua",
   "mela",
@@ -498,5 +488,15 @@
   "mappa",
   "tavolo",
   "finestra",
-  "viaggio"
+  "viaggio",
+  "sedia",
+  "chiave",
+  "cucchiaio",
+  "forchetta",
+  "coltello",
+  "zaino",
+  "pantaloni",
+  "maglione",
+  "sciarpa",
+  "lampada"
 ]

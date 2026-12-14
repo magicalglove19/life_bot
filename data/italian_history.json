@@ -1,14 +1,4 @@
 [
-  "pane",
-  "acqua",
-  "mela",
-  "birra",
-  "pollo",
-  "uovo",
-  "pasta",
-  "riso",
-  "sale",
-  "pepe",
   "telefono",
   "computer",
   "cappuccino",
@@ -498,5 +488,15 @@
   "pantaloni",
   "maglione",
   "sciarpa",
-  "lampada"
+  "lampada",
+  "libreria",
+  "vino",
+  "birra",
+  "caffè",
+  "sole",
+  "luna",
+  "pioggia",
+  "vento",
+  "cielo",
+  "montagna"
 ]

@@ -1,14 +1,4 @@
 [
-  "telefono",
-  "computer",
-  "cappuccino",
-  "pizza",
-  "cucina",
-  "cibo",
-  "cucchiaio",
-  "forchetta",
-  "coltello",
-  "bottone",
   "libro",
   "penna",
   "villaggio",
@@ -498,5 +488,15 @@
   "pioggia",
   "vento",
   "cielo",
-  "montagna"
+  "montagna",
+  "giardino",
+  "porta",
+  "notte",
+  "mattina",
+  "sera",
+  "cappuccino",
+  "bottiglia",
+  "neve",
+  "freddo",
+  "caldo"
 ]

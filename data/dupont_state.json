@@ -1610,11 +1610,11 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-16T11:00:00+09:00",
+   "last_bar": "2026-12-16T12:00:00+09:00",
    "days": [
     "2026-12-16"
    ],
-   "fake_checked": 2,
+   "fake_checked": 3,
    "fake_warned": false,
    "uni": "top300",
    "market": "down"
@@ -1640,11 +1640,11 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-16T11:00:00+09:00",
+   "last_bar": "2026-12-16T12:00:00+09:00",
    "days": [
     "2026-12-16"
    ],
-   "fake_checked": 2,
+   "fake_checked": 3,
    "fake_warned": false,
    "uni": "top300",
    "market": "down"
@@ -2024,7 +2024,8 @@
    "~036540|10",
    "~097230|10",
    "~036540|11",
-   "~232140|11"
+   "~232140|11",
+   "~036540|12"
   ]
  },
  "skipped": [
@@ -4669,6 +4670,16 @@
    "signal_close": 15870.0,
    "poc": 13707.25,
    "rv_box": 2.9662244671692117,
+   "market": "down"
+  },
+  {
+   "code": "036540",
+   "name": "SFA반도체",
+   "uni": "top300",
+   "signal_time": "2026-12-16T12:00:00+09:00",
+   "signal_close": 9890.0,
+   "poc": 8265.625,
+   "rv_box": 5.9798196029332775,
    "market": "down"
   }
  ]

@@ -1433,21 +1433,23 @@
    "t2": 27039.375,
    "risk": 1113.125,
    "half": true,
-   "status": "open",
-   "r": null,
-   "exit_reason": null,
-   "exit_time": null,
-   "last_bar": "2026-12-09T14:00:00+09:00",
+   "status": "closed",
+   "r": 2.0,
+   "exit_reason": "최종목표",
+   "exit_time": "2026-12-10T09:00:00+09:00",
+   "last_bar": "2026-12-10T09:00:00+09:00",
    "days": [
     "2026-12-04",
     "2026-12-07",
     "2026-12-08",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-10"
    ],
    "fake_checked": 3,
    "fake_warned": true,
    "uni": "top300",
-   "market": "up"
+   "market": "up",
+   "exit_price": 27039.375
   },
   {
    "code": "020560",
@@ -1466,20 +1468,22 @@
    "t2": 9681.375,
    "risk": 347.125,
    "half": false,
-   "status": "open",
-   "r": null,
-   "exit_reason": null,
-   "exit_time": null,
-   "last_bar": "2026-12-09T14:00:00+09:00",
+   "status": "closed",
+   "r": -1.0658984515664387,
+   "exit_reason": "갭손절",
+   "exit_time": "2026-12-11T09:00:00+09:00",
+   "last_bar": "2026-12-11T09:00:00+09:00",
    "days": [
     "2026-12-07",
     "2026-12-08",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-10"
    ],
    "fake_checked": 3,
    "fake_warned": false,
    "uni": "top300",
-   "market": "up"
+   "market": "up",
+   "exit_price": 8270.0
   },
   {
    "code": "011200",
@@ -1498,20 +1502,23 @@
    "t2": 29102.5,
    "risk": 1717.5,
    "half": false,
-   "status": "open",
-   "r": null,
-   "exit_reason": null,
-   "exit_time": null,
-   "last_bar": "2026-12-09T14:00:00+09:00",
+   "status": "closed",
+   "r": -0.05822416302765648,
+   "exit_reason": "시간청산",
+   "exit_time": "2026-12-11T14:00:00+09:00",
+   "last_bar": "2026-12-11T14:00:00+09:00",
    "days": [
     "2026-12-07",
     "2026-12-08",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11"
    ],
    "fake_checked": 3,
    "fake_warned": false,
    "uni": "base40",
-   "market": "up"
+   "market": "up",
+   "exit_price": 23850.0
   },
   {
    "code": "031210",
@@ -1530,19 +1537,22 @@
    "t2": 47477.5,
    "risk": 2492.5,
    "half": false,
-   "status": "open",
-   "r": null,
-   "exit_reason": null,
-   "exit_time": null,
-   "last_bar": "2026-12-09T14:00:00+09:00",
+   "status": "closed",
+   "r": -1.0,
+   "exit_reason": "손절",
+   "exit_time": "2026-12-11T10:00:00+09:00",
+   "last_bar": "2026-12-11T10:00:00+09:00",
    "days": [
     "2026-12-08",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11"
    ],
    "fake_checked": 3,
    "fake_warned": true,
    "uni": "top300",
-   "market": "up"
+   "market": "up",
+   "exit_price": 37507.5
   },
   {
    "code": "023530",
@@ -1561,19 +1571,79 @@
    "t2": 103656.25,
    "risk": 6418.75,
    "half": false,
-   "status": "open",
-   "r": null,
-   "exit_reason": null,
-   "exit_time": null,
-   "last_bar": "2026-12-09T14:00:00+09:00",
+   "status": "closed",
+   "r": -0.747809152872444,
+   "exit_reason": "시간청산",
+   "exit_time": "2026-12-14T14:00:00+09:00",
+   "last_bar": "2026-12-14T14:00:00+09:00",
    "days": [
     "2026-12-08",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-14"
    ],
    "fake_checked": 3,
    "fake_warned": true,
    "uni": "top300",
-   "market": "up"
+   "market": "up",
+   "exit_price": 79600.0
+  },
+  {
+   "code": "078600",
+   "name": "대주전자재료",
+   "src": "",
+   "signal_time": "2026-12-16T09:00:00+09:00",
+   "max_stop": 0.08,
+   "level": 112700.0,
+   "poc": 102800.0,
+   "rv_box": 5.2690215059037016,
+   "signal_close": 116700.0,
+   "entry": null,
+   "entry_time": null,
+   "stop": null,
+   "t1": null,
+   "t2": null,
+   "risk": null,
+   "half": false,
+   "status": "open",
+   "r": null,
+   "exit_reason": null,
+   "exit_time": null,
+   "last_bar": "2026-12-16T09:00:00+09:00",
+   "days": [],
+   "fake_checked": 0,
+   "fake_warned": false,
+   "uni": "top300",
+   "market": "down"
+  },
+  {
+   "code": "020150",
+   "name": "롯데에너지머티리얼즈",
+   "src": "",
+   "signal_time": "2026-12-16T09:00:00+09:00",
+   "max_stop": 0.08,
+   "level": 50700.0,
+   "poc": 44638.125,
+   "rv_box": 3.315860767878261,
+   "signal_close": 52100.0,
+   "entry": null,
+   "entry_time": null,
+   "stop": null,
+   "t1": null,
+   "t2": null,
+   "risk": null,
+   "half": false,
+   "status": "open",
+   "r": null,
+   "exit_reason": null,
+   "exit_time": null,
+   "last_bar": "2026-12-16T09:00:00+09:00",
+   "days": [],
+   "fake_checked": 0,
+   "fake_warned": false,
+   "uni": "top300",
+   "market": "down"
   }
  ],
  "signals": {
@@ -1935,7 +2005,15 @@
    "023530|14",
    "~096530|14"
   ],
-  "2026-12-09": []
+  "2026-12-09": [],
+  "2026-12-16": [
+   "078600|09",
+   "020150|09",
+   "~232140|09",
+   "~281820|09",
+   "~036540|09",
+   "~082740|09"
+  ]
  },
  "skipped": [
   {
@@ -4460,6 +4538,46 @@
    "poc": 26252.5,
    "rv_box": 1.5580031900676812,
    "market": "up"
+  },
+  {
+   "code": "232140",
+   "name": "와이씨",
+   "uni": "top300",
+   "signal_time": "2026-12-16T09:00:00+09:00",
+   "signal_close": 15680.0,
+   "poc": 13691.625,
+   "rv_box": 2.6399498049514665,
+   "market": "down"
+  },
+  {
+   "code": "281820",
+   "name": "케이씨텍",
+   "uni": "top300",
+   "signal_time": "2026-12-16T09:00:00+09:00",
+   "signal_close": 117700.0,
+   "poc": 99137.5,
+   "rv_box": 2.419078553425467,
+   "market": "down"
+  },
+  {
+   "code": "036540",
+   "name": "SFA반도체",
+   "uni": "top300",
+   "signal_time": "2026-12-16T09:00:00+09:00",
+   "signal_close": 8840.0,
+   "poc": 8168.875,
+   "rv_box": 2.4102625464063463,
+   "market": "down"
+  },
+  {
+   "code": "082740",
+   "name": "한화엔진",
+   "uni": "top300",
+   "signal_time": "2026-12-16T09:00:00+09:00",
+   "signal_close": 29900.0,
+   "poc": 27118.125,
+   "rv_box": 2.106788879340035,
+   "market": "down"
   }
  ]
 }

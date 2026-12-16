@@ -1599,20 +1599,22 @@
    "poc": 102800.0,
    "rv_box": 5.2690215059037016,
    "signal_close": 116700.0,
-   "entry": null,
-   "entry_time": null,
-   "stop": null,
-   "t1": null,
-   "t2": null,
-   "risk": null,
+   "entry": 116700.0,
+   "entry_time": "2026-12-16T10:00:00+09:00",
+   "stop": 107364.0,
+   "t1": 126036.0,
+   "t2": 144708.0,
+   "risk": 9336.0,
    "half": false,
    "status": "open",
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-16T09:00:00+09:00",
-   "days": [],
-   "fake_checked": 0,
+   "last_bar": "2026-12-16T10:00:00+09:00",
+   "days": [
+    "2026-12-16"
+   ],
+   "fake_checked": 1,
    "fake_warned": false,
    "uni": "top300",
    "market": "down"
@@ -1627,20 +1629,22 @@
    "poc": 44638.125,
    "rv_box": 3.315860767878261,
    "signal_close": 52100.0,
-   "entry": null,
-   "entry_time": null,
-   "stop": null,
-   "t1": null,
-   "t2": null,
-   "risk": null,
+   "entry": 52100.0,
+   "entry_time": "2026-12-16T10:00:00+09:00",
+   "stop": 47932.0,
+   "t1": 56268.0,
+   "t2": 64604.0,
+   "risk": 4168.0,
    "half": false,
    "status": "open",
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-16T09:00:00+09:00",
-   "days": [],
-   "fake_checked": 0,
+   "last_bar": "2026-12-16T10:00:00+09:00",
+   "days": [
+    "2026-12-16"
+   ],
+   "fake_checked": 1,
    "fake_warned": false,
    "uni": "top300",
    "market": "down"
@@ -2016,7 +2020,9 @@
    "~232140|09",
    "~281820|09",
    "~036540|09",
-   "~082740|09"
+   "~082740|09",
+   "~036540|10",
+   "~097230|10"
   ]
  },
  "skipped": [
@@ -4621,6 +4627,26 @@
    "signal_close": 29900.0,
    "poc": 27118.125,
    "rv_box": 2.106788879340035,
+   "market": "down"
+  },
+  {
+   "code": "036540",
+   "name": "SFA반도체",
+   "uni": "top300",
+   "signal_time": "2026-12-16T10:00:00+09:00",
+   "signal_close": 9470.0,
+   "poc": 8173.5,
+   "rv_box": 6.983860201992043,
+   "market": "down"
+  },
+  {
+   "code": "097230",
+   "name": "HJ중공업",
+   "uni": "top300",
+   "signal_time": "2026-12-16T10:00:00+09:00",
+   "signal_close": 12080.0,
+   "poc": 11418.125,
+   "rv_box": 5.4825627981616325,
    "market": "down"
   }
  ]

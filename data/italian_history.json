@@ -1,14 +1,4 @@
 [
-  "libro",
-  "penna",
-  "villaggio",
-  "fiume",
-  "montagna",
-  "cielo",
-  "sole",
-  "stella",
-  "tempo",
-  "viaggio",
   "casa",
   "amico",
   "amica",
@@ -498,5 +488,15 @@
   "bottiglia",
   "neve",
   "freddo",
-  "caldo"
+  "caldo",
+  "grazie",
+  "pasto",
+  "orologio",
+  "stanza",
+  "sconto",
+  "treno",
+  "valle",
+  "cittadino",
+  "bambino",
+  "dormire"
 ]

@@ -1642,7 +1642,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-17T09:00:00+09:00",
+   "last_bar": "2026-12-17T10:00:00+09:00",
    "days": [
     "2026-12-16",
     "2026-12-17"
@@ -1662,20 +1662,22 @@
    "poc": 67527.5,
    "rv_box": 8.311408930945909,
    "signal_close": 76000.0,
-   "entry": null,
-   "entry_time": null,
-   "stop": null,
-   "t1": null,
-   "t2": null,
-   "risk": null,
+   "entry": 76000.0,
+   "entry_time": "2026-12-17T10:00:00+09:00",
+   "stop": 69920.0,
+   "t1": 82080.0,
+   "t2": 94240.0,
+   "risk": 6080.0,
    "half": false,
    "status": "open",
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-17T09:00:00+09:00",
-   "days": [],
-   "fake_checked": 0,
+   "last_bar": "2026-12-17T10:00:00+09:00",
+   "days": [
+    "2026-12-17"
+   ],
+   "fake_checked": 1,
    "fake_warned": false,
    "uni": "top300",
    "market": "down"
@@ -1690,20 +1692,22 @@
    "poc": 38950.0,
    "rv_box": 8.279664285520276,
    "signal_close": 45050.0,
-   "entry": null,
-   "entry_time": null,
-   "stop": null,
-   "t1": null,
-   "t2": null,
-   "risk": null,
+   "entry": 45200.0,
+   "entry_time": "2026-12-17T10:00:00+09:00",
+   "stop": 41584.0,
+   "t1": 48816.0,
+   "t2": 56048.0,
+   "risk": 3616.0,
    "half": false,
    "status": "open",
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-17T09:00:00+09:00",
-   "days": [],
-   "fake_checked": 0,
+   "last_bar": "2026-12-17T10:00:00+09:00",
+   "days": [
+    "2026-12-17"
+   ],
+   "fake_checked": 1,
    "fake_warned": false,
    "uni": "top300",
    "market": "down"
@@ -2086,7 +2090,10 @@
    "~319660|09",
    "~008930|09",
    "~267260|09",
-   "~103590|09"
+   "~103590|09",
+   "~095610|10",
+   "~064400|10",
+   "~064760|10"
   ]
  },
  "skipped": [
@@ -4801,6 +4808,36 @@
    "signal_close": 64800.0,
    "poc": 62008.75,
    "rv_box": 1.5999015104903107,
+   "market": "down"
+  },
+  {
+   "code": "095610",
+   "name": "테스",
+   "uni": "top300",
+   "signal_time": "2026-12-17T10:00:00+09:00",
+   "signal_close": 97900.0,
+   "poc": 84905.0,
+   "rv_box": 3.2038141535676163,
+   "market": "down"
+  },
+  {
+   "code": "064400",
+   "name": "LG씨엔에스",
+   "uni": "top300",
+   "signal_time": "2026-12-17T10:00:00+09:00",
+   "signal_close": 96500.0,
+   "poc": 92200.0,
+   "rv_box": 2.1008907929874554,
+   "market": "down"
+  },
+  {
+   "code": "064760",
+   "name": "티씨케이",
+   "uni": "top300",
+   "signal_time": "2026-12-17T10:00:00+09:00",
+   "signal_close": 185300.0,
+   "poc": 167380.0,
+   "rv_box": 1.5615794691994886,
    "market": "down"
   }
  ]

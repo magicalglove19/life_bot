@@ -1590,6 +1590,38 @@
    "exit_price": 79600.0
   },
   {
+   "code": "020150",
+   "name": "롯데에너지머티리얼즈",
+   "src": "",
+   "signal_time": "2026-12-16T09:00:00+09:00",
+   "max_stop": 0.08,
+   "level": 50700.0,
+   "poc": 44638.125,
+   "rv_box": 3.315860767878261,
+   "signal_close": 52100.0,
+   "entry": 52100.0,
+   "entry_time": "2026-12-16T10:00:00+09:00",
+   "stop": 47932.0,
+   "t1": 56268.0,
+   "t2": 64604.0,
+   "risk": 4168.0,
+   "half": false,
+   "status": "closed",
+   "r": -1.0,
+   "exit_reason": "손절",
+   "exit_time": "2026-12-17T09:00:00+09:00",
+   "last_bar": "2026-12-17T09:00:00+09:00",
+   "days": [
+    "2026-12-16",
+    "2026-12-17"
+   ],
+   "fake_checked": 3,
+   "fake_warned": false,
+   "uni": "top300",
+   "market": "down",
+   "exit_price": 47932.0
+  },
+  {
    "code": "078600",
    "name": "대주전자재료",
    "src": "",
@@ -1610,9 +1642,10 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-16T14:00:00+09:00",
+   "last_bar": "2026-12-17T09:00:00+09:00",
    "days": [
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17"
    ],
    "fake_checked": 3,
    "fake_warned": false,
@@ -1620,45 +1653,63 @@
    "market": "down"
   },
   {
-   "code": "020150",
-   "name": "롯데에너지머티리얼즈",
+   "code": "240810",
+   "name": "원익IPS",
    "src": "",
-   "signal_time": "2026-12-16T09:00:00+09:00",
+   "signal_time": "2026-12-17T09:00:00+09:00",
    "max_stop": 0.08,
-   "level": 50700.0,
-   "poc": 44638.125,
-   "rv_box": 3.315860767878261,
-   "signal_close": 52100.0,
-   "entry": 52100.0,
-   "entry_time": "2026-12-16T10:00:00+09:00",
-   "stop": 47932.0,
-   "t1": 56268.0,
-   "t2": 64604.0,
-   "risk": 4168.0,
+   "level": 74300.0,
+   "poc": 67527.5,
+   "rv_box": 8.311408930945909,
+   "signal_close": 76000.0,
+   "entry": null,
+   "entry_time": null,
+   "stop": null,
+   "t1": null,
+   "t2": null,
+   "risk": null,
    "half": false,
    "status": "open",
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-16T14:00:00+09:00",
-   "days": [
-    "2026-12-16"
-   ],
-   "fake_checked": 3,
+   "last_bar": "2026-12-17T09:00:00+09:00",
+   "days": [],
+   "fake_checked": 0,
+   "fake_warned": false,
+   "uni": "top300",
+   "market": "down"
+  },
+  {
+   "code": "001450",
+   "name": "현대해상",
+   "src": "",
+   "signal_time": "2026-12-17T09:00:00+09:00",
+   "max_stop": 0.08,
+   "level": 39600.0,
+   "poc": 38950.0,
+   "rv_box": 8.279664285520276,
+   "signal_close": 45050.0,
+   "entry": null,
+   "entry_time": null,
+   "stop": null,
+   "t1": null,
+   "t2": null,
+   "risk": null,
+   "half": false,
+   "status": "open",
+   "r": null,
+   "exit_reason": null,
+   "exit_time": null,
+   "last_bar": "2026-12-17T09:00:00+09:00",
+   "days": [],
+   "fake_checked": 0,
    "fake_warned": false,
    "uni": "top300",
    "market": "down"
   }
  ],
  "signals": {
-  "2026-10-06": [
-   "066570|09",
-   "006400|09",
-   "~009150|09",
-   "~247540|09",
-   "~068270|09",
-   "~373220|09"
-  ],
   "2026-10-07": [
    "373220|10"
   ],
@@ -2027,6 +2078,15 @@
    "~232140|11",
    "~036540|12",
    "~267270|13"
+  ],
+  "2026-12-17": [
+   "240810|09",
+   "001450|09",
+   "~095610|09",
+   "~319660|09",
+   "~008930|09",
+   "~267260|09",
+   "~103590|09"
   ]
  },
  "skipped": [
@@ -4691,6 +4751,56 @@
    "signal_close": 87400.0,
    "poc": 82790.0,
    "rv_box": 2.5245766222057537,
+   "market": "down"
+  },
+  {
+   "code": "095610",
+   "name": "테스",
+   "uni": "top300",
+   "signal_time": "2026-12-17T09:00:00+09:00",
+   "signal_close": 96300.0,
+   "poc": 85065.0,
+   "rv_box": 4.446895269206178,
+   "market": "down"
+  },
+  {
+   "code": "319660",
+   "name": "피에스케이",
+   "uni": "top300",
+   "signal_time": "2026-12-17T09:00:00+09:00",
+   "signal_close": 89200.0,
+   "poc": 80530.0,
+   "rv_box": 2.70420571070896,
+   "market": "down"
+  },
+  {
+   "code": "008930",
+   "name": "한미사이언스",
+   "uni": "top300",
+   "signal_time": "2026-12-17T09:00:00+09:00",
+   "signal_close": 62200.0,
+   "poc": 58776.25,
+   "rv_box": 2.4505671868555003,
+   "market": "down"
+  },
+  {
+   "code": "267260",
+   "name": "HD현대일렉트릭",
+   "uni": "top300",
+   "signal_time": "2026-12-17T09:00:00+09:00",
+   "signal_close": 557500.0,
+   "poc": 525243.75,
+   "rv_box": 2.2306156011991747,
+   "market": "down"
+  },
+  {
+   "code": "103590",
+   "name": "일진전기",
+   "uni": "top300",
+   "signal_time": "2026-12-17T09:00:00+09:00",
+   "signal_close": 64800.0,
+   "poc": 62008.75,
+   "rv_box": 1.5999015104903107,
    "market": "down"
   }
  ]

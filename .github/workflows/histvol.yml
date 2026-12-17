@@ -1,0 +1,54 @@
+name: histvol
+
+# 금요일 13:00 KST — 역사적 거래량 매수 타점.
+# 예약 실행은 두지 않는다. 이 레포 실측으로 GitHub cron 이 1.5~5시간 밀려서
+# 장 마감(15:30) 뒤에 도착하면 "오늘 매수"가 의미가 없다.
+# 맥 launchd 가 금요일 12:55 에 repository_dispatch 로 찌른다.
+#   설치: ./scripts/local/install-trigger.sh histvol 12:55 --days=5
+on:
+  workflow_dispatch:
+  repository_dispatch:
+    types: [histvol]
+  schedule:
+    # 토요일 20:00 UTC (일 05:00 KST) — 시세·시가총액 캐시만 미리 데워 둔다.
+    # 장이 닫혀 있어 예약이 몇 시간 밀려도 상관없다. 금요일 본 실행이 빨라진다.
+    - cron: '0 20 * * 6'
+
+permissions:
+  contents: read
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+
+      - name: Install deps
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      # 20년치 일봉(약 70MB)은 매번 받으면 느리다. 주 단위로 캐시를 이어 쓰고
+      # 부족한 최신 구간만 추가로 받는다. 캐시가 없으면 첫 실행만 몇 분 걸린다.
+      - name: Restore price cache
+        uses: actions/cache@v4
+        with:
+          path: .histvol-cache
+          key: histvol-cache-${{ github.run_id }}
+          restore-keys: |
+            histvol-cache-
+
+      - name: Run 역사적 거래량 screener
+        env:
+          HISTVOL_CACHE: .histvol-cache
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          # 예약(토요일) 실행은 캐시만 데우고 발송하지 않는다.
+          HISTVOL_WARM: ${{ github.event_name == 'schedule' && '1' || '0' }}
+        run: python scripts/histvol_report.py

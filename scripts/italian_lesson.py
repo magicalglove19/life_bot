@@ -121,6 +121,30 @@ SYSTEM = """당신은 이탈리아어 교사입니다. 한국인 학습자를 �
 - 가능하면 주어진 단어를 활용하고, pron 은 문장 전체의 한글 발음"""
 
 
+REVIEW = """당신은 이탈리아어 원어민 교정자입니다. 한국인 학습자용 자료(JSON)를 받아 틀린 곳만 고쳐 같은 구조의 JSON 전체를 돌려줍니다.
+다른 텍스트 금지, 항목을 빼거나 더하지 말 것. 맞는 것은 그대로 두세요.
+
+- it, level 값은 절대 바꾸지 마세요 (단, sentences 의 it 은 문법이 틀렸으면 고칩니다)
+- ex 와 문장: 관사·명사의 성수 일치, 동사 활용, 전치사, 이중부정(문두의 nessuno 뒤에는 non 을 쓰지 않음)을 확인. 어색하면 더 쉬운 문장으로 교체
+- ex 에는 it 단어가 철자 그대로 들어 있어야 합니다
+- ex_ko, ko: 이탈리아어와 뜻이 정확히 맞는 자연스러운 한국어인지 확인
+- pron: 철자대로 한글 발음인지 확인 (예: simbolo 심볼로, regione 레조네, nessuno 네수노, gli 리)"""
+
+
+def review(data: dict) -> dict:
+    """한 번 더 교정받는다. 교정이 실패하면 원본을 그대로 쓴다."""
+    try:
+        fixed = groq_client.chat_json(
+            REVIEW, json.dumps(data, ensure_ascii=False), temperature=0.1, max_tokens=4000
+        )
+        if len(fixed.get("words") or []) == len(data.get("words") or []) and fixed.get("sentences"):
+            return fixed
+        print("[italian] 교정본의 항목 수가 달라 원본 사용", file=sys.stderr)
+    except Exception as e:
+        print(f"[italian] 교정 실패, 원본 사용: {e}", file=sys.stderr)
+    return data
+
+
 def build_user_prompt(words: list[dict]) -> str:
     g_ko = {"m": " 남성", "f": " 여성", "mp": " 남성 복수"}
     rows = "\n".join(
@@ -158,8 +182,9 @@ def generate(words: list[dict]) -> tuple[list[dict], list[dict]]:
             break
         try:
             data = groq_client.chat_json(
-                SYSTEM, build_user_prompt(todo or words), temperature=0.5, max_tokens=4000
+                SYSTEM, build_user_prompt(todo or words), temperature=0.4, max_tokens=4000
             )
+            data = review(data)
         except Exception as e:
             err = e
             print(f"[italian] 생성 실패 ({i+1}/{ATTEMPTS}): {e}", file=sys.stderr)

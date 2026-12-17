@@ -105,7 +105,7 @@ git push -u origin main
 | 시간 | 요일 | Workflow |
 |---|---|---|
 | 05:00 | 월~토 | morning-stocks |
-| 09:00 | 매일 | italian |
+| 07:00 | 매일 | italian |
 | 05:30 | 월~토 | minervini |
 | — | 수동 | kid-english (예약 해제) |
 | — | 수동 | ma8-screener (예약 해제 — 맥 유목민 스크리너 14:40으로 대체) |

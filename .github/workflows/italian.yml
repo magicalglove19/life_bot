@@ -18,7 +18,7 @@ jobs:
     timeout-minutes: 10
     steps:
       - name: 오늘 이미 보냈는지 확인
-        if: github.event_name != 'workflow_dispatch'
+        if: github.event_name != 'workflow_dispatch' && github.event.client_payload.slot != 'dry'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -55,6 +55,8 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          # 보내지 않고 로그로만 확인:  ./scripts/local/trigger.sh italian dry
+          DRY_RUN: ${{ github.event.client_payload.slot == 'dry' && '1' || '' }}
         run: python scripts/italian_lesson.py
 
       - name: Commit updated history

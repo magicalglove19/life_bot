@@ -116,6 +116,29 @@ def _send_chunk(url: str, payload: dict) -> bool:
     return False
 
 
+def send_quiz(question: str, options: list[str], correct: int, explanation: str = "") -> bool:
+    """텔레그램 퀴즈 투표 전송 (보기를 누르면 정답/오답 + 해설이 뜬다). 성공 시 True.
+
+    API 한도: 질문 300자, 보기 2~10개·각 100자, 해설 200자.
+    """
+    token = os.environ.get("TELEGRAM_BOT_TOKEN")
+    chat_id = os.environ.get("TELEGRAM_CHAT_ID")
+    if not token or not chat_id:
+        print("[telegram] TELEGRAM_BOT_TOKEN/CHAT_ID 환경변수 누락", file=sys.stderr)
+        return False
+    url = f"https://api.telegram.org/bot{token}/sendPoll"
+    payload = {
+        "chat_id": chat_id,
+        "question": question[:300],
+        "options": [o[:100] for o in options],
+        "type": "quiz",
+        "correct_option_id": correct,
+    }
+    if explanation:
+        payload["explanation"] = explanation[:200]
+    return _send_chunk(url, payload) is True
+
+
 if __name__ == "__main__":
     # 테스트용: python -m scripts.common.telegram "hello"
     msg = " ".join(sys.argv[1:]) or "✅ Life Bot 테스트 메시지"

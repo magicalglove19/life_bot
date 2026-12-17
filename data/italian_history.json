@@ -1,14 +1,4 @@
 [
-  "casa",
-  "amico",
-  "amica",
-  "famiglia",
-  "parco",
-  "stazione",
-  "vino",
-  "museo",
-  "piscina",
-  "carta",
   "gatto",
   "cane",
   "porta",
@@ -498,5 +488,15 @@
   "valle",
   "cittadino",
   "bambino",
-  "dormire"
+  "dormire",
+  "ristorante",
+  "menu",
+  "tavola",
+  "contadino",
+  "città",
+  "mercato",
+  "trattoria",
+  "pesca",
+  "bicicletta",
+  "autobus"
 ]

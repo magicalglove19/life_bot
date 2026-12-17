@@ -46,6 +46,10 @@ STALE_MIN = 50
 # 시장 국면: KODEX 200 이 전일 기준 20일선 아래면 신호에 경고만 붙인다 (막지는 않음).
 # 2026-10~11 급락장(-30%) 관찰에서 신호가 대부분 손실이었지만, 백테스트 3년에서는 필터 효과가 엇갈려 확정하지 않았다.
 BENCH = "069500"
+# 급락장: KODEX 200 전일 종가가 최근 60거래일 최고 종가보다 이만큼 넘게 빠져 있으면 새 매수 신호를 보내지 않고
+# 장부에만 남긴다 (muted). 2026-12-17 재검증에서 이 구간 신호는 비용 후 평균 -0.24R (173건, 급락 사례는 몇 번뿐).
+CRASH_DD = float(os.environ.get("DUPONT_CRASH_DD", "0.20"))
+CRASH_DAYS = 60
 
 
 # ── 상태 ─────────────────────────────────────────────
@@ -129,6 +133,25 @@ def market_regime(bars, today: dt.date):
     return float(c.iloc[-1]), float(c.iloc[-20:].mean())
 
 
+def drawdown(bars, now: dt.datetime):
+    """KODEX 200 전일 종가의 60거래일 최고 종가 대비 하락률 (예: -0.31). 시세가 없으면 None."""
+    c = pd.Series(dtype=float)
+    try:
+        d = naver.daily(BENCH, now, 130)
+        if not d.empty:
+            c = pd.Series(d["Close"].values, index=d.index.date)
+    except Exception as e:
+        print(f"[dupont] KODEX 200 일봉 실패: {e}", file=sys.stderr)
+    c = c[c.index < now.date()] if len(c) else c
+    if len(c) < 20 and bars is not None:      # 일봉을 못 받으면 1시간봉(60일)으로 대신한다
+        reg = live.regular(bars)
+        c = reg["Close"].groupby(reg.index.date).last()
+        c = c[c.index < now.date()]
+    if len(c) < 20:
+        return None
+    return float(c.iloc[-1] / c.iloc[-CRASH_DAYS:].max() - 1)
+
+
 def regime_line(rg) -> str | None:
     if rg and rg[0] < rg[1]:
         return f"⚠️ <b>시장 하락 국면</b> — KODEX 200 전일 {won(rg[0])}, 20일선 {won(rg[1])} 대비 {pct(rg[0], rg[1])}"
@@ -186,7 +209,7 @@ def holdings(st: dict, ok: dict) -> str:
     """보유 중인 가상 매매의 지금 손익 (마지막으로 마감된 봉 종가 기준)."""
     out = []
     for t in st["trades"]:
-        if t["status"] != "open":
+        if t["status"] != "open" or t.get("muted"):     # 알리지 않은 신호는 보유 현황에도 안 띄운다
             continue
         nm = html.escape(t["name"])
         b = ok.get(t["code"])
@@ -245,6 +268,8 @@ def main() -> int:
     for tr in st["trades"]:
         if tr["status"] == "open" and tr["code"] in ok:
             for kind, info in live.step(tr, ok[tr["code"]]):
+                if tr.get("muted"):           # 급락장이라 안 보낸 신호 — 청산도 장부에만
+                    continue
                 if info["time"].date() < now.date():
                     # 봇이 멈춰 있던 동안 지나간 일 — 지금 일처럼 알리지 않고 날짜를 붙여 한 줄로 정산
                     what = {"t1": "1차 목표", "fake": "돌파 실패", "cancel": "진입 취소"}.get(kind) or tr["exit_reason"]
@@ -280,12 +305,16 @@ def main() -> int:
 
     rg = market_regime(ok.get(BENCH), now.date())
     market = None if rg is None else ("down" if rg[0] < rg[1] else "up")
+    dd = drawdown(ok.get(BENCH), now)
+    crash = dd is not None and dd < -CRASH_DD
+    print(f"[dupont] KODEX 200 60일 고점 대비 {'?' if dd is None else f'{dd:.1%}'} · 신호 발송 {'중지' if crash else '함'}", flush=True)
     sig_texts = []
     for code, sig, key in take:
         name, _, uni = names[code]
-        sig_texts.append(signal_text(name, code, sig))
+        if not crash:
+            sig_texts.append(signal_text(name, code, sig))
         tr = live.new_trade(code, name, "", sig, MAX_STOP)
-        tr["uni"], tr["market"] = uni, market
+        tr["uni"], tr["market"], tr["muted"] = uni, market, crash
         st["trades"].append(tr)
         sent_today.append(key)
     for code, sig, key in skipped:
@@ -302,7 +331,10 @@ def main() -> int:
 
     if not (sig_texts or events):
         # 일이 없어도 매 정각 짧게 알린다 — 봇이 살아 있다는 확인 겸 보유 현황
-        if skipped:                           # 신호는 있었지만 하루 상한에 다 걸린 경우
+        if crash:
+            head = (f"📐 듀퐁 {now:%H:%M} · {bar_lbl} 판정 — 🔇 급락장(KODEX 200 고점 대비 {dd * 100:.0f}%)이라 "
+                    f"매수 신호 중지, 장부에만 기록 (이번 {len(cands)}건)")
+        elif skipped:                         # 신호는 있었지만 하루 상한에 다 걸린 경우
             extra = ", ".join(html.escape(names[c][0]) for c, _, _ in skipped[:5])
             more = f" 외 {len(skipped) - 5}건" if len(skipped) > 5 else ""
             head = (f"📐 듀퐁 {now:%H:%M} · {bar_lbl} 판정 — 신호 {len(skipped)}건, "

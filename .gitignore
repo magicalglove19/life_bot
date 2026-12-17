@@ -9,3 +9,4 @@ venv/
 .idea/
 .vscode/
 scripts/cache/
+.histvol-cache/

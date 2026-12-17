@@ -1642,7 +1642,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-17T11:00:00+09:00",
+   "last_bar": "2026-12-17T12:00:00+09:00",
    "days": [
     "2026-12-16",
     "2026-12-17"
@@ -1673,11 +1673,11 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-17T11:00:00+09:00",
+   "last_bar": "2026-12-17T12:00:00+09:00",
    "days": [
     "2026-12-17"
    ],
-   "fake_checked": 2,
+   "fake_checked": 3,
    "fake_warned": false,
    "uni": "top300",
    "market": "down"
@@ -1703,11 +1703,11 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-17T11:00:00+09:00",
+   "last_bar": "2026-12-17T12:00:00+09:00",
    "days": [
     "2026-12-17"
    ],
-   "fake_checked": 2,
+   "fake_checked": 3,
    "fake_warned": false,
    "uni": "top300",
    "market": "down"

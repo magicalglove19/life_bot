@@ -1642,7 +1642,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-17T10:00:00+09:00",
+   "last_bar": "2026-12-17T11:00:00+09:00",
    "days": [
     "2026-12-16",
     "2026-12-17"
@@ -1673,11 +1673,11 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-17T10:00:00+09:00",
+   "last_bar": "2026-12-17T11:00:00+09:00",
    "days": [
     "2026-12-17"
    ],
-   "fake_checked": 1,
+   "fake_checked": 2,
    "fake_warned": false,
    "uni": "top300",
    "market": "down"
@@ -1703,11 +1703,11 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-17T10:00:00+09:00",
+   "last_bar": "2026-12-17T11:00:00+09:00",
    "days": [
     "2026-12-17"
    ],
-   "fake_checked": 1,
+   "fake_checked": 2,
    "fake_warned": false,
    "uni": "top300",
    "market": "down"
@@ -2093,7 +2093,8 @@
    "~103590|09",
    "~095610|10",
    "~064400|10",
-   "~064760|10"
+   "~064760|10",
+   "~062040|11"
   ]
  },
  "skipped": [
@@ -4838,6 +4839,16 @@
    "signal_close": 185300.0,
    "poc": 167380.0,
    "rv_box": 1.5615794691994886,
+   "market": "down"
+  },
+  {
+   "code": "062040",
+   "name": "산일전기",
+   "uni": "top300",
+   "signal_time": "2026-12-17T11:00:00+09:00",
+   "signal_close": 139700.0,
+   "poc": 130157.5,
+   "rv_box": 1.6109826837812982,
    "market": "down"
   }
  ]

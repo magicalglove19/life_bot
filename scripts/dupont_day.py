@@ -25,6 +25,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SLOTS = [(10, 1), (11, 1), (12, 1), (13, 1), (14, 1), (15, 1)]
 LATE_MIN = 45        # 정각에서 이만큼 지났으면 그 슬롯은 지나간 것으로 본다 (dupont_report 의 지난 봉 기준 50분 안쪽)
 BUDGET_MIN = 340     # 작업 하나가 쓸 수 있는 시간 (GitHub 한도 360분에서 여유)
+HANDOFF_LEAD_MIN = 310   # 다음 슬롯까지 이만큼 안으로 들어온 뒤에만 넘긴다 (BUDGET_MIN - 15 보다 작아야 이어받은 작업이 판정까지 간다)
 WORKFLOW = "dupont-kr.yml"
 
 
@@ -66,12 +67,21 @@ def plan(start: dt.datetime):
     return out
 
 
+def handoff_at(slot: dt.datetime) -> dt.datetime:
+    """이 시각 전에 넘기면 이어받은 작업도 slot 까지 못 버티고 곧바로 또 넘긴다.
+
+    2026-12-16 00:55 에 시작한 작업이 그렇게 04:36 까지 510번 자기를 다시 띄웠다.
+    """
+    return slot - dt.timedelta(minutes=HANDOFF_LEAD_MIN)
+
+
 def main() -> int:
     arg = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--plan=")), None)
     if arg:
         start = dt.datetime.fromisoformat(arg).replace(tzinfo=KST)
         for t, what in plan(start):
-            print(f"{t:%H:%M} {what}")
+            at = f" ({max(start, handoff_at(t)):%H:%M} 이후)" if what == "handoff" else ""
+            print(f"{t:%H:%M} {what}{at}")
         return 0
 
     start = dt.datetime.now(KST)
@@ -85,6 +95,10 @@ def main() -> int:
         if what == "skip":
             continue
         if what == "handoff":
+            wait = (handoff_at(t) - dt.datetime.now(KST)).total_seconds()
+            if wait > 0:
+                print(f"[dupont-day] 너무 일찍 시작함 — {handoff_at(t):%H:%M} 까지 {wait / 60:.0f}분 기다렸다 넘김", flush=True)
+                time.sleep(wait)
             hand_off()
             return 1 if failed else 0
         wait = (t - dt.datetime.now(KST)).total_seconds()

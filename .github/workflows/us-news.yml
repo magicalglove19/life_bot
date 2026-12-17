@@ -10,25 +10,47 @@ on:
 
 permissions:
   contents: read
+  actions: read             # 오늘 이미 보낸 실행이 있는지 조회
 
 jobs:
   run:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - name: 오늘 이미 보냈는지 확인
+        if: github.event_name != 'workflow_dispatch'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # 맥 트리거(repository_dispatch)와 예약(schedule)이 둘 다 돈다. 예약은 몇 시간씩 밀려서
+          # 보통 맥 트리거가 먼저 보낸다. 오늘(KST) 먼저 성공한 실행이 있으면 나머지 단계를 건너뛴다.
+          # 하루는 새벽 4시에 바뀌는 것으로 센다. 자정 기준이면 밀린 전날 예약이 그날 아침 발송을 막는다.
+          since=$(date -u -d "$(TZ=Asia/Seoul date -d '4 hours ago' +%F) 04:00 +0900" +%Y-%m-%dT%H:%M:%SZ)
+          n=$(gh run list -R "$GITHUB_REPOSITORY" -w "$GITHUB_WORKFLOW" --status success \
+                --created ">=$since" --json databaseId \
+                -q "[.[] | select(.databaseId != $GITHUB_RUN_ID)] | length")
+          if [ "${n:-0}" -gt 0 ]; then
+            echo "오늘 이미 성공한 실행이 있어 건너뜁니다."
+            echo "SKIP=1" >> "$GITHUB_ENV"
+          fi
+
       - uses: actions/checkout@v4
+        if: env.SKIP != '1'
 
       - uses: actions/setup-python@v5
+        if: env.SKIP != '1'
         with:
           python-version: '3.11'
           cache: pip
 
       - name: Install deps
+        if: env.SKIP != '1'
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
       - name: Run US news
+        if: env.SKIP != '1'
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}

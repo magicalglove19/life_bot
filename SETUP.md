@@ -106,7 +106,6 @@ git push -u origin main
 |---|---|---|
 | 05:00 | 월~토 | morning-stocks |
 | 09:00 | 매일 | italian |
-| 14:00 | 매일 | us-news |
 | 05:30 | 월~토 | minervini |
 | — | 수동 | kid-english (예약 해제) |
 | — | 수동 | ma8-screener (예약 해제 — 맥 유목민 스크리너 14:40으로 대체) |
@@ -238,7 +237,6 @@ export GROQ_API_KEY="gsk_xxx..."
 
 # 개별 테스트
 python scripts/italian_lesson.py
-python scripts/us_news.py
 python scripts/rsi_report.py
 python scripts/minervini_report.py
 ```

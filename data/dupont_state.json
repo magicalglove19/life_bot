@@ -1675,7 +1675,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-18T11:00:00+09:00",
+   "last_bar": "2026-12-18T12:00:00+09:00",
    "days": [
     "2026-12-17",
     "2026-12-18"
@@ -1706,7 +1706,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-18T11:00:00+09:00",
+   "last_bar": "2026-12-18T12:00:00+09:00",
    "days": [
     "2026-12-17",
     "2026-12-18"
@@ -1737,11 +1737,11 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-18T11:00:00+09:00",
+   "last_bar": "2026-12-18T12:00:00+09:00",
    "days": [
     "2026-12-18"
    ],
-   "fake_checked": 2,
+   "fake_checked": 3,
    "fake_warned": false,
    "uni": "top300",
    "market": "up",
@@ -1768,11 +1768,11 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-18T11:00:00+09:00",
+   "last_bar": "2026-12-18T12:00:00+09:00",
    "days": [
     "2026-12-18"
    ],
-   "fake_checked": 2,
+   "fake_checked": 3,
    "fake_warned": true,
    "uni": "top300",
    "market": "up",

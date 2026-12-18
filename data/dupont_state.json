@@ -1638,11 +1638,11 @@
    "t2": 144708.0,
    "risk": 9336.0,
    "half": false,
-   "status": "open",
-   "r": null,
-   "exit_reason": null,
-   "exit_time": null,
-   "last_bar": "2026-12-18T09:00:00+09:00",
+   "status": "closed",
+   "r": -1.0,
+   "exit_reason": "손절",
+   "exit_time": "2026-12-18T10:00:00+09:00",
+   "last_bar": "2026-12-18T10:00:00+09:00",
    "days": [
     "2026-12-16",
     "2026-12-17",
@@ -1651,7 +1651,8 @@
    "fake_checked": 3,
    "fake_warned": false,
    "uni": "top300",
-   "market": "down"
+   "market": "down",
+   "exit_price": 107364.0
   },
   {
    "code": "240810",
@@ -1674,7 +1675,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-18T09:00:00+09:00",
+   "last_bar": "2026-12-18T10:00:00+09:00",
    "days": [
     "2026-12-17",
     "2026-12-18"
@@ -1705,7 +1706,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-18T09:00:00+09:00",
+   "last_bar": "2026-12-18T10:00:00+09:00",
    "days": [
     "2026-12-17",
     "2026-12-18"
@@ -1725,20 +1726,22 @@
    "poc": 34418.75,
    "rv_box": 22.710226094171333,
    "signal_close": 39700.0,
-   "entry": null,
-   "entry_time": null,
-   "stop": null,
-   "t1": null,
-   "t2": null,
-   "risk": null,
+   "entry": 39800.0,
+   "entry_time": "2026-12-18T10:00:00+09:00",
+   "stop": 36616.0,
+   "t1": 42984.0,
+   "t2": 49352.0,
+   "risk": 3184.0,
    "half": false,
    "status": "open",
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-18T09:00:00+09:00",
-   "days": [],
-   "fake_checked": 0,
+   "last_bar": "2026-12-18T10:00:00+09:00",
+   "days": [
+    "2026-12-18"
+   ],
+   "fake_checked": 1,
    "fake_warned": false,
    "uni": "top300",
    "market": "up",
@@ -1754,21 +1757,23 @@
    "poc": 39350.0,
    "rv_box": 8.487656517633885,
    "signal_close": 41450.0,
-   "entry": null,
-   "entry_time": null,
-   "stop": null,
-   "t1": null,
-   "t2": null,
-   "risk": null,
+   "entry": 41450.0,
+   "entry_time": "2026-12-18T10:00:00+09:00",
+   "stop": 39350.0,
+   "t1": 43550.0,
+   "t2": 47750.0,
+   "risk": 2100.0,
    "half": false,
    "status": "open",
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-18T09:00:00+09:00",
-   "days": [],
-   "fake_checked": 0,
-   "fake_warned": false,
+   "last_bar": "2026-12-18T10:00:00+09:00",
+   "days": [
+    "2026-12-18"
+   ],
+   "fake_checked": 1,
+   "fake_warned": true,
    "uni": "top300",
    "market": "up",
    "muted": true
@@ -2192,37 +2197,13 @@
    "~319660|09",
    "~052690|09",
    "~131970|09",
-   "~062040|09"
+   "~062040|09",
+   "~028050|10",
+   "~095610|10",
+   "~000150|10"
   ]
  },
  "skipped": [
-  {
-   "code": "282330",
-   "name": "BGF리테일",
-   "uni": "top300",
-   "signal_time": "2026-10-15T13:00:00+09:00",
-   "signal_close": 134200.0,
-   "poc": 129798.75,
-   "rv_box": 3.9680904007728564
-  },
-  {
-   "code": "352820",
-   "name": "하이브",
-   "uni": "top300",
-   "signal_time": "2026-10-16T09:00:00+09:00",
-   "signal_close": 180400.0,
-   "poc": 162517.5,
-   "rv_box": 4.674326092645904
-  },
-  {
-   "code": "282330",
-   "name": "BGF리테일",
-   "uni": "top300",
-   "signal_time": "2026-10-16T09:00:00+09:00",
-   "signal_close": 140500.0,
-   "poc": 129933.75,
-   "rv_box": 4.60044858810698
-  },
   {
    "code": "086450",
    "name": "동국제약",
@@ -5176,6 +5157,36 @@
    "signal_close": 141700.0,
    "poc": 130100.0,
    "rv_box": 1.585506759692774,
+   "market": "up"
+  },
+  {
+   "code": "028050",
+   "name": "삼성E&A",
+   "uni": "top300",
+   "signal_time": "2026-12-18T10:00:00+09:00",
+   "signal_close": 72400.0,
+   "poc": 65457.5,
+   "rv_box": 3.4153368409196956,
+   "market": "up"
+  },
+  {
+   "code": "095610",
+   "name": "테스",
+   "uni": "top300",
+   "signal_time": "2026-12-18T10:00:00+09:00",
+   "signal_close": 104600.0,
+   "poc": 84963.75,
+   "rv_box": 1.9389352112720084,
+   "market": "up"
+  },
+  {
+   "code": "000150",
+   "name": "두산",
+   "uni": "top300",
+   "signal_time": "2026-12-18T10:00:00+09:00",
+   "signal_close": 676000.0,
+   "poc": 596037.5,
+   "rv_box": 1.748103577952079,
    "market": "up"
   }
  ]

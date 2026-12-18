@@ -1,5 +1,7 @@
 """매일 07:00 KST — 듀오링고 단어 10개(초급5·중급4·고급1) + 난이도별 문장 3개 + 단어마다 퀴즈 1개(총 10문제).
 
+보내는 순서: 초급 단어·문장 → 초급 퀴즈 → 중급 단어·문장 → 중급 퀴즈 → 고급 단어·문장 → 고급 퀴즈.
+
 단어는 AI 가 고르지 않는다. data/italian_pool.json (듀오링고 이탈리아어 코스 단어를 기본형만
 추린 목록, 2023-08 기준)에서 아직 안 배운 것을 뽑고, AI 는 뜻·발음·예문만 채운다.
 퀴즈의 보기와 정답도 코드가 만든다 — AI 에게 맡기면 정답 번호가 틀리는 일이 생긴다.
@@ -248,7 +250,7 @@ def make_question(w: dict, kind: str, today: list[dict], pool: list[dict]) -> di
         right, opts = w["ko"], [w["ko"]] + _others(w, today, "ko")
     if kind != "article":
         random.shuffle(opts)
-    return {"q": q, "options": opts, "answer": opts.index(right), "explain": explain}
+    return {"q": q, "options": opts, "answer": opts.index(right), "explain": explain, "lv": w["lv"]}
 
 
 def build_quiz(words: list[dict], pool: list[dict]) -> list[dict]:
@@ -261,29 +263,28 @@ def build_quiz(words: list[dict], pool: list[dict]) -> list[dict]:
         kinds[w["it"]] = "blank"
     for i, w in enumerate([w for w in order if w["it"] not in kinds]):
         kinds[w["it"]] = "ko2it" if i % 2 else "it2ko"
+    # 난이도별로 묶는다 (같은 난이도 안에서는 무작위 순서 유지)
+    order.sort(key=lambda w: LEVELS.index(w["lv"]))
     return [make_question(w, kinds[w["it"]], words, pool) for w in order]
 
 
 # ── 메시지 ───────────────────────────────────────────────────
 
-def format_message(words: list[dict], sents: list[dict]) -> str:
-    lines = [f"🇮🇹 <b>이탈리아어 오늘의 학습</b> · {timeutil.stamp()}", ""]
-    lines.append(f"<b>📘 듀오링고 단어 {len(words)}개</b>")
-    cur = None
-    for n, w in enumerate(words, 1):
-        if w["lv"] != cur:
-            cur = w["lv"]
-            lines.append(f"{LEVEL_ICON[cur]} <i>{cur}</i>")
+def format_level(lv: str, words: list[dict], sents: list[dict], first: int = 1, header: bool = False) -> str:
+    """한 난이도의 단어와 문장. header=True 면 맨 위에 오늘의 학습 제목을 붙인다."""
+    lines = []
+    if header:
+        lines += [f"🇮🇹 <b>이탈리아어 오늘의 학습</b> · {timeutil.stamp()}", ""]
+    lw = [w for w in words if w["lv"] == lv]
+    lines.append(f"{LEVEL_ICON[lv]} <b>{lv}</b> — 듀오링고 단어 {len(lw)}개")
+    for n, w in enumerate(lw, first):
         pron = f" [{_esc(w['pron'])}]" if w.get("pron") else ""
         lines.append(f"{n:2d}. <b>{_esc(with_article(w))}</b>{pron} — {_esc(w['ko'])}")
-    if sents:
-        lines += ["", f"<b>💬 문장 {len(sents)}개</b>"]
-    for i, s in enumerate(sents, 1):
-        lv = s["level"]
-        lines.append(f"{i}. {LEVEL_ICON[lv]} <i>{lv}</i>  <b>{_esc(_text(s, 'it'))}</b>")
+    for s in [s for s in sents if s["level"] == lv]:
+        lines += ["", f"<b>💬 {lv} 문장</b>", f"<b>{_esc(_text(s, 'it'))}</b>"]
         if _text(s, "pron"):
-            lines.append(f"   [{_esc(_text(s, 'pron'))}]")
-        lines.append(f"   → {_esc(_text(s, 'ko'))}")
+            lines.append(f"[{_esc(_text(s, 'pron'))}]")
+        lines.append(f"→ {_esc(_text(s, 'ko'))}")
     return "\n".join(lines)
 
 
@@ -291,9 +292,9 @@ def _esc(t: str) -> str:
     return html.escape(t, quote=False)
 
 
-def format_quiz_text(quiz: list[dict], start: int = 1) -> str:
+def format_quiz_text(quiz: list[dict], start: int = 1, title: str = "🧩 퀴즈") -> str:
     """퀴즈 투표를 못 보냈을 때의 대체본 — 정답은 스포일러로 가린다."""
-    lines = ["<b>🧩 오늘의 퀴즈</b> (정답은 가려진 부분을 눌러서 확인)", ""]
+    lines = [f"<b>{title}</b> (정답은 가려진 부분을 눌러서 확인)", ""]
     for i, q in enumerate(quiz, start):
         lines.append(f"<b>Q{i}. {_esc(q['q'])}</b>")
         for j, o in enumerate(q["options"]):
@@ -306,18 +307,20 @@ def format_quiz_text(quiz: list[dict], start: int = 1) -> str:
     return "\n".join(lines).rstrip()
 
 
-def send_quiz(quiz: list[dict]) -> None:
-    """퀴즈 투표로 전송. 첫 문항부터 실패하면 텍스트 퀴즈로 대체한다.
+def send_quiz(quiz: list[dict], lv: str, start: int = 1) -> None:
+    """한 난이도의 퀴즈를 투표로 전송. 투표가 실패하면 그 문항부터 텍스트 퀴즈로 대체한다.
 
     (중간에 실패하면 이미 간 투표와 중복되지 않게 남은 문항만 텍스트로 보낸다.)
     """
     if not quiz:
         return
-    telegram.send(f"<b>🧩 오늘의 퀴즈 {len(quiz)}문제</b> — 보기를 눌러 풀어보세요!")
+    title = f"🧩 {LEVEL_ICON[lv]} {lv} 퀴즈 {len(quiz)}문제"
+    telegram.send(f"<b>{title}</b> — 보기를 눌러 풀어보세요!")
     for i, q in enumerate(quiz):
-        if not telegram.send_quiz(f"Q{i+1}. {q['q']}", q["options"], q["answer"], q["explain"]):
-            print(f"[italian] 퀴즈 투표 실패 → Q{i+1}부터 텍스트로 대체", file=sys.stderr)
-            telegram.send(format_quiz_text(quiz[i:], start=i + 1))
+        n = start + i
+        if not telegram.send_quiz(f"Q{n}. {q['q']}", q["options"], q["answer"], q["explain"]):
+            print(f"[italian] {lv} 퀴즈 투표 실패 → Q{n}부터 텍스트로 대체", file=sys.stderr)
+            telegram.send(format_quiz_text(quiz[i:], start=n, title=title))
             return
 
 
@@ -333,15 +336,22 @@ def main() -> int:
             telegram.send(f"⚠️ 이탈리아어 생성 실패: {_esc(str(e))}")
         return 1
 
-    msg = format_message(words, sents)
-    if os.environ.get("DRY_RUN"):
-        print(msg)
-        print()
-        print(format_quiz_text(quiz))
+    # 초급 단어·문장 → 초급 퀴즈 → 중급 … 순서로 보낸다. 번호는 단어·퀴즈 모두 이어서 센다.
+    dry = bool(os.environ.get("DRY_RUN"))
+    n = 1
+    for lv in LEVELS:
+        lq = [q for q in quiz if q["lv"] == lv]
+        msg = format_level(lv, words, sents, first=n, header=(lv == LEVELS[0]))
+        if dry:
+            print(msg, end="\n\n")
+            print(format_quiz_text(lq, start=n, title=f"🧩 {LEVEL_ICON[lv]} {lv} 퀴즈 {len(lq)}문제"), end="\n\n")
+        else:
+            if not telegram.send(msg):
+                return 1
+            send_quiz(lq, lv, start=n)
+        n += sum(1 for w in words if w["lv"] == lv)
+    if dry:
         return 0
-    if not telegram.send(msg):
-        return 1
-    send_quiz(quiz)
 
     save_history(history + [w["it"] for w in words])
     print(f"[italian] 완료, 누적 {len(history) + len(words)}개 단어")

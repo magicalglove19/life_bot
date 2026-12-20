@@ -1,0 +1,41 @@
+name: judoju-weekly
+
+# 주간 복기 — 지난 월~금의 주도주를 정리해 토요일 아침에 보낸다.
+#
+# judoju 본체와 달리 예약(schedule)만으로 충분하다. 12:00 스냅샷은 정각에
+# 찍혀야 해서 repository_dispatch 가 필요했지만, 주간 복기는 토요일 안에만
+# 오면 된다. 이 레포 실측으로 UTC 22시대 예약은 약 1시간 36분 늦게 도는데,
+# 금 22:00 UTC(= 토 07:00 KST) 로 걸면 토요일 아침 8~9시에 도착한다.
+# 지연이 일요일까지 밀려도 week_range() 가 같은 주를 가리키므로 결과는 같다.
+#
+# 상태 파일을 읽기만 하고 쓰지 않는다. 그래서 contents: write 도 커밋 단계도 없다.
+
+on:
+  schedule:
+    - cron: '0 22 * * 5'       # 금 22:00 UTC → 토 07:00 KST 예약 (실제 08~09시)
+  workflow_dispatch:
+
+concurrency:
+  group: judoju-weekly
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+
+      - name: Install deps
+        run: pip install requests      # common/telegram.py 가 쓴다
+
+      - name: Run 주간 복기
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python scripts/judoju_weekly.py

@@ -1675,7 +1675,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-21T11:00:00+09:00",
+   "last_bar": "2026-12-21T12:00:00+09:00",
    "days": [
     "2026-12-17",
     "2026-12-18",
@@ -1707,7 +1707,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-21T11:00:00+09:00",
+   "last_bar": "2026-12-21T12:00:00+09:00",
    "days": [
     "2026-12-17",
     "2026-12-18",
@@ -1739,7 +1739,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-21T11:00:00+09:00",
+   "last_bar": "2026-12-21T12:00:00+09:00",
    "days": [
     "2026-12-18",
     "2026-12-21"
@@ -1771,7 +1771,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-21T11:00:00+09:00",
+   "last_bar": "2026-12-21T12:00:00+09:00",
    "days": [
     "2026-12-18",
     "2026-12-21"
@@ -1803,11 +1803,11 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-21T11:00:00+09:00",
+   "last_bar": "2026-12-21T12:00:00+09:00",
    "days": [
     "2026-12-21"
    ],
-   "fake_checked": 2,
+   "fake_checked": 3,
    "fake_warned": false,
    "uni": "base40",
    "market": "down",
@@ -1834,11 +1834,11 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-21T11:00:00+09:00",
+   "last_bar": "2026-12-21T12:00:00+09:00",
    "days": [
     "2026-12-21"
    ],
-   "fake_checked": 2,
+   "fake_checked": 3,
    "fake_warned": true,
    "uni": "top300",
    "market": "down",
@@ -2289,20 +2289,11 @@
    "~140410|10",
    "~018260|10",
    "~272210|11",
-   "~000270|11"
+   "~000270|11",
+   "~007340|12"
   ]
  },
  "skipped": [
-  {
-   "code": "138930",
-   "name": "BNK금융지주",
-   "uni": "top300",
-   "signal_time": "2026-11-13T12:00:00+09:00",
-   "signal_close": 13690.0,
-   "poc": 12788.5,
-   "rv_box": 1.8280466656382282,
-   "market": "down"
-  },
   {
    "code": "105560",
    "name": "KB금융",
@@ -5291,6 +5282,16 @@
    "signal_close": 103600.0,
    "poc": 97477.5,
    "rv_box": 1.8169854721401826,
+   "market": "down"
+  },
+  {
+   "code": "007340",
+   "name": "DN오토모티브",
+   "uni": "top300",
+   "signal_time": "2026-12-21T12:00:00+09:00",
+   "signal_close": 48050.0,
+   "poc": 43193.125,
+   "rv_box": 1.9855899249893378,
    "market": "down"
   }
  ]

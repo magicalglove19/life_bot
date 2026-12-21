@@ -1675,7 +1675,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-21T09:00:00+09:00",
+   "last_bar": "2026-12-21T10:00:00+09:00",
    "days": [
     "2026-12-17",
     "2026-12-18",
@@ -1707,7 +1707,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-21T09:00:00+09:00",
+   "last_bar": "2026-12-21T10:00:00+09:00",
    "days": [
     "2026-12-17",
     "2026-12-18",
@@ -1739,7 +1739,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-21T09:00:00+09:00",
+   "last_bar": "2026-12-21T10:00:00+09:00",
    "days": [
     "2026-12-18",
     "2026-12-21"
@@ -1771,7 +1771,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-21T09:00:00+09:00",
+   "last_bar": "2026-12-21T10:00:00+09:00",
    "days": [
     "2026-12-18",
     "2026-12-21"
@@ -1792,20 +1792,22 @@
    "poc": 271043.75,
    "rv_box": 6.955813912190618,
    "signal_close": 295500.0,
-   "entry": null,
-   "entry_time": null,
-   "stop": null,
-   "t1": null,
-   "t2": null,
-   "risk": null,
+   "entry": 296000.0,
+   "entry_time": "2026-12-21T10:00:00+09:00",
+   "stop": 272320.0,
+   "t1": 319680.0,
+   "t2": 367040.0,
+   "risk": 23680.0,
    "half": false,
    "status": "open",
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-21T09:00:00+09:00",
-   "days": [],
-   "fake_checked": 0,
+   "last_bar": "2026-12-21T10:00:00+09:00",
+   "days": [
+    "2026-12-21"
+   ],
+   "fake_checked": 1,
    "fake_warned": false,
    "uni": "base40",
    "market": "down",
@@ -1821,21 +1823,23 @@
    "poc": 3588.1875,
    "rv_box": 6.613377819429105,
    "signal_close": 3820.0,
-   "entry": null,
-   "entry_time": null,
-   "stop": null,
-   "t1": null,
-   "t2": null,
-   "risk": null,
+   "entry": 3817.0,
+   "entry_time": "2026-12-21T10:00:00+09:00",
+   "stop": 3588.1875,
+   "t1": 4045.8125,
+   "t2": 4503.4375,
+   "risk": 228.8125,
    "half": false,
    "status": "open",
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-21T09:00:00+09:00",
-   "days": [],
-   "fake_checked": 0,
-   "fake_warned": false,
+   "last_bar": "2026-12-21T10:00:00+09:00",
+   "days": [
+    "2026-12-21"
+   ],
+   "fake_checked": 1,
+   "fake_warned": true,
    "uni": "top300",
    "market": "down",
    "muted": true
@@ -2280,40 +2284,13 @@
    "~034020|09",
    "~011210|09",
    "~083650|09",
-   "~347850|09"
+   "~347850|09",
+   "~307950|10",
+   "~140410|10",
+   "~018260|10"
   ]
  },
  "skipped": [
-  {
-   "code": "280360",
-   "name": "롯데웰푸드",
-   "uni": "top300",
-   "signal_time": "2026-11-12T13:00:00+09:00",
-   "signal_close": 131000.0,
-   "poc": 119022.5,
-   "rv_box": 1.787352071005917,
-   "market": "down"
-  },
-  {
-   "code": "178320",
-   "name": "서진시스템",
-   "uni": "top300",
-   "signal_time": "2026-11-13T09:00:00+09:00",
-   "signal_close": 33200.0,
-   "poc": 28407.5,
-   "rv_box": 2.6250194320262676,
-   "market": "down"
-  },
-  {
-   "code": "086790",
-   "name": "하나금융지주",
-   "uni": "base40",
-   "signal_time": "2026-11-13T09:00:00+09:00",
-   "signal_close": 124900.0,
-   "poc": 118355.0,
-   "rv_box": 2.0423297611916365,
-   "market": "down"
-  },
   {
    "code": "097230",
    "name": "HJ중공업",
@@ -5282,6 +5259,36 @@
    "signal_close": 40750.0,
    "poc": 32840.625,
    "rv_box": 1.546689471197173,
+   "market": "down"
+  },
+  {
+   "code": "307950",
+   "name": "현대오토에버",
+   "uni": "top300",
+   "signal_time": "2026-12-21T10:00:00+09:00",
+   "signal_close": 488500.0,
+   "poc": 433143.75,
+   "rv_box": 4.444777632756965,
+   "market": "down"
+  },
+  {
+   "code": "140410",
+   "name": "메지온",
+   "uni": "top300",
+   "signal_time": "2026-12-21T10:00:00+09:00",
+   "signal_close": 68200.0,
+   "poc": 64068.75,
+   "rv_box": 2.252308200119653,
+   "market": "down"
+  },
+  {
+   "code": "018260",
+   "name": "삼성에스디에스",
+   "uni": "base40",
+   "signal_time": "2026-12-21T10:00:00+09:00",
+   "signal_close": 310500.0,
+   "poc": 285275.0,
+   "rv_box": 1.730493826717482,
    "market": "down"
   }
  ]

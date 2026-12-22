@@ -1709,7 +1709,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-22T11:00:00+09:00",
+   "last_bar": "2026-12-22T12:00:00+09:00",
    "days": [
     "2026-12-17",
     "2026-12-18",
@@ -1742,7 +1742,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-22T11:00:00+09:00",
+   "last_bar": "2026-12-22T12:00:00+09:00",
    "days": [
     "2026-12-17",
     "2026-12-18",
@@ -1775,7 +1775,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-22T11:00:00+09:00",
+   "last_bar": "2026-12-22T12:00:00+09:00",
    "days": [
     "2026-12-18",
     "2026-12-21",
@@ -1808,7 +1808,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-22T11:00:00+09:00",
+   "last_bar": "2026-12-22T12:00:00+09:00",
    "days": [
     "2026-12-21",
     "2026-12-22"
@@ -1840,7 +1840,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-22T11:00:00+09:00",
+   "last_bar": "2026-12-22T12:00:00+09:00",
    "days": [
     "2026-12-21",
     "2026-12-22"
@@ -1872,12 +1872,12 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-22T11:00:00+09:00",
+   "last_bar": "2026-12-22T12:00:00+09:00",
    "days": [
     "2026-12-22"
    ],
-   "fake_checked": 2,
-   "fake_warned": false,
+   "fake_checked": 3,
+   "fake_warned": true,
    "uni": "top300",
    "market": "up",
    "muted": true
@@ -1903,11 +1903,11 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-22T11:00:00+09:00",
+   "last_bar": "2026-12-22T12:00:00+09:00",
    "days": [
     "2026-12-22"
    ],
-   "fake_checked": 2,
+   "fake_checked": 3,
    "fake_warned": false,
    "uni": "top300",
    "market": "up",

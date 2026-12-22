@@ -1655,6 +1655,40 @@
    "exit_price": 107364.0
   },
   {
+   "code": "071970",
+   "name": "HD현대마린엔진",
+   "src": "",
+   "signal_time": "2026-12-18T09:00:00+09:00",
+   "max_stop": 0.08,
+   "level": 41000.0,
+   "poc": 39350.0,
+   "rv_box": 8.487656517633885,
+   "signal_close": 41450.0,
+   "entry": 41450.0,
+   "entry_time": "2026-12-18T10:00:00+09:00",
+   "stop": 39350.0,
+   "t1": 43550.0,
+   "t2": 47750.0,
+   "risk": 2100.0,
+   "half": false,
+   "status": "closed",
+   "r": -1.0,
+   "exit_reason": "손절",
+   "exit_time": "2026-12-22T11:00:00+09:00",
+   "last_bar": "2026-12-22T11:00:00+09:00",
+   "days": [
+    "2026-12-18",
+    "2026-12-21",
+    "2026-12-22"
+   ],
+   "fake_checked": 3,
+   "fake_warned": true,
+   "uni": "top300",
+   "market": "up",
+   "muted": true,
+   "exit_price": 39350.0
+  },
+  {
    "code": "240810",
    "name": "원익IPS",
    "src": "",
@@ -1675,7 +1709,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-22T10:00:00+09:00",
+   "last_bar": "2026-12-22T11:00:00+09:00",
    "days": [
     "2026-12-17",
     "2026-12-18",
@@ -1708,7 +1742,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-22T10:00:00+09:00",
+   "last_bar": "2026-12-22T11:00:00+09:00",
    "days": [
     "2026-12-17",
     "2026-12-18",
@@ -1741,7 +1775,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-22T10:00:00+09:00",
+   "last_bar": "2026-12-22T11:00:00+09:00",
    "days": [
     "2026-12-18",
     "2026-12-21",
@@ -1749,39 +1783,6 @@
    ],
    "fake_checked": 3,
    "fake_warned": false,
-   "uni": "top300",
-   "market": "up",
-   "muted": true
-  },
-  {
-   "code": "071970",
-   "name": "HD현대마린엔진",
-   "src": "",
-   "signal_time": "2026-12-18T09:00:00+09:00",
-   "max_stop": 0.08,
-   "level": 41000.0,
-   "poc": 39350.0,
-   "rv_box": 8.487656517633885,
-   "signal_close": 41450.0,
-   "entry": 41450.0,
-   "entry_time": "2026-12-18T10:00:00+09:00",
-   "stop": 39350.0,
-   "t1": 43550.0,
-   "t2": 47750.0,
-   "risk": 2100.0,
-   "half": false,
-   "status": "open",
-   "r": null,
-   "exit_reason": null,
-   "exit_time": null,
-   "last_bar": "2026-12-22T10:00:00+09:00",
-   "days": [
-    "2026-12-18",
-    "2026-12-21",
-    "2026-12-22"
-   ],
-   "fake_checked": 3,
-   "fake_warned": true,
    "uni": "top300",
    "market": "up",
    "muted": true
@@ -1807,7 +1808,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-22T10:00:00+09:00",
+   "last_bar": "2026-12-22T11:00:00+09:00",
    "days": [
     "2026-12-21",
     "2026-12-22"
@@ -1839,7 +1840,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-22T10:00:00+09:00",
+   "last_bar": "2026-12-22T11:00:00+09:00",
    "days": [
     "2026-12-21",
     "2026-12-22"
@@ -1871,11 +1872,11 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-22T10:00:00+09:00",
+   "last_bar": "2026-12-22T11:00:00+09:00",
    "days": [
     "2026-12-22"
    ],
-   "fake_checked": 1,
+   "fake_checked": 2,
    "fake_warned": false,
    "uni": "top300",
    "market": "up",
@@ -1902,11 +1903,11 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-22T10:00:00+09:00",
+   "last_bar": "2026-12-22T11:00:00+09:00",
    "days": [
     "2026-12-22"
    ],
-   "fake_checked": 1,
+   "fake_checked": 2,
    "fake_warned": false,
    "uni": "top300",
    "market": "up",
@@ -2377,30 +2378,12 @@
    "~329180|09",
    "~009540|09",
    "~012450|09",
-   "~0126Z0|10"
+   "~0126Z0|10",
+   "~0126Z0|11",
+   "~004170|11"
   ]
  },
  "skipped": [
-  {
-   "code": "012750",
-   "name": "에스원",
-   "uni": "top300",
-   "signal_time": "2026-11-19T10:00:00+09:00",
-   "signal_close": 107300.0,
-   "poc": 98218.75,
-   "rv_box": 2.7297755627290172,
-   "market": "down"
-  },
-  {
-   "code": "271560",
-   "name": "오리온",
-   "uni": "top300",
-   "signal_time": "2026-11-19T10:00:00+09:00",
-   "signal_close": 118500.0,
-   "poc": 114102.5,
-   "rv_box": 1.5761025314440376,
-   "market": "down"
-  },
   {
    "code": "145020",
    "name": "휴젤",
@@ -5379,6 +5362,26 @@
    "signal_close": 391000.0,
    "poc": 354312.5,
    "rv_box": 13.13796479624029,
+   "market": "up"
+  },
+  {
+   "code": "0126Z0",
+   "name": "삼성에피스홀딩스",
+   "uni": "top300",
+   "signal_time": "2026-12-22T11:00:00+09:00",
+   "signal_close": 398500.0,
+   "poc": 360256.25,
+   "rv_box": 9.214914600903692,
+   "market": "up"
+  },
+  {
+   "code": "004170",
+   "name": "신세계",
+   "uni": "top300",
+   "signal_time": "2026-12-22T11:00:00+09:00",
+   "signal_close": 279500.0,
+   "poc": 251912.5,
+   "rv_box": 1.8389426980969976,
    "market": "up"
   }
  ]

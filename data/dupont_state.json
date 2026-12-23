@@ -1741,12 +1741,13 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-22T14:00:00+09:00",
+   "last_bar": "2026-12-23T09:00:00+09:00",
    "days": [
     "2026-12-17",
     "2026-12-18",
     "2026-12-21",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-23"
    ],
    "fake_checked": 3,
    "fake_warned": false,
@@ -1774,12 +1775,13 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-22T14:00:00+09:00",
+   "last_bar": "2026-12-23T09:00:00+09:00",
    "days": [
     "2026-12-17",
     "2026-12-18",
     "2026-12-21",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-23"
    ],
    "fake_checked": 3,
    "fake_warned": false,
@@ -1807,11 +1809,12 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-22T14:00:00+09:00",
+   "last_bar": "2026-12-23T09:00:00+09:00",
    "days": [
     "2026-12-18",
     "2026-12-21",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-23"
    ],
    "fake_checked": 3,
    "fake_warned": false,
@@ -1840,10 +1843,11 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-22T14:00:00+09:00",
+   "last_bar": "2026-12-23T09:00:00+09:00",
    "days": [
     "2026-12-21",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-23"
    ],
    "fake_checked": 3,
    "fake_warned": false,
@@ -1872,10 +1876,11 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-22T14:00:00+09:00",
+   "last_bar": "2026-12-23T09:00:00+09:00",
    "days": [
     "2026-12-21",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-23"
    ],
    "fake_checked": 3,
    "fake_warned": true,
@@ -1904,29 +1909,77 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-22T14:00:00+09:00",
+   "last_bar": "2026-12-23T09:00:00+09:00",
    "days": [
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-23"
    ],
    "fake_checked": 3,
    "fake_warned": true,
    "uni": "top300",
    "market": "up",
    "muted": true
+  },
+  {
+   "code": "229640",
+   "name": "LS에코에너지",
+   "src": "",
+   "signal_time": "2026-12-23T09:00:00+09:00",
+   "max_stop": 0.08,
+   "level": 42350.0,
+   "poc": 39869.375,
+   "rv_box": 51.708850699013695,
+   "signal_close": 47700.0,
+   "entry": null,
+   "entry_time": null,
+   "stop": null,
+   "t1": null,
+   "t2": null,
+   "risk": null,
+   "half": false,
+   "status": "open",
+   "r": null,
+   "exit_reason": null,
+   "exit_time": null,
+   "last_bar": "2026-12-23T09:00:00+09:00",
+   "days": [],
+   "fake_checked": 0,
+   "fake_warned": false,
+   "uni": "top300",
+   "market": "down",
+   "muted": true
+  },
+  {
+   "code": "010130",
+   "name": "고려아연",
+   "src": "",
+   "signal_time": "2026-12-23T09:00:00+09:00",
+   "max_stop": 0.08,
+   "level": 1019000.0,
+   "poc": 971187.5,
+   "rv_box": 11.04599510318293,
+   "signal_close": 1047000.0,
+   "entry": null,
+   "entry_time": null,
+   "stop": null,
+   "t1": null,
+   "t2": null,
+   "risk": null,
+   "half": false,
+   "status": "open",
+   "r": null,
+   "exit_reason": null,
+   "exit_time": null,
+   "last_bar": "2026-12-23T09:00:00+09:00",
+   "days": [],
+   "fake_checked": 0,
+   "fake_warned": false,
+   "uni": "base40",
+   "market": "down",
+   "muted": true
   }
  ],
  "signals": {
-  "2026-10-12": [
-   "028670|09",
-   "086450|10",
-   "~011200|10",
-   "~111770|10",
-   "~300720|10",
-   "~011200|13",
-   "~300720|13",
-   "~012750|13",
-   "~005830|13"
-  ],
   "2026-10-13": [
    "300720|09",
    "005830|09",
@@ -2382,189 +2435,31 @@
    "~0126Z0|10",
    "~0126Z0|11",
    "~004170|11"
+  ],
+  "2026-12-23": [
+   "229640|09",
+   "010130|09",
+   "~034020|09",
+   "~047040|09",
+   "~051600|09",
+   "~006260|09",
+   "~140410|09",
+   "~004020|09",
+   "~006040|09",
+   "~006360|09",
+   "~028260|09",
+   "~005490|09",
+   "~375500|09",
+   "~004170|09",
+   "~064350|09",
+   "~007310|09",
+   "~012630|09",
+   "~298020|09",
+   "~009970|09",
+   "~001740|09"
   ]
  },
  "skipped": [
-  {
-   "code": "145020",
-   "name": "휴젤",
-   "uni": "top300",
-   "signal_time": "2026-11-19T14:00:00+09:00",
-   "signal_close": 211500.0,
-   "poc": 193038.75,
-   "rv_box": 1.6735754159067042,
-   "market": "down"
-  },
-  {
-   "code": "145020",
-   "name": "휴젤",
-   "uni": "top300",
-   "signal_time": "2026-11-19T14:00:00+09:00",
-   "signal_close": 211500.0,
-   "poc": 193038.75,
-   "rv_box": 1.6735754159067042,
-   "market": "down"
-  },
-  {
-   "code": "195940",
-   "name": "HK이노엔",
-   "uni": "top300",
-   "signal_time": "2026-11-20T10:00:00+09:00",
-   "signal_close": 38250.0,
-   "poc": 36358.125,
-   "rv_box": 2.1370793004327284,
-   "market": "down"
-  },
-  {
-   "code": "293490",
-   "name": "카카오게임즈",
-   "uni": "top300",
-   "signal_time": "2026-11-20T11:00:00+09:00",
-   "signal_close": 12630.0,
-   "poc": 11652.0,
-   "rv_box": 2.03790201578707,
-   "market": "down"
-  },
-  {
-   "code": "195940",
-   "name": "HK이노엔",
-   "uni": "top300",
-   "signal_time": "2026-11-20T13:00:00+09:00",
-   "signal_close": 39550.0,
-   "poc": 36317.5,
-   "rv_box": 3.392914475266027,
-   "market": "down"
-  },
-  {
-   "code": "293490",
-   "name": "카카오게임즈",
-   "uni": "top300",
-   "signal_time": "2026-11-20T13:00:00+09:00",
-   "signal_close": 12860.0,
-   "poc": 11669.625,
-   "rv_box": 2.518602879585007,
-   "market": "down"
-  },
-  {
-   "code": "097950",
-   "name": "CJ제일제당",
-   "uni": "top300",
-   "signal_time": "2026-11-25T12:00:00+09:00",
-   "signal_close": 190100.0,
-   "poc": 185436.25,
-   "rv_box": 1.7424664414943798,
-   "market": "down"
-  },
-  {
-   "code": "002790",
-   "name": "아모레퍼시픽홀딩스",
-   "uni": "top300",
-   "signal_time": "2026-11-25T12:00:00+09:00",
-   "signal_close": 29400.0,
-   "poc": 27912.5,
-   "rv_box": 1.6025464955379178,
-   "market": "down"
-  },
-  {
-   "code": "192820",
-   "name": "코스맥스",
-   "uni": "top300",
-   "signal_time": "2026-11-25T12:00:00+09:00",
-   "signal_close": 326500.0,
-   "poc": 291262.5,
-   "rv_box": 1.5110364363759303,
-   "market": "down"
-  },
-  {
-   "code": "443060",
-   "name": "HD현대마린솔루션",
-   "uni": "top300",
-   "signal_time": "2026-11-25T13:00:00+09:00",
-   "signal_close": 190000.0,
-   "poc": 183086.25,
-   "rv_box": 1.9436493605336596,
-   "market": "down"
-  },
-  {
-   "code": "483650",
-   "name": "달바글로벌",
-   "uni": "top300",
-   "signal_time": "2026-11-25T13:00:00+09:00",
-   "signal_close": 137800.0,
-   "poc": 125526.25,
-   "rv_box": 1.6653766611813268,
-   "market": "down"
-  },
-  {
-   "code": "323410",
-   "name": "카카오뱅크",
-   "uni": "top300",
-   "signal_time": "2026-11-25T14:00:00+09:00",
-   "signal_close": 21950.0,
-   "poc": 21558.75,
-   "rv_box": 2.7975964488857548,
-   "market": "down"
-  },
-  {
-   "code": "443060",
-   "name": "HD현대마린솔루션",
-   "uni": "top300",
-   "signal_time": "2026-11-25T14:00:00+09:00",
-   "signal_close": 191000.0,
-   "poc": 183247.5,
-   "rv_box": 2.5834424902494666,
-   "market": "down"
-  },
-  {
-   "code": "323410",
-   "name": "카카오뱅크",
-   "uni": "top300",
-   "signal_time": "2026-11-25T14:00:00+09:00",
-   "signal_close": 21950.0,
-   "poc": 21558.75,
-   "rv_box": 2.7975964488857548,
-   "market": "down"
-  },
-  {
-   "code": "443060",
-   "name": "HD현대마린솔루션",
-   "uni": "top300",
-   "signal_time": "2026-11-25T14:00:00+09:00",
-   "signal_close": 191000.0,
-   "poc": 183247.5,
-   "rv_box": 2.5834424902494666,
-   "market": "down"
-  },
-  {
-   "code": "039490",
-   "name": "키움증권",
-   "uni": "top300",
-   "signal_time": "2026-11-26T13:00:00+09:00",
-   "signal_close": 207500.0,
-   "poc": 195362.5,
-   "rv_box": 1.8963506637345704,
-   "market": "down"
-  },
-  {
-   "code": "218410",
-   "name": "RFHIC",
-   "uni": "top300",
-   "signal_time": "2026-11-26T13:00:00+09:00",
-   "signal_close": 61300.0,
-   "poc": 57455.0,
-   "rv_box": 1.6098689308995868,
-   "market": "down"
-  },
-  {
-   "code": "323410",
-   "name": "카카오뱅크",
-   "uni": "top300",
-   "signal_time": "2026-11-26T14:00:00+09:00",
-   "signal_close": 22250.0,
-   "poc": 21665.625,
-   "rv_box": 1.9685591076101554,
-   "market": "down"
-  },
   {
    "code": "323410",
    "name": "카카오뱅크",
@@ -5384,6 +5279,186 @@
    "poc": 251912.5,
    "rv_box": 1.8389426980969976,
    "market": "up"
+  },
+  {
+   "code": "034020",
+   "name": "두산에너빌리티",
+   "uni": "base40",
+   "signal_time": "2026-12-23T09:00:00+09:00",
+   "signal_close": 56300.0,
+   "poc": 51934.375,
+   "rv_box": 10.72891117169066,
+   "market": "down"
+  },
+  {
+   "code": "047040",
+   "name": "대우건설",
+   "uni": "top300",
+   "signal_time": "2026-12-23T09:00:00+09:00",
+   "signal_close": 11860.0,
+   "poc": 11509.75,
+   "rv_box": 6.955710061269348,
+   "market": "down"
+  },
+  {
+   "code": "051600",
+   "name": "한전KPS",
+   "uni": "top300",
+   "signal_time": "2026-12-23T09:00:00+09:00",
+   "signal_close": 37600.0,
+   "poc": 36661.875,
+   "rv_box": 4.844667886083757,
+   "market": "down"
+  },
+  {
+   "code": "006260",
+   "name": "LS",
+   "uni": "top300",
+   "signal_time": "2026-12-23T09:00:00+09:00",
+   "signal_close": 233500.0,
+   "poc": 223418.75,
+   "rv_box": 3.8921261766747146,
+   "market": "down"
+  },
+  {
+   "code": "140410",
+   "name": "메지온",
+   "uni": "top300",
+   "signal_time": "2026-12-23T09:00:00+09:00",
+   "signal_close": 72000.0,
+   "poc": 65193.75,
+   "rv_box": 3.611060636430564,
+   "market": "down"
+  },
+  {
+   "code": "004020",
+   "name": "현대제철",
+   "uni": "top300",
+   "signal_time": "2026-12-23T09:00:00+09:00",
+   "signal_close": 31500.0,
+   "poc": 29784.375,
+   "rv_box": 3.552087261138749,
+   "market": "down"
+  },
+  {
+   "code": "006040",
+   "name": "동원산업",
+   "uni": "top300",
+   "signal_time": "2026-12-23T09:00:00+09:00",
+   "signal_close": 39400.0,
+   "poc": 35813.75,
+   "rv_box": 3.037260226694761,
+   "market": "down"
+  },
+  {
+   "code": "006360",
+   "name": "GS건설",
+   "uni": "top300",
+   "signal_time": "2026-12-23T09:00:00+09:00",
+   "signal_close": 31450.0,
+   "poc": 30353.75,
+   "rv_box": 2.647488619197274,
+   "market": "down"
+  },
+  {
+   "code": "028260",
+   "name": "삼성물산",
+   "uni": "base40",
+   "signal_time": "2026-12-23T09:00:00+09:00",
+   "signal_close": 323000.0,
+   "poc": 293431.25,
+   "rv_box": 2.5358416748496975,
+   "market": "down"
+  },
+  {
+   "code": "005490",
+   "name": "POSCO홀딩스",
+   "uni": "base40",
+   "signal_time": "2026-12-23T09:00:00+09:00",
+   "signal_close": 281000.0,
+   "poc": 274218.75,
+   "rv_box": 2.4375855993963107,
+   "market": "down"
+  },
+  {
+   "code": "375500",
+   "name": "DL이앤씨",
+   "uni": "top300",
+   "signal_time": "2026-12-23T09:00:00+09:00",
+   "signal_close": 51700.0,
+   "poc": 48228.75,
+   "rv_box": 2.4285991715433757,
+   "market": "down"
+  },
+  {
+   "code": "004170",
+   "name": "신세계",
+   "uni": "top300",
+   "signal_time": "2026-12-23T09:00:00+09:00",
+   "signal_close": 294500.0,
+   "poc": 240343.75,
+   "rv_box": 2.404736784161177,
+   "market": "down"
+  },
+  {
+   "code": "064350",
+   "name": "현대로템",
+   "uni": "top300",
+   "signal_time": "2026-12-23T09:00:00+09:00",
+   "signal_close": 74000.0,
+   "poc": 67701.25,
+   "rv_box": 2.3047102612258836,
+   "market": "down"
+  },
+  {
+   "code": "007310",
+   "name": "오뚜기",
+   "uni": "top300",
+   "signal_time": "2026-12-23T09:00:00+09:00",
+   "signal_close": 314500.0,
+   "poc": 304006.25,
+   "rv_box": 2.1932114882506526,
+   "market": "down"
+  },
+  {
+   "code": "012630",
+   "name": "HDC",
+   "uni": "top300",
+   "signal_time": "2026-12-23T09:00:00+09:00",
+   "signal_close": 22850.0,
+   "poc": 21871.25,
+   "rv_box": 1.9491587791565306,
+   "market": "down"
+  },
+  {
+   "code": "298020",
+   "name": "효성티앤씨",
+   "uni": "top300",
+   "signal_time": "2026-12-23T09:00:00+09:00",
+   "signal_close": 288000.0,
+   "poc": 266281.25,
+   "rv_box": 1.75580831624091,
+   "market": "down"
+  },
+  {
+   "code": "009970",
+   "name": "영원무역홀딩스",
+   "uni": "top300",
+   "signal_time": "2026-12-23T09:00:00+09:00",
+   "signal_close": 178700.0,
+   "poc": 165116.25,
+   "rv_box": 1.5567179793752803,
+   "market": "down"
+  },
+  {
+   "code": "001740",
+   "name": "SK네트웍스",
+   "uni": "top300",
+   "signal_time": "2026-12-23T09:00:00+09:00",
+   "signal_close": 5980.0,
+   "poc": 5658.625,
+   "rv_box": 1.5534377626972906,
+   "market": "down"
   }
  ]
 }

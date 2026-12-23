@@ -1737,11 +1737,11 @@
    "t2": 94240.0,
    "risk": 6080.0,
    "half": false,
-   "status": "open",
-   "r": null,
-   "exit_reason": null,
-   "exit_time": null,
-   "last_bar": "2026-12-23T11:00:00+09:00",
+   "status": "closed",
+   "r": -1.0,
+   "exit_reason": "손절",
+   "exit_time": "2026-12-23T12:00:00+09:00",
+   "last_bar": "2026-12-23T12:00:00+09:00",
    "days": [
     "2026-12-17",
     "2026-12-18",
@@ -1752,7 +1752,8 @@
    "fake_checked": 3,
    "fake_warned": false,
    "uni": "top300",
-   "market": "down"
+   "market": "down",
+   "exit_price": 69920.0
   },
   {
    "code": "001450",
@@ -1775,7 +1776,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-23T11:00:00+09:00",
+   "last_bar": "2026-12-23T12:00:00+09:00",
    "days": [
     "2026-12-17",
     "2026-12-18",
@@ -1809,7 +1810,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-23T11:00:00+09:00",
+   "last_bar": "2026-12-23T12:00:00+09:00",
    "days": [
     "2026-12-18",
     "2026-12-21",
@@ -1843,7 +1844,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-23T11:00:00+09:00",
+   "last_bar": "2026-12-23T12:00:00+09:00",
    "days": [
     "2026-12-21",
     "2026-12-22",
@@ -1876,7 +1877,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-23T11:00:00+09:00",
+   "last_bar": "2026-12-23T12:00:00+09:00",
    "days": [
     "2026-12-21",
     "2026-12-22",
@@ -1909,7 +1910,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-23T11:00:00+09:00",
+   "last_bar": "2026-12-23T12:00:00+09:00",
    "days": [
     "2026-12-22",
     "2026-12-23"
@@ -1941,11 +1942,11 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-23T11:00:00+09:00",
+   "last_bar": "2026-12-23T12:00:00+09:00",
    "days": [
     "2026-12-23"
    ],
-   "fake_checked": 2,
+   "fake_checked": 3,
    "fake_warned": false,
    "uni": "top300",
    "market": "down",
@@ -1972,11 +1973,11 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-23T11:00:00+09:00",
+   "last_bar": "2026-12-23T12:00:00+09:00",
    "days": [
     "2026-12-23"
    ],
-   "fake_checked": 2,
+   "fake_checked": 3,
    "fake_warned": false,
    "uni": "base40",
    "market": "down",

@@ -1807,11 +1807,11 @@
    "t2": 49352.0,
    "risk": 3184.0,
    "half": false,
-   "status": "open",
-   "r": null,
-   "exit_reason": null,
-   "exit_time": null,
-   "last_bar": "2026-12-24T13:00:00+09:00",
+   "status": "closed",
+   "r": 0.3925879396984925,
+   "exit_reason": "시간청산",
+   "exit_time": "2026-12-24T14:00:00+09:00",
+   "last_bar": "2026-12-24T14:00:00+09:00",
    "days": [
     "2026-12-18",
     "2026-12-21",
@@ -1823,7 +1823,8 @@
    "fake_warned": false,
    "uni": "top300",
    "market": "up",
-   "muted": true
+   "muted": true,
+   "exit_price": 41050.0
   },
   {
    "code": "005380",
@@ -1846,7 +1847,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-24T13:00:00+09:00",
+   "last_bar": "2026-12-24T14:00:00+09:00",
    "days": [
     "2026-12-21",
     "2026-12-22",
@@ -1880,7 +1881,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-24T13:00:00+09:00",
+   "last_bar": "2026-12-24T14:00:00+09:00",
    "days": [
     "2026-12-21",
     "2026-12-22",
@@ -1914,7 +1915,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-24T13:00:00+09:00",
+   "last_bar": "2026-12-24T14:00:00+09:00",
    "days": [
     "2026-12-22",
     "2026-12-23",
@@ -1947,7 +1948,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-24T13:00:00+09:00",
+   "last_bar": "2026-12-24T14:00:00+09:00",
    "days": [
     "2026-12-23",
     "2026-12-24"
@@ -1979,7 +1980,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-24T13:00:00+09:00",
+   "last_bar": "2026-12-24T14:00:00+09:00",
    "days": [
     "2026-12-23",
     "2026-12-24"
@@ -2011,7 +2012,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-24T13:00:00+09:00",
+   "last_bar": "2026-12-24T14:00:00+09:00",
    "days": [
     "2026-12-24"
    ],
@@ -2042,7 +2043,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-24T13:00:00+09:00",
+   "last_bar": "2026-12-24T14:00:00+09:00",
    "days": [
     "2026-12-24"
    ],

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T02:39:26+09:00",
+  "updated_at": "2026-12-27T03:06:35+09:00",
   "count": 66,
   "tickers": [
     {
@@ -11,12 +11,12 @@
       "name": "Alphabet Inc."
     },
     {
-      "symbol": "NVDA",
-      "name": "NVIDIA Corporation"
-    },
-    {
       "symbol": "MSFT",
       "name": "Microsoft Corporation"
+    },
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA Corporation"
     },
     {
       "symbol": "AMZN",
@@ -55,16 +55,16 @@
       "name": "Micron Technology, Inc."
     },
     {
-      "symbol": "AMD",
-      "name": "Advanced Micro Devices, Inc."
+      "symbol": "V",
+      "name": "Visa Inc."
     },
     {
       "symbol": "JPM",
       "name": "JPMorgan Chase & Co."
     },
     {
-      "symbol": "V",
-      "name": "Visa Inc."
+      "symbol": "AMD",
+      "name": "Advanced Micro Devices, Inc."
     },
     {
       "symbol": "XOM",
@@ -95,20 +95,20 @@
       "name": "Costco Wholesale Corporation"
     },
     {
-      "symbol": "PG",
-      "name": "The Procter & Gamble Company"
-    },
-    {
-      "symbol": "KO",
-      "name": "The Coca-Cola Company"
-    },
-    {
       "symbol": "PANW",
       "name": "Palo Alto Networks, Inc."
     },
     {
       "symbol": "CVX",
       "name": "Chevron Corporation"
+    },
+    {
+      "symbol": "PG",
+      "name": "The Procter & Gamble Company"
+    },
+    {
+      "symbol": "KO",
+      "name": "The Coca-Cola Company"
     },
     {
       "symbol": "ORCL",
@@ -131,12 +131,12 @@
       "name": "Bank of America Corporation"
     },
     {
-      "symbol": "INTC",
-      "name": "Intel Corporation"
-    },
-    {
       "symbol": "UNH",
       "name": "UnitedHealth Group Incorporated"
+    },
+    {
+      "symbol": "INTC",
+      "name": "Intel Corporation"
     },
     {
       "symbol": "ANET",
@@ -147,16 +147,28 @@
       "name": "Philip Morris International Inc."
     },
     {
-      "symbol": "TXN",
-      "name": "Texas Instruments Incorporated"
-    },
-    {
       "symbol": "RTX",
       "name": "RTX Corporation"
     },
     {
       "symbol": "TMO",
       "name": "Thermo Fisher Scientific Inc."
+    },
+    {
+      "symbol": "NFLX",
+      "name": "Netflix, Inc."
+    },
+    {
+      "symbol": "CAT",
+      "name": "Caterpillar Inc."
+    },
+    {
+      "symbol": "IBM",
+      "name": "International Business Machines Corporation"
+    },
+    {
+      "symbol": "TXN",
+      "name": "Texas Instruments Incorporated"
     },
     {
       "symbol": "CRWD",
@@ -167,60 +179,44 @@
       "name": "Morgan Stanley"
     },
     {
-      "symbol": "IBM",
-      "name": "International Business Machines Corporation"
-    },
-    {
-      "symbol": "CAT",
-      "name": "Caterpillar Inc."
-    },
-    {
-      "symbol": "AMAT",
-      "name": "Applied Materials, Inc."
-    },
-    {
       "symbol": "AMGN",
       "name": "Amgen Inc."
-    },
-    {
-      "symbol": "NFLX",
-      "name": "Netflix, Inc."
     },
     {
       "symbol": "GS",
       "name": "The Goldman Sachs Group, Inc."
     },
     {
-      "symbol": "LRCX",
-      "name": "Lam Research Corporation"
-    },
-    {
       "symbol": "WFC",
       "name": "Wells Fargo & Company"
+    },
+    {
+      "symbol": "AMAT",
+      "name": "Applied Materials, Inc."
     },
     {
       "symbol": "LIN",
       "name": "Linde plc"
     },
     {
-      "symbol": "DELL",
-      "name": "Dell Technologies Inc."
-    },
-    {
       "symbol": "DIS",
       "name": "The Walt Disney Company"
-    },
-    {
-      "symbol": "GEV",
-      "name": "GE Vernova Inc."
     },
     {
       "symbol": "SHOP",
       "name": "Shopify Inc."
     },
     {
-      "symbol": "ARM",
-      "name": "Arm Holdings plc"
+      "symbol": "DELL",
+      "name": "Dell Technologies Inc."
+    },
+    {
+      "symbol": "LRCX",
+      "name": "Lam Research Corporation"
+    },
+    {
+      "symbol": "GEV",
+      "name": "GE Vernova Inc."
     },
     {
       "symbol": "VZ",
@@ -231,40 +227,44 @@
       "name": "American Express Company"
     },
     {
-      "symbol": "MCD",
-      "name": "McDonald's Corporation"
-    },
-    {
-      "symbol": "KLAC",
-      "name": "KLA Corporation"
-    },
-    {
       "symbol": "GILD",
       "name": "Gilead Sciences, Inc."
     },
     {
-      "symbol": "APH",
-      "name": "Amphenol Corporation"
+      "symbol": "MCD",
+      "name": "McDonald's Corporation"
     },
     {
-      "symbol": "PEP",
-      "name": "PepsiCo, Inc."
+      "symbol": "ARM",
+      "name": "Arm Holdings plc"
     },
     {
       "symbol": "WELL",
       "name": "Welltower Inc."
     },
     {
-      "symbol": "C",
-      "name": "Citigroup Inc."
+      "symbol": "PEP",
+      "name": "PepsiCo, Inc."
+    },
+    {
+      "symbol": "APH",
+      "name": "Amphenol Corporation"
     },
     {
       "symbol": "ABT",
       "name": "Abbott Laboratories"
     },
     {
-      "symbol": "QCOM",
-      "name": "QUALCOMM Incorporated"
+      "symbol": "C",
+      "name": "Citigroup Inc."
+    },
+    {
+      "symbol": "BLK",
+      "name": "BlackRock, Inc."
+    },
+    {
+      "symbol": "TMUS",
+      "name": "T-Mobile US, Inc."
     }
   ]
 }

@@ -1880,7 +1880,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-28T10:00:00+09:00",
+   "last_bar": "2026-12-28T11:00:00+09:00",
    "days": [
     "2026-12-21",
     "2026-12-22",
@@ -1915,7 +1915,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-28T10:00:00+09:00",
+   "last_bar": "2026-12-28T11:00:00+09:00",
    "days": [
     "2026-12-21",
     "2026-12-22",
@@ -1950,7 +1950,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-28T10:00:00+09:00",
+   "last_bar": "2026-12-28T11:00:00+09:00",
    "days": [
     "2026-12-22",
     "2026-12-23",
@@ -1984,7 +1984,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-28T10:00:00+09:00",
+   "last_bar": "2026-12-28T11:00:00+09:00",
    "days": [
     "2026-12-23",
     "2026-12-24",
@@ -2017,7 +2017,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-28T10:00:00+09:00",
+   "last_bar": "2026-12-28T11:00:00+09:00",
    "days": [
     "2026-12-23",
     "2026-12-24",
@@ -2050,7 +2050,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-28T10:00:00+09:00",
+   "last_bar": "2026-12-28T11:00:00+09:00",
    "days": [
     "2026-12-24",
     "2026-12-28"
@@ -2082,11 +2082,11 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-28T10:00:00+09:00",
+   "last_bar": "2026-12-28T11:00:00+09:00",
    "days": [
     "2026-12-28"
    ],
-   "fake_checked": 1,
+   "fake_checked": 2,
    "fake_warned": false,
    "uni": "top300",
    "market": "up",
@@ -2113,11 +2113,11 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-28T10:00:00+09:00",
+   "last_bar": "2026-12-28T11:00:00+09:00",
    "days": [
     "2026-12-28"
    ],
-   "fake_checked": 1,
+   "fake_checked": 2,
    "fake_warned": false,
    "uni": "top300",
    "market": "up",
@@ -2640,30 +2640,12 @@
    "~035900|10",
    "~068270|10",
    "~112610|10",
-   "~006280|10"
+   "~006280|10",
+   "~018670|11",
+   "~010060|11"
   ]
  },
  "skipped": [
-  {
-   "code": "247540",
-   "name": "에코프로비엠",
-   "uni": "base40",
-   "signal_time": "2026-11-27T14:00:00+09:00",
-   "signal_close": 92500.0,
-   "poc": 85167.5,
-   "rv_box": 2.629340541667025,
-   "market": "down"
-  },
-  {
-   "code": "087010",
-   "name": "펩트론",
-   "uni": "top300",
-   "signal_time": "2026-11-27T14:00:00+09:00",
-   "signal_close": 98200.0,
-   "poc": 84450.0,
-   "rv_box": 2.58777570832781,
-   "market": "down"
-  },
   {
    "code": "086520",
    "name": "에코프로",
@@ -5642,6 +5624,26 @@
    "signal_close": 125000.0,
    "poc": 123270.0,
    "rv_box": 1.546205860255447,
+   "market": "up"
+  },
+  {
+   "code": "018670",
+   "name": "SK가스",
+   "uni": "top300",
+   "signal_time": "2026-12-28T11:00:00+09:00",
+   "signal_close": 211000.0,
+   "poc": 202146.25,
+   "rv_box": 1.9910306803492759,
+   "market": "up"
+  },
+  {
+   "code": "010060",
+   "name": "OCI홀딩스",
+   "uni": "top300",
+   "signal_time": "2026-12-28T11:00:00+09:00",
+   "signal_close": 202500.0,
+   "poc": 182405.0,
+   "rv_box": 1.5843339767533193,
    "market": "up"
   }
  ]

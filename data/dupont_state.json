@@ -2022,7 +2022,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-29T10:00:00+09:00",
+   "last_bar": "2026-12-29T11:00:00+09:00",
    "days": [
     "2026-12-22",
     "2026-12-23",
@@ -2057,7 +2057,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-29T10:00:00+09:00",
+   "last_bar": "2026-12-29T11:00:00+09:00",
    "days": [
     "2026-12-24",
     "2026-12-28",
@@ -2090,7 +2090,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-29T10:00:00+09:00",
+   "last_bar": "2026-12-29T11:00:00+09:00",
    "days": [
     "2026-12-28",
     "2026-12-29"
@@ -2122,7 +2122,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-29T10:00:00+09:00",
+   "last_bar": "2026-12-29T11:00:00+09:00",
    "days": [
     "2026-12-28",
     "2026-12-29"
@@ -2154,11 +2154,11 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-29T10:00:00+09:00",
+   "last_bar": "2026-12-29T11:00:00+09:00",
    "days": [
     "2026-12-29"
    ],
-   "fake_checked": 1,
+   "fake_checked": 2,
    "fake_warned": false,
    "uni": "top300",
    "market": "down",
@@ -2176,20 +2176,20 @@
    "signal_close": 33850.0,
    "entry": 33900.0,
    "entry_time": "2026-12-29T10:00:00+09:00",
-   "stop": 32979.375,
+   "stop": 33900.0,
    "t1": 34820.625,
    "t2": 36661.875,
    "risk": 920.625,
-   "half": false,
+   "half": true,
    "status": "open",
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-29T10:00:00+09:00",
+   "last_bar": "2026-12-29T11:00:00+09:00",
    "days": [
     "2026-12-29"
    ],
-   "fake_checked": 1,
+   "fake_checked": 2,
    "fake_warned": false,
    "uni": "top300",
    "market": "down",
@@ -2706,70 +2706,16 @@
    "~112610|10",
    "~272210|10",
    "~018670|10",
-   "~099320|10"
+   "~099320|10",
+   "~009830|11",
+   "~347700|11",
+   "~112610|11",
+   "~010060|11",
+   "~272210|11",
+   "~099320|11"
   ]
  },
  "skipped": [
-  {
-   "code": "000500",
-   "name": "가온전선",
-   "uni": "top300",
-   "signal_time": "2026-11-30T09:00:00+09:00",
-   "signal_close": 232500.0,
-   "poc": 210262.5,
-   "rv_box": 5.9344131886820914,
-   "market": "down"
-  },
-  {
-   "code": "036930",
-   "name": "주성엔지니어링",
-   "uni": "top300",
-   "signal_time": "2026-11-30T09:00:00+09:00",
-   "signal_close": 164400.0,
-   "poc": 150167.5,
-   "rv_box": 4.312401979402098,
-   "market": "down"
-  },
-  {
-   "code": "032820",
-   "name": "우리기술",
-   "uni": "top300",
-   "signal_time": "2026-11-30T09:00:00+09:00",
-   "signal_close": 9110.0,
-   "poc": 8419.625,
-   "rv_box": 4.303568657874321,
-   "market": "down"
-  },
-  {
-   "code": "454910",
-   "name": "두산로보틱스",
-   "uni": "top300",
-   "signal_time": "2026-11-30T09:00:00+09:00",
-   "signal_close": 56900.0,
-   "poc": 53675.0,
-   "rv_box": 4.160812042072007,
-   "market": "down"
-  },
-  {
-   "code": "178320",
-   "name": "서진시스템",
-   "uni": "top300",
-   "signal_time": "2026-11-30T09:00:00+09:00",
-   "signal_close": 34350.0,
-   "poc": 29615.0,
-   "rv_box": 3.951877365125473,
-   "market": "down"
-  },
-  {
-   "code": "005940",
-   "name": "NH투자증권",
-   "uni": "top300",
-   "signal_time": "2026-11-30T09:00:00+09:00",
-   "signal_close": 25700.0,
-   "poc": 22291.25,
-   "rv_box": 3.497075546032232,
-   "market": "down"
-  },
   {
    "code": "083650",
    "name": "비에이치아이",
@@ -5708,6 +5654,66 @@
    "signal_close": 103600.0,
    "poc": 98052.5,
    "rv_box": 1.812783546014962,
+   "market": "down"
+  },
+  {
+   "code": "009830",
+   "name": "한화솔루션",
+   "uni": "top300",
+   "signal_time": "2026-12-29T11:00:00+09:00",
+   "signal_close": 25550.0,
+   "poc": 22500.0,
+   "rv_box": 6.74197386819272,
+   "market": "down"
+  },
+  {
+   "code": "347700",
+   "name": "스피어",
+   "uni": "top300",
+   "signal_time": "2026-12-29T11:00:00+09:00",
+   "signal_close": 30750.0,
+   "poc": 26880.625,
+   "rv_box": 5.912790866714324,
+   "market": "down"
+  },
+  {
+   "code": "112610",
+   "name": "씨에스윈드",
+   "uni": "top300",
+   "signal_time": "2026-12-29T11:00:00+09:00",
+   "signal_close": 46100.0,
+   "poc": 41851.875,
+   "rv_box": 4.102062984645265,
+   "market": "down"
+  },
+  {
+   "code": "010060",
+   "name": "OCI홀딩스",
+   "uni": "top300",
+   "signal_time": "2026-12-29T11:00:00+09:00",
+   "signal_close": 218500.0,
+   "poc": 182502.5,
+   "rv_box": 3.6159475371135663,
+   "market": "down"
+  },
+  {
+   "code": "272210",
+   "name": "한화시스템",
+   "uni": "top300",
+   "signal_time": "2026-12-29T11:00:00+09:00",
+   "signal_close": 78100.0,
+   "poc": 71281.25,
+   "rv_box": 2.4927318539643184,
+   "market": "down"
+  },
+  {
+   "code": "099320",
+   "name": "쎄트렉아이",
+   "uni": "top300",
+   "signal_time": "2026-12-29T11:00:00+09:00",
+   "signal_close": 105200.0,
+   "poc": 98093.75,
+   "rv_box": 2.437077656564905,
    "market": "down"
   }
  ]

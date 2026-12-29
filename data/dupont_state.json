@@ -2002,6 +2002,38 @@
    "exit_price": 971187.5
   },
   {
+   "code": "475150",
+   "name": "SK이터닉스",
+   "src": "",
+   "signal_time": "2026-12-29T09:00:00+09:00",
+   "max_stop": 0.08,
+   "level": 33650.0,
+   "poc": 32979.375,
+   "rv_box": 3.972369622736256,
+   "signal_close": 33850.0,
+   "entry": 33900.0,
+   "entry_time": "2026-12-29T10:00:00+09:00",
+   "stop": 33900.0,
+   "t1": 34820.625,
+   "t2": 36661.875,
+   "risk": 920.625,
+   "half": true,
+   "status": "closed",
+   "r": 2.0,
+   "exit_reason": "최종목표",
+   "exit_time": "2026-12-29T12:00:00+09:00",
+   "last_bar": "2026-12-29T12:00:00+09:00",
+   "days": [
+    "2026-12-29"
+   ],
+   "fake_checked": 3,
+   "fake_warned": false,
+   "uni": "top300",
+   "market": "down",
+   "muted": true,
+   "exit_price": 36661.875
+  },
+  {
    "code": "047810",
    "name": "한국항공우주",
    "src": "",
@@ -2022,7 +2054,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-29T11:00:00+09:00",
+   "last_bar": "2026-12-29T12:00:00+09:00",
    "days": [
     "2026-12-22",
     "2026-12-23",
@@ -2057,7 +2089,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-29T11:00:00+09:00",
+   "last_bar": "2026-12-29T12:00:00+09:00",
    "days": [
     "2026-12-24",
     "2026-12-28",
@@ -2090,7 +2122,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-29T11:00:00+09:00",
+   "last_bar": "2026-12-29T12:00:00+09:00",
    "days": [
     "2026-12-28",
     "2026-12-29"
@@ -2122,7 +2154,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-29T11:00:00+09:00",
+   "last_bar": "2026-12-29T12:00:00+09:00",
    "days": [
     "2026-12-28",
     "2026-12-29"
@@ -2145,51 +2177,20 @@
    "signal_close": 31850.0,
    "entry": 31850.0,
    "entry_time": "2026-12-29T10:00:00+09:00",
-   "stop": 29600.0,
+   "stop": 31850.0,
    "t1": 34100.0,
    "t2": 38600.0,
    "risk": 2250.0,
-   "half": false,
-   "status": "open",
-   "r": null,
-   "exit_reason": null,
-   "exit_time": null,
-   "last_bar": "2026-12-29T11:00:00+09:00",
-   "days": [
-    "2026-12-29"
-   ],
-   "fake_checked": 2,
-   "fake_warned": false,
-   "uni": "top300",
-   "market": "down",
-   "muted": true
-  },
-  {
-   "code": "475150",
-   "name": "SK이터닉스",
-   "src": "",
-   "signal_time": "2026-12-29T09:00:00+09:00",
-   "max_stop": 0.08,
-   "level": 33650.0,
-   "poc": 32979.375,
-   "rv_box": 3.972369622736256,
-   "signal_close": 33850.0,
-   "entry": 33900.0,
-   "entry_time": "2026-12-29T10:00:00+09:00",
-   "stop": 33900.0,
-   "t1": 34820.625,
-   "t2": 36661.875,
-   "risk": 920.625,
    "half": true,
    "status": "open",
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-29T11:00:00+09:00",
+   "last_bar": "2026-12-29T12:00:00+09:00",
    "days": [
     "2026-12-29"
    ],
-   "fake_checked": 2,
+   "fake_checked": 3,
    "fake_warned": false,
    "uni": "top300",
    "market": "down",
@@ -2712,80 +2713,17 @@
    "~112610|11",
    "~010060|11",
    "~272210|11",
-   "~099320|11"
+   "~099320|11",
+   "~475150|12",
+   "~112610|12",
+   "~214370|12",
+   "~078600|12",
+   "~450080|12",
+   "~336260|12",
+   "~001430|12"
   ]
  },
  "skipped": [
-  {
-   "code": "083650",
-   "name": "비에이치아이",
-   "uni": "top300",
-   "signal_time": "2026-11-30T09:00:00+09:00",
-   "signal_close": 37750.0,
-   "poc": 33666.875,
-   "rv_box": 3.2866549242404446,
-   "market": "down"
-  },
-  {
-   "code": "011070",
-   "name": "LG이노텍",
-   "uni": "top300",
-   "signal_time": "2026-11-30T09:00:00+09:00",
-   "signal_close": 304500.0,
-   "poc": 270500.0,
-   "rv_box": 3.2529567340510988,
-   "market": "down"
-  },
-  {
-   "code": "098460",
-   "name": "고영",
-   "uni": "top300",
-   "signal_time": "2026-11-30T09:00:00+09:00",
-   "signal_close": 24700.0,
-   "poc": 22086.875,
-   "rv_box": 3.2099370054673355,
-   "market": "down"
-  },
-  {
-   "code": "267260",
-   "name": "HD현대일렉트릭",
-   "uni": "top300",
-   "signal_time": "2026-11-30T09:00:00+09:00",
-   "signal_close": 445000.0,
-   "poc": 399881.25,
-   "rv_box": 3.1938601343576303,
-   "market": "down"
-  },
-  {
-   "code": "218410",
-   "name": "RFHIC",
-   "uni": "top300",
-   "signal_time": "2026-11-30T09:00:00+09:00",
-   "signal_close": 70900.0,
-   "poc": 54123.75,
-   "rv_box": 3.160016682381131,
-   "market": "down"
-  },
-  {
-   "code": "085620",
-   "name": "미래에셋생명",
-   "uni": "top300",
-   "signal_time": "2026-11-30T09:00:00+09:00",
-   "signal_close": 18200.0,
-   "poc": 16128.625,
-   "rv_box": 3.11148579988107,
-   "market": "down"
-  },
-  {
-   "code": "001440",
-   "name": "대한전선",
-   "uni": "top300",
-   "signal_time": "2026-11-30T09:00:00+09:00",
-   "signal_close": 18530.0,
-   "poc": 16597.125,
-   "rv_box": 3.097959666744356,
-   "market": "down"
-  },
   {
    "code": "323280",
    "name": "태성",
@@ -5714,6 +5652,76 @@
    "signal_close": 105200.0,
    "poc": 98093.75,
    "rv_box": 2.437077656564905,
+   "market": "down"
+  },
+  {
+   "code": "475150",
+   "name": "SK이터닉스",
+   "uni": "top300",
+   "signal_time": "2026-12-29T12:00:00+09:00",
+   "signal_close": 36700.0,
+   "poc": 32955.0,
+   "rv_box": 18.58258751798898,
+   "market": "down"
+  },
+  {
+   "code": "112610",
+   "name": "씨에스윈드",
+   "uni": "top300",
+   "signal_time": "2026-12-29T12:00:00+09:00",
+   "signal_close": 46900.0,
+   "poc": 41884.375,
+   "rv_box": 6.547229228817127,
+   "market": "down"
+  },
+  {
+   "code": "214370",
+   "name": "케어젠",
+   "uni": "top300",
+   "signal_time": "2026-12-29T12:00:00+09:00",
+   "signal_close": 31000.0,
+   "poc": 29303.75,
+   "rv_box": 3.8268509673648046,
+   "market": "down"
+  },
+  {
+   "code": "078600",
+   "name": "대주전자재료",
+   "uni": "top300",
+   "signal_time": "2026-12-29T12:00:00+09:00",
+   "signal_close": 113700.0,
+   "poc": 101337.5,
+   "rv_box": 2.6913456229679165,
+   "market": "down"
+  },
+  {
+   "code": "450080",
+   "name": "에코프로머티",
+   "uni": "top300",
+   "signal_time": "2026-12-29T12:00:00+09:00",
+   "signal_close": 32300.0,
+   "poc": 31121.875,
+   "rv_box": 2.4066030784932644,
+   "market": "down"
+  },
+  {
+   "code": "336260",
+   "name": "두산퓨얼셀",
+   "uni": "top300",
+   "signal_time": "2026-12-29T12:00:00+09:00",
+   "signal_close": 30250.0,
+   "poc": 29381.25,
+   "rv_box": 1.7735428160529199,
+   "market": "down"
+  },
+  {
+   "code": "001430",
+   "name": "세아베스틸지주",
+   "uni": "top300",
+   "signal_time": "2026-12-29T12:00:00+09:00",
+   "signal_close": 42000.0,
+   "poc": 37856.875,
+   "rv_box": 1.5852126402252065,
    "market": "down"
   }
  ]

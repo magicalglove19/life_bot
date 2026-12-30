@@ -2090,7 +2090,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-30T11:00:00+09:00",
+   "last_bar": "2026-12-30T12:00:00+09:00",
    "days": [
     "2026-12-24",
     "2026-12-28",
@@ -2124,7 +2124,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-30T11:00:00+09:00",
+   "last_bar": "2026-12-30T12:00:00+09:00",
    "days": [
     "2026-12-28",
     "2026-12-29",
@@ -2157,7 +2157,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-30T11:00:00+09:00",
+   "last_bar": "2026-12-30T12:00:00+09:00",
    "days": [
     "2026-12-28",
     "2026-12-29",
@@ -2190,7 +2190,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-30T11:00:00+09:00",
+   "last_bar": "2026-12-30T12:00:00+09:00",
    "days": [
     "2026-12-29",
     "2026-12-30"
@@ -2222,11 +2222,11 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-30T11:00:00+09:00",
+   "last_bar": "2026-12-30T12:00:00+09:00",
    "days": [
     "2026-12-30"
    ],
-   "fake_checked": 2,
+   "fake_checked": 3,
    "fake_warned": false,
    "uni": "top300",
    "market": "down",
@@ -2253,11 +2253,11 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-30T11:00:00+09:00",
+   "last_bar": "2026-12-30T12:00:00+09:00",
    "days": [
     "2026-12-30"
    ],
-   "fake_checked": 2,
+   "fake_checked": 3,
    "fake_warned": false,
    "uni": "top300",
    "market": "down",
@@ -2846,40 +2846,13 @@
    "~005490|10",
    "~011200|11",
    "~028670|11",
-   "~323280|11"
+   "~323280|11",
+   "~237690|12",
+   "~0009K0|12",
+   "~006280|12"
   ]
  },
  "skipped": [
-  {
-   "code": "462870",
-   "name": "시프트업",
-   "uni": "top300",
-   "signal_time": "2026-12-03T10:00:00+09:00",
-   "signal_close": 28250.0,
-   "poc": 27223.75,
-   "rv_box": 3.0287464764690415,
-   "market": "up"
-  },
-  {
-   "code": "002380",
-   "name": "KCC",
-   "uni": "top300",
-   "signal_time": "2026-12-03T10:00:00+09:00",
-   "signal_close": 382500.0,
-   "poc": 336600.0,
-   "rv_box": 2.7830351990767457,
-   "market": "up"
-  },
-  {
-   "code": "329180",
-   "name": "HD현대중공업",
-   "uni": "base40",
-   "signal_time": "2026-12-03T10:00:00+09:00",
-   "signal_close": 271000.0,
-   "poc": 261256.25,
-   "rv_box": 2.167302269724087,
-   "market": "up"
-  },
   {
    "code": "005490",
    "name": "POSCO홀딩스",
@@ -5848,6 +5821,36 @@
    "signal_close": 51700.0,
    "poc": 45610.0,
    "rv_box": 2.1482102468971767,
+   "market": "down"
+  },
+  {
+   "code": "237690",
+   "name": "에스티팜",
+   "uni": "top300",
+   "signal_time": "2026-12-30T12:00:00+09:00",
+   "signal_close": 90700.0,
+   "poc": 84017.5,
+   "rv_box": 5.18357449750605,
+   "market": "down"
+  },
+  {
+   "code": "0009K0",
+   "name": "에임드바이오",
+   "uni": "top300",
+   "signal_time": "2026-12-30T12:00:00+09:00",
+   "signal_close": 21400.0,
+   "poc": 18435.125,
+   "rv_box": 3.620776770626089,
+   "market": "down"
+  },
+  {
+   "code": "006280",
+   "name": "녹십자",
+   "uni": "top300",
+   "signal_time": "2026-12-30T12:00:00+09:00",
+   "signal_close": 127000.0,
+   "poc": 123206.25,
+   "rv_box": 2.763191250497954,
    "market": "down"
   }
  ]

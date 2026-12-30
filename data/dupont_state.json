@@ -2090,7 +2090,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-30T10:00:00+09:00",
+   "last_bar": "2026-12-30T11:00:00+09:00",
    "days": [
     "2026-12-24",
     "2026-12-28",
@@ -2124,7 +2124,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-30T10:00:00+09:00",
+   "last_bar": "2026-12-30T11:00:00+09:00",
    "days": [
     "2026-12-28",
     "2026-12-29",
@@ -2157,7 +2157,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-30T10:00:00+09:00",
+   "last_bar": "2026-12-30T11:00:00+09:00",
    "days": [
     "2026-12-28",
     "2026-12-29",
@@ -2190,7 +2190,7 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-30T10:00:00+09:00",
+   "last_bar": "2026-12-30T11:00:00+09:00",
    "days": [
     "2026-12-29",
     "2026-12-30"
@@ -2222,11 +2222,11 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-30T10:00:00+09:00",
+   "last_bar": "2026-12-30T11:00:00+09:00",
    "days": [
     "2026-12-30"
    ],
-   "fake_checked": 1,
+   "fake_checked": 2,
    "fake_warned": false,
    "uni": "top300",
    "market": "down",
@@ -2253,11 +2253,11 @@
    "r": null,
    "exit_reason": null,
    "exit_time": null,
-   "last_bar": "2026-12-30T10:00:00+09:00",
+   "last_bar": "2026-12-30T11:00:00+09:00",
    "days": [
     "2026-12-30"
    ],
-   "fake_checked": 1,
+   "fake_checked": 2,
    "fake_warned": false,
    "uni": "top300",
    "market": "down",
@@ -2843,40 +2843,13 @@
    "~097950|10",
    "~028670|10",
    "~278470|10",
-   "~005490|10"
+   "~005490|10",
+   "~011200|11",
+   "~028670|11",
+   "~323280|11"
   ]
  },
  "skipped": [
-  {
-   "code": "012450",
-   "name": "한화에어로스페이스",
-   "uni": "base40",
-   "signal_time": "2026-12-03T09:00:00+09:00",
-   "signal_close": 723000.0,
-   "poc": 627462.5,
-   "rv_box": 1.6778180398303548,
-   "market": "up"
-  },
-  {
-   "code": "034220",
-   "name": "LG디스플레이",
-   "uni": "top300",
-   "signal_time": "2026-12-03T09:00:00+09:00",
-   "signal_close": 7080.0,
-   "poc": 6854.25,
-   "rv_box": 1.5099768370060562,
-   "market": "up"
-  },
-  {
-   "code": "098460",
-   "name": "고영",
-   "uni": "top300",
-   "signal_time": "2026-12-03T10:00:00+09:00",
-   "signal_close": 27300.0,
-   "poc": 25005.625,
-   "rv_box": 6.245728303846057,
-   "market": "up"
-  },
   {
    "code": "462870",
    "name": "시프트업",
@@ -5845,6 +5818,36 @@
    "signal_close": 294000.0,
    "poc": 279793.75,
    "rv_box": 1.5242908813448042,
+   "market": "down"
+  },
+  {
+   "code": "011200",
+   "name": "HMM",
+   "uni": "base40",
+   "signal_time": "2026-12-30T11:00:00+09:00",
+   "signal_close": 24650.0,
+   "poc": 23451.875,
+   "rv_box": 5.195352423670513,
+   "market": "down"
+  },
+  {
+   "code": "028670",
+   "name": "팬오션",
+   "uni": "top300",
+   "signal_time": "2026-12-30T11:00:00+09:00",
+   "signal_close": 5790.0,
+   "poc": 5312.875,
+   "rv_box": 4.205326108221245,
+   "market": "down"
+  },
+  {
+   "code": "323280",
+   "name": "태성",
+   "uni": "top300",
+   "signal_time": "2026-12-30T11:00:00+09:00",
+   "signal_close": 51700.0,
+   "poc": 45610.0,
+   "rv_box": 2.1482102468971767,
    "market": "down"
   }
  ]

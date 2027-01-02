@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T03:06:35+09:00",
-  "count": 66,
+  "updated_at": "2027-01-03T03:58:03+09:00",
+  "count": 64,
   "tickers": [
     {
       "symbol": "AAPL",
@@ -23,12 +23,12 @@
       "name": "Amazon.com, Inc."
     },
     {
-      "symbol": "ANT",
-      "name": "Anthropic, PBC"
-    },
-    {
       "symbol": "SPCX",
       "name": "Space Exploration Technologies Corp."
+    },
+    {
+      "symbol": "ANT",
+      "name": "Anthropic, PBC"
     },
     {
       "symbol": "AVGO",
@@ -51,10 +51,6 @@
       "name": "Walmart Inc."
     },
     {
-      "symbol": "MU",
-      "name": "Micron Technology, Inc."
-    },
-    {
       "symbol": "V",
       "name": "Visa Inc."
     },
@@ -65,6 +61,10 @@
     {
       "symbol": "AMD",
       "name": "Advanced Micro Devices, Inc."
+    },
+    {
+      "symbol": "MU",
+      "name": "Micron Technology, Inc."
     },
     {
       "symbol": "XOM",
@@ -103,32 +103,32 @@
       "name": "Chevron Corporation"
     },
     {
-      "symbol": "PG",
-      "name": "The Procter & Gamble Company"
-    },
-    {
       "symbol": "KO",
       "name": "The Coca-Cola Company"
     },
     {
-      "symbol": "ORCL",
-      "name": "Oracle Corporation"
+      "symbol": "PG",
+      "name": "The Procter & Gamble Company"
     },
     {
       "symbol": "GE",
       "name": "GE Aerospace"
     },
     {
+      "symbol": "ORCL",
+      "name": "Oracle Corporation"
+    },
+    {
       "symbol": "MRK",
       "name": "Merck & Co., Inc."
     },
     {
-      "symbol": "HD",
-      "name": "The Home Depot, Inc."
-    },
-    {
       "symbol": "BAC",
       "name": "Bank of America Corporation"
+    },
+    {
+      "symbol": "HD",
+      "name": "The Home Depot, Inc."
     },
     {
       "symbol": "UNH",
@@ -151,28 +151,28 @@
       "name": "RTX Corporation"
     },
     {
+      "symbol": "CRWD",
+      "name": "CrowdStrike Holdings, Inc."
+    },
+    {
       "symbol": "TMO",
       "name": "Thermo Fisher Scientific Inc."
-    },
-    {
-      "symbol": "NFLX",
-      "name": "Netflix, Inc."
-    },
-    {
-      "symbol": "CAT",
-      "name": "Caterpillar Inc."
     },
     {
       "symbol": "IBM",
       "name": "International Business Machines Corporation"
     },
     {
+      "symbol": "CAT",
+      "name": "Caterpillar Inc."
+    },
+    {
       "symbol": "TXN",
       "name": "Texas Instruments Incorporated"
     },
     {
-      "symbol": "CRWD",
-      "name": "CrowdStrike Holdings, Inc."
+      "symbol": "NFLX",
+      "name": "Netflix, Inc."
     },
     {
       "symbol": "MS",
@@ -191,10 +191,6 @@
       "name": "Wells Fargo & Company"
     },
     {
-      "symbol": "AMAT",
-      "name": "Applied Materials, Inc."
-    },
-    {
       "symbol": "LIN",
       "name": "Linde plc"
     },
@@ -203,68 +199,64 @@
       "name": "The Walt Disney Company"
     },
     {
-      "symbol": "SHOP",
-      "name": "Shopify Inc."
+      "symbol": "AMAT",
+      "name": "Applied Materials, Inc."
     },
     {
       "symbol": "DELL",
       "name": "Dell Technologies Inc."
     },
     {
-      "symbol": "LRCX",
-      "name": "Lam Research Corporation"
+      "symbol": "SHOP",
+      "name": "Shopify Inc."
     },
     {
-      "symbol": "GEV",
-      "name": "GE Vernova Inc."
+      "symbol": "LRCX",
+      "name": "Lam Research Corporation"
     },
     {
       "symbol": "VZ",
       "name": "Verizon Communications Inc."
     },
     {
-      "symbol": "AXP",
-      "name": "American Express Company"
-    },
-    {
-      "symbol": "GILD",
-      "name": "Gilead Sciences, Inc."
+      "symbol": "GEV",
+      "name": "GE Vernova Inc."
     },
     {
       "symbol": "MCD",
       "name": "McDonald's Corporation"
     },
     {
-      "symbol": "ARM",
-      "name": "Arm Holdings plc"
+      "symbol": "GILD",
+      "name": "Gilead Sciences, Inc."
     },
     {
-      "symbol": "WELL",
-      "name": "Welltower Inc."
+      "symbol": "AXP",
+      "name": "American Express Company"
     },
     {
       "symbol": "PEP",
       "name": "PepsiCo, Inc."
     },
     {
-      "symbol": "APH",
-      "name": "Amphenol Corporation"
-    },
-    {
       "symbol": "ABT",
       "name": "Abbott Laboratories"
     },
     {
+      "symbol": "WELL",
+      "name": "Welltower Inc."
+    },
+    {
+      "symbol": "APH",
+      "name": "Amphenol Corporation"
+    },
+    {
+      "symbol": "ARM",
+      "name": "Arm Holdings plc"
+    },
+    {
       "symbol": "C",
       "name": "Citigroup Inc."
-    },
-    {
-      "symbol": "BLK",
-      "name": "BlackRock, Inc."
-    },
-    {
-      "symbol": "TMUS",
-      "name": "T-Mobile US, Inc."
     }
   ]
 }
